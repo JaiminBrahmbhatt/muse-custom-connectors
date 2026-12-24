@@ -31,8 +31,10 @@ for entry in catalog["connectors"]:
         f"- Maturity: {entry['maturity']}",
         f"- Risk: {entry['risk']}",
         f"- Source: {entry['source']}",
-        "",
     ]
+    if entry.get("attribution"):
+        lines.append(f"- Found via: {entry['attribution']}")
+    lines.append("")
     if entry["prompt"]:
         lines += [
             "## Setup prompt",
