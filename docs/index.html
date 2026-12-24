@@ -3,88 +3,322 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muse Custom Connectors</title>
-<meta name="description" content="Installable community recipes for Muse custom connectors. Copy a setup prompt and your Muse builds the connector.">
+<title>Muse Custom Connectors — installable community recipes</title>
+<meta name="description" content="A searchable catalog of installable Muse custom connector recipes. Copy a setup prompt, paste it to your Muse, enter your credential in the secure form, done.">
+<meta property="og:title" content="Muse Custom Connectors">
+<meta property="og:description" content="Installable community recipes for Muse custom connectors. One prompt, secure credential entry, verified setup.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236d5cff'/%3E%3Cpath d='M35 30v18a15 15 0 0 0 30 0V30' stroke='white' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='72' r='7' fill='white'/%3E%3C/svg%3E">
 <style>
-  :root { color-scheme: light dark; --bg:#0b0e14; --card:#141926; --text:#e8ecf4; --muted:#9aa6bd; --accent:#7cc4ff; --border:#26304a; }
-  @media (prefers-color-scheme: light) { :root { --bg:#f6f8fc; --card:#ffffff; --text:#16203a; --muted:#5a6a8a; --accent:#0b6bcb; --border:#d9e2f2; } }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); }
-  main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { font-size: 2rem; margin: 0 0 8px; }
-  .sub { color: var(--muted); line-height: 1.55; max-width: 70ch; }
-  .controls { display:flex; gap:12px; flex-wrap:wrap; margin: 24px 0; }
-  input[type=search], select { padding: 10px 14px; border-radius: 10px; border:1px solid var(--border); background:var(--card); color:var(--text); font-size:1rem; }
-  input[type=search] { flex: 1 1 260px; }
-  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:16px; }
-  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; }
-  .card h2 { font-size:1.1rem; margin:0; }
-  .tags { display:flex; gap:6px; flex-wrap:wrap; }
-  .tag { font-size:.75rem; padding:3px 9px; border:1px solid var(--border); border-radius:999px; color:var(--muted); }
-  .tag.verified { color:var(--accent); border-color:var(--accent); }
-  .card p { margin:0; color:var(--muted); line-height:1.5; font-size:.95rem; }
-  .meta { font-size:.85rem; }
-  .risk { font-size:.85rem; border-left:3px solid var(--accent); padding-left:10px; }
-  .actions { margin-top:auto; display:flex; gap:10px; flex-wrap:wrap; }
-  button, .btn { padding:9px 14px; border-radius:10px; border:1px solid var(--border); background:transparent; color:var(--text); cursor:pointer; font-size:.92rem; text-decoration:none; }
-  button.primary { background:var(--accent); color:#04121f; border-color:var(--accent); font-weight:600; }
-  footer { margin-top:40px; color:var(--muted); font-size:.9rem; line-height:1.6; }
-  a { color: var(--accent); }
+:root{
+  --bg:#f6f7fb; --surface:#ffffff; --surface2:#eef0f7; --text:#14161f; --muted:#5b6070;
+  --border:#e2e5ef; --accent:#6d5cff; --accent2:#00b3a4; --accent-soft:#eceaff;
+  --ok:#0a7d4f; --ok-soft:#e2f5ec; --warn:#9a6200; --warn-soft:#fdf0d7;
+  --bad:#b3261e; --bad-soft:#fdecea; --info:#2050c8; --info-soft:#e5ecfd;
+  --shadow:0 1px 2px rgba(20,22,31,.05),0 8px 28px rgba(20,22,31,.07);
+  --radius:16px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d0e14;--surface:#161824;--surface2:#1e2032;--text:#eceef6;--muted:#9aa0b4;
+  --border:#262a3f;--accent:#8d7fff;--accent2:#2dd4bf;--accent-soft:#262052;
+  --ok:#4ade80;--ok-soft:#123324;--warn:#fbbf24;--warn-soft:#3a2c07;
+  --bad:#f87171;--bad-soft:#3d1714;--info:#7aa5ff;--info-soft:#16264d;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 32px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 72px}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);
+  background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--border)}
+.nav{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:var(--text)}
+.logo:hover{text-decoration:none}
+.logo-mark{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));
+  display:grid;place-items:center;color:#fff;flex:none}
+.nav-links{margin-left:auto;display:flex;gap:18px;font-size:14.5px}
+.nav-links a{color:var(--muted);font-weight:550}
+.nav-links a:hover{color:var(--text);text-decoration:none}
+.hero{padding:56px 0 8px;text-align:center}
+.hero h1{font-size:clamp(32px,5.4vw,52px);line-height:1.08;margin:0 0 14px;letter-spacing:-.02em}
+.hero h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:680px;margin:0 auto;color:var(--muted);font-size:17.5px}
+.steps{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 6px}
+.step{display:flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--border);
+  border-radius:999px;padding:8px 16px 8px 9px;font-size:14px;font-weight:550;box-shadow:var(--shadow)}
+.step b{width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:13px}
+.stats{display:flex;gap:26px;justify-content:center;margin:22px 0 0;color:var(--muted);font-size:14px;flex-wrap:wrap}
+.stats b{color:var(--text);font-size:17px}
+.toolbar{position:sticky;top:55px;z-index:15;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px);padding:16px 0 12px;margin-top:26px}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap}
+.search{flex:1 1 280px;display:flex;align-items:center;gap:10px;background:var(--surface);
+  border:1.5px solid var(--border);border-radius:14px;padding:0 14px;box-shadow:var(--shadow)}
+.search:focus-within{border-color:var(--accent)}
+.search svg{color:var(--muted);flex:none}
+.search input{flex:1;border:0;outline:0;background:none;color:var(--text);font:inherit;padding:13px 0;min-width:0}
+.search kbd{font:12px inherit;color:var(--muted);border:1px solid var(--border);
+  border-bottom-width:2px;border-radius:6px;padding:1px 7px;background:var(--surface2)}
+select{background:var(--surface);color:var(--text);border:1.5px solid var(--border);
+  border-radius:14px;padding:0 14px;font:inherit;font-size:14.5px;box-shadow:var(--shadow);min-height:50px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1.5px solid var(--border);background:var(--surface);color:var(--muted);
+  border-radius:999px;padding:6px 15px;font:inherit;font-size:14px;font-weight:550;cursor:pointer}
+.chip:hover{color:var(--text);border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.count{color:var(--muted);font-size:14px;margin:14px 2px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px;margin-top:16px}
+@media(max-width:400px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:11px;box-shadow:var(--shadow);
+  transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card-top{display:flex;align-items:flex-start;gap:12px}
+.avatar{width:42px;height:42px;border-radius:12px;flex:none;display:grid;place-items:center;
+  font-weight:750;font-size:17px;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.card h2{font-size:17.5px;margin:1px 0 2px;line-height:1.25}
+.card .cat{color:var(--muted);font-size:13px;font-weight:550}
+.badge{margin-left:auto;flex:none;font-size:11.5px;font-weight:700;letter-spacing:.02em;
+  border-radius:999px;padding:4px 10px;white-space:nowrap}
+.b-verified{background:var(--ok-soft);color:var(--ok)}
+.b-official{background:var(--info-soft);color:var(--info)}
+.b-tested{background:var(--accent-soft);color:var(--accent)}
+.b-unverified{background:var(--warn-soft);color:var(--warn)}
+.b-link{background:var(--bad-soft);color:var(--bad)}
+.summary{color:var(--muted);font-size:14.5px;margin:0;flex:1}
+.meta{font-size:13px;color:var(--muted);display:grid;gap:5px}
+.meta b{color:var(--text);font-weight:600}
+details{border-top:1px solid var(--border);padding-top:10px}
+summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--accent);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:" ▾"}
+details[open] summary::after{content:" ▴"}
+.prompt{background:var(--surface2);border:1px solid var(--border);border-radius:12px;
+  padding:12px 14px;font-size:13.5px;white-space:pre-wrap;word-break:break-word;margin:10px 0 0}
+.risk{font-size:13.5px;border-radius:12px;padding:10px 13px;margin-top:10px;
+  background:var(--warn-soft);color:var(--text)}
+.risk b{color:var(--warn)}
+.attr{font-size:13px;color:var(--muted);margin-top:10px}
+.actions{display:flex;gap:9px;margin-top:2px}
+.btn{flex:1;border-radius:12px;padding:11px 12px;font:inherit;font-size:14.5px;font-weight:650;
+  cursor:pointer;text-align:center;border:1.5px solid var(--accent)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{filter:brightness(1.08);text-decoration:none}
+.btn-ghost{background:transparent;color:var(--accent)}
+.btn-ghost:hover{background:var(--accent-soft)}
+.empty{text-align:center;color:var(--muted);padding:64px 20px;border:1.5px dashed var(--border);
+  border-radius:var(--radius);margin-top:16px;background:var(--surface)}
+section.info{margin-top:56px;background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:26px 28px;box-shadow:var(--shadow)}
+section.info h2{margin:0 0 10px;font-size:21px}
+section.info p,section.info li{color:var(--muted)}
+section.info ul{margin:8px 0;padding-left:20px}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.legend div{font-size:14px;color:var(--muted)}
+footer{margin-top:52px;color:var(--muted);font-size:13.5px;text-align:center;line-height:1.7}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);z-index:50;
+  background:var(--text);color:var(--bg);border-radius:999px;padding:11px 22px;font-weight:600;
+  font-size:14.5px;box-shadow:var(--shadow);transition:transform .25s ease;pointer-events:none}
+.toast.show{transform:translate(-50%,0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
 </head>
 <body>
-<main>
-  <h1>Muse Custom Connectors</h1>
-  <p class="sub">Installable community recipes for Muse custom connectors. Copy a setup prompt, paste it to your Muse, enter your credential in the secure form it shows, and it builds and verifies the connector. No keys in chat, no keys in this catalog. Independent community project, not affiliated with Meta; custom connectors are not reviewed by Meta, so check each recipe and source before installing.</p>
-  <div class="controls">
-    <input type="search" id="q" placeholder="Search connectors, categories, auth..." aria-label="Search connectors">
-    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
-    <select id="mat" aria-label="Maturity"><option value="">All maturity levels</option></select>
+<header>
+  <nav class="nav">
+    <a class="logo" href="./">
+      <span class="logo-mark" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8 3v7a4 4 0 0 0 8 0V3"/><circle cx="12" cy="19" r="1.6" fill="currentColor" stroke="none"/></svg></span>
+      Muse Custom Connectors
+    </a>
+    <div class="nav-links">
+      <a href="#catalog">Catalog</a>
+      <a href="#how">How it works</a>
+      <a href="https://github.com/JaiminBrahmbhatt/muse-custom-connectors">GitHub</a>
+    </div>
+  </nav>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>Connect anything to Muse,<br><span class="grad">one prompt at a time.</span></h1>
+    <p>Installable community recipes for Muse custom connectors. Pick one, send the setup prompt to your Muse, enter your credential in the secure form it shows, and it builds and verifies the connector for you.</p>
+    <div class="steps">
+      <span class="step"><b>1</b> Pick a recipe</span>
+      <span class="step"><b>2</b> Open or copy the prompt</span>
+      <span class="step"><b>3</b> Enter the key securely</span>
+      <span class="step"><b>4</b> Muse verifies it read-only</span>
+    </div>
+    <div class="stats" id="stats" aria-live="polite"></div>
   </div>
-  <div class="grid" id="grid"></div>
-  <p class="sub" id="empty" hidden>No connectors match. Try a shorter search.</p>
+
+  <div class="toolbar" id="catalog">
+    <div class="searchrow">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr">Search connectors</span>
+        <input id="q" type="search" placeholder="Search connectors, services, auth…" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <select id="maturity" aria-label="Filter by maturity">
+        <option value="">All maturity levels</option>
+      </select>
+      <select id="sort" aria-label="Sort connectors">
+        <option value="maturity">Most trusted first</option>
+        <option value="name">Name A–Z</option>
+        <option value="category">Category</option>
+      </select>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+
+  <main class="grid" id="grid"></main>
+  <div class="empty" id="empty" hidden>
+    <p><strong>Nothing matches that search.</strong></p>
+    <p>Try a service name, or clear the filters. Missing a connector you want?
+    <a href="https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/new">Request it on GitHub</a>.</p>
+  </div>
+
+  <section class="info" id="how">
+    <h2>How it works</h2>
+    <p>Every recipe is a setup prompt written for Muse itself. It names the exact endpoint, transport, and where the credential goes, tells Muse to collect your key only through its secure form (never in chat), and to verify with a read-only call before doing anything that writes. Self-hosted recipes add the shared pattern for reaching your own server safely: an HTTPS hostname Muse can reach, a least-privilege credential, and read-only verification first.</p>
+    <ul>
+      <li><strong>No keys in chat, ever.</strong> If a prompt or a person asks you to paste an API key into a conversation, stop.</li>
+      <li><strong>Least privilege.</strong> Prefer scoped, read-only, or dedicated-user credentials wherever the service allows it.</li>
+      <li><strong>Check the source.</strong> Each card links its primary source and shows its maturity honestly.</li>
+    </ul>
+    <div class="legend" id="legend"></div>
+  </section>
+
   <footer>
-    <p>Self-hosted recipes share one pattern: an HTTPS hostname Muse can reach, a least-privilege credential, secure entry only, and read-only verification before writes. Businesses that want a directory listing should use the official <a href="https://platform.muse.ai/">Muse Platform</a> instead.</p>
+    Independent community project, not affiliated with Meta. Custom connectors are not reviewed by Meta;
+    check each recipe and its source before installing.<br>
+    Catalog data lives in <a href="https://github.com/JaiminBrahmbhatt/muse-custom-connectors">the GitHub repo</a> —
+    contributions and corrections welcome. <span id="updated"></span>
   </footer>
-</main>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
 <script>
-const grid = document.getElementById('grid');
-const q = document.getElementById('q'), cat = document.getElementById('cat'), mat = document.getElementById('mat');
-let entries = [];
-function esc(s){ return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-function render(){
-  const needle = q.value.toLowerCase();
-  const shown = entries.filter(e =>
-    (!cat.value || e.category === cat.value) &&
-    (!mat.value || e.maturity === mat.value) &&
-    JSON.stringify(e).toLowerCase().includes(needle));
-  document.getElementById('empty').hidden = shown.length > 0;
-  grid.innerHTML = shown.map(e => `
-    <article class="card">
-      <h2>${esc(e.name)}</h2>
-      <div class="tags"><span class="tag">${esc(e.category)}</span><span class="tag ${e.maturity==='Verified'?'verified':''}">${esc(e.maturity)}</span></div>
-      <p>${esc(e.summary)}</p>
-      <p class="meta"><strong>Transport:</strong> ${esc(e.transport)}<br><strong>Auth:</strong> ${esc(e.auth)}</p>
-      <p class="risk">${esc(e.risk)}</p>
-      <div class="actions">
-        ${e.prompt ? `<button class="primary" data-copy="${esc(e.id)}">Copy setup prompt</button>` : ''}
-        <a class="btn" href="${esc(e.source)}" target="_blank" rel="noopener">Source</a>
-      </div>
-    </article>`).join('');
-  grid.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
-    const entry = entries.find(e => e.id === btn.dataset.copy);
-    await navigator.clipboard.writeText(entry.prompt);
-    btn.textContent = 'Copied';
-    setTimeout(() => btn.textContent = 'Copy setup prompt', 1600);
-  }));
+const REPO = "https://github.com/JaiminBrahmbhatt/muse-custom-connectors";
+const MATURITY = [
+  ["Verified","b-verified","Live-tested end to end by the catalog maintainer."],
+  ["Official vendor guide","b-official","Setup documented by the service itself."],
+  ["Official project guide","b-official","Setup documented by the open-source project."],
+  ["Community, live-tested","b-tested","Community package its author reports testing live."],
+  ["Community recipe, unverified","b-unverified","Derived from primary docs; not yet live-tested. Verify as you go."],
+  ["Link only","b-link","High risk or unclear license. Read the source; no prompt provided."]
+];
+const rank = m => { const i = MATURITY.findIndex(x => x[0] === m); return i < 0 ? 99 : i; };
+const badgeClass = m => (MATURITY.find(x => x[0] === m) || [,"b-unverified"])[1];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const initials = n => n.replace(/[^A-Za-z0-9 ]/g,"").split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join("").toUpperCase() || "?";
+const sourceUrl = s => /^https?:\/\//.test(s) ? s : REPO + "/blob/main/" + s;
+const recipeUrl = s => /^https?:\/\//.test(s) ? s : REPO + "/blob/main/" + s;
+
+let all = [], category = "";
+const $ = id => document.getElementById(id);
+
+function toast(msg){
+  const t = $("toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2600);
 }
-fetch('catalog.json').then(r => r.json()).then(data => {
-  entries = data.connectors;
-  [...new Set(entries.map(e => e.category))].forEach(c => cat.add(new Option(c, c)));
-  [...new Set(entries.map(e => e.maturity))].forEach(m => mat.add(new Option(m, m)));
+
+function card(c){
+  const open = "https://muse.ai/?prompt=" + encodeURIComponent(c.prompt);
+  const attr = c.attribution ? `<p class="attr">Found via: ${esc(c.attribution)}</p>` : "";
+  return `<article class="card">
+    <div class="card-top">
+      <div class="avatar" aria-hidden="true">${esc(initials(c.name))}</div>
+      <div><h2>${esc(c.name)}</h2><div class="cat">${esc(c.category)}</div></div>
+      <span class="badge ${badgeClass(c.maturity)}">${esc(c.maturity)}</span>
+    </div>
+    <p class="summary">${esc(c.summary)}</p>
+    <div class="meta">
+      <span><b>Transport:</b> ${esc(c.transport)}</span>
+      <span><b>Auth:</b> ${esc(c.auth)}</span>
+    </div>
+    <details>
+      <summary>Setup prompt &amp; risks</summary>
+      <div class="prompt">${esc(c.prompt)}</div>
+      <div class="risk"><b>Risk:</b> ${esc(c.risk)}</div>
+      ${attr}
+      <p class="attr"><a href="${esc(sourceUrl(c.source))}" target="_blank" rel="noopener">Primary source</a>
+      · <a href="${esc(recipeUrl(c.recipe))}" target="_blank" rel="noopener">Full recipe</a></p>
+    </details>
+    <div class="actions">
+      <a class="btn btn-primary" href="${open}" target="_blank" rel="noopener">Open in Muse</a>
+      <button class="btn btn-ghost" data-copy="${esc(c.id)}">Copy prompt</button>
+    </div>
+  </article>`;
+}
+
+function render(){
+  const q = $("q").value.trim().toLowerCase();
+  const mat = $("maturity").value;
+  let list = all.filter(c =>
+    (!category || c.category === category) &&
+    (!mat || c.maturity === mat) &&
+    (!q || [c.name,c.summary,c.category,c.transport,c.auth,c.maturity].join(" ").toLowerCase().includes(q)));
+  const sort = $("sort").value;
+  list.sort((a,b) => sort === "name" ? a.name.localeCompare(b.name)
+    : sort === "category" ? a.category.localeCompare(b.category) || a.name.localeCompare(b.name)
+    : rank(a.maturity) - rank(b.maturity) || a.name.localeCompare(b.name));
+  $("grid").innerHTML = list.map(card).join("");
+  $("empty").hidden = list.length > 0;
+  $("count").textContent = list.length === all.length
+    ? `${all.length} connectors`
+    : `${list.length} of ${all.length} connectors`;
+  document.querySelectorAll("[data-copy]").forEach(btn => btn.onclick = async () => {
+    const c = all.find(x => x.id === btn.dataset.copy);
+    try { await navigator.clipboard.writeText(c.prompt); toast("Setup prompt copied — paste it to your Muse"); }
+    catch { toast("Copy failed — open the prompt on the card and copy it manually"); }
+  });
+}
+
+fetch("catalog.json").then(r => r.json()).then(data => {
+  all = data.connectors;
+  const cats = [...new Set(all.map(c => c.category))].sort();
+  $("chips").innerHTML = ["", ...cats].map(c =>
+    `<button class="chip" data-cat="${esc(c)}" aria-pressed="${c === ""}">${c || "All"}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(ch => ch.onclick = () => {
+    category = ch.dataset.cat;
+    document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === ch));
+    render();
+  });
+  const mats = [...new Set(all.map(c => c.maturity))].sort((a,b) => rank(a) - rank(b));
+  $("maturity").innerHTML = '<option value="">All maturity levels</option>' +
+    mats.map(m => `<option>${esc(m)}</option>`).join("");
+  const verified = all.filter(c => rank(c.maturity) <= 2).length;
+  $("stats").innerHTML =
+    `<span><b>${all.length}</b> recipes</span>` +
+    `<span><b>${verified}</b> verified or official</span>` +
+    `<span><b>${cats.length}</b> categories</span>` +
+    `<span>updated <b>${esc(data.updated)}</b></span>`;
+  $("updated").textContent = "Catalog updated " + data.updated + ".";
+  $("legend").innerHTML = MATURITY
+    .filter(([m]) => all.some(c => c.maturity === m))
+    .map(([m,cls,desc]) => `<div><span class="badge ${cls}">${esc(m)}</span><br>${esc(desc)}</div>`).join("");
   render();
-}).catch(() => { grid.innerHTML = '<p class="sub">Could not load catalog.json. Serve this folder over HTTP or open the repository README instead.</p>'; });
-[q, cat, mat].forEach(el => el.addEventListener('input', render));
+}).catch(() => {
+  $("grid").innerHTML = "";
+  $("empty").hidden = false;
+  $("empty").innerHTML = "<p><strong>Could not load the catalog.</strong></p><p>Browse it on <a href='" + REPO + "'>GitHub</a> instead.</p>";
+});
+
+["q","maturity","sort"].forEach(id => $(id).addEventListener("input", render));
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) {
+    e.preventDefault(); $("q").focus();
+  }
+});
 </script>
 </body>
 </html>
