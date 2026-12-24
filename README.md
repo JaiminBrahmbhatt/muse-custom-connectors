@@ -10,7 +10,7 @@ This is an independent community project. It is not affiliated with, endorsed by
 
 ## Start here
 
-1. Browse the [website](docs/index.html) or the catalog table below.
+1. Browse the [website](https://muse-custom-connectors.vercel.app) or the catalog table below.
 2. Open the recipe and copy its setup prompt.
 3. Paste it into Muse, filling in any `<...>` values (your hostname, your user ID).
 4. Enter the credential only in Muse's secure form.
@@ -33,7 +33,7 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
 | [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
 
-Machine-readable catalog: [`catalog.json`](catalog.json). The website in [`docs/`](docs/index.html) renders it with search and copy-prompt buttons, and can be served with GitHub Pages.
+Machine-readable catalog: [`catalog.json`](catalog.json). The website at [muse-custom-connectors.vercel.app](https://muse-custom-connectors.vercel.app) renders it with search, filters, and Open in Muse / copy-prompt buttons; source lives in [`docs/`](docs/index.html) and is also served by GitHub Pages.
 
 ## Self-hosted pattern
 
