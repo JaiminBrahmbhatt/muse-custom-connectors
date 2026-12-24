@@ -1,0 +1,61 @@
+# Muse Custom Connectors
+
+Installable community recipes for [Muse](https://muse.ai) custom connectors.
+
+Meta's approved connectors live in Muse under Settings, then Connectors, and businesses can submit a connector for the directory at [platform.muse.ai](https://platform.muse.ai/). Custom connectors are different: your Muse builds one in chat for a service with an API or MCP server, and keeps the credential in its secure store. There is no official catalog of those recipes. This repository is that catalog.
+
+Every entry is built around one idea: **copy a setup prompt, paste it to your Muse, enter your credential in the secure form it shows, and it builds and verifies the connector.** No keys in chat, no keys in this repo, ever.
+
+This is an independent community project. It is not affiliated with, endorsed by, or operated by Meta. Custom connectors are not reviewed by Meta; review each recipe and its source before installing.
+
+## Start here
+
+1. Browse the [website](docs/index.html) or the catalog table below.
+2. Open the recipe and copy its setup prompt.
+3. Paste it into Muse, filling in any `<...>` values (your hostname, your user ID).
+4. Enter the credential only in Muse's secure form.
+5. Let Muse verify read-only first. Only then ask it to change anything.
+
+## Catalog
+
+| Connector | Category | Auth | Maturity |
+| --- | --- | --- | --- |
+| [Seerr](recipes/seerr/README.md) | Self-hosted | API key + limited user header | Verified |
+| [Composio Connect](recipes/composio.md) | Hosted MCP | API key header | Official vendor guide |
+| [Wati](recipes/wati.md) | Hosted MCP | OAuth | Official vendor guide |
+| [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token / OAuth | Official project guide |
+| [China Shopping](recipes/muse-china-shopping.md) | Community package | API key header | Community, live-tested |
+| [macro102 textbook](recipes/macro102.md) | Hosted MCP | None | Academic project |
+| [Home Assistant](recipes/home-assistant.md) | Self-hosted | OAuth | Community recipe, unverified |
+| [Immich](recipes/immich.md) | Self-hosted | Scoped API key | Community recipe, unverified |
+| [Paperless-ngx](recipes/paperless-ngx.md) | Self-hosted | Token | Community recipe, unverified |
+| [Jellyfin](recipes/jellyfin.md) | Self-hosted | API key | Community recipe, unverified |
+| [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
+| [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
+
+Machine-readable catalog: [`catalog.json`](catalog.json). The website in [`docs/`](docs/index.html) renders it with search and copy-prompt buttons, and can be served with GitHub Pages.
+
+## Self-hosted pattern
+
+Seerr, Home Assistant, Immich, Paperless-ngx, Jellyfin, n8n, and OpenLore share one setup shape. See [docs/self-hosted.md](docs/self-hosted.md): an HTTPS hostname Muse can reach (Tailscale Serve on a MagicDNS name works well), a scoped credential for a dedicated Muse user, and a read-only verification call before any write. Muse only injects a saved key into HTTPS requests to a registered hostname, never to an IP address or plain HTTP.
+
+## Maturity labels
+
+- **Verified**: installed and live-tested end to end by a contributor, with the verification described in the recipe.
+- **Official vendor/project guide**: the service itself publishes Muse setup instructions.
+- **Community, live-tested**: a community package whose author reports live verification.
+- **Community recipe, unverified**: derived from official API/MCP docs, not yet live-tested. Pull requests that verify one are very welcome.
+- **Link only**: listed for awareness with a risk note; no setup prompt is copied.
+
+## Related projects
+
+- [awesome-muse-connectors](https://github.com/Anil-matcha/awesome-muse-connectors): a broad catalog of community connector skills and Meta-named integrations. This repo is narrower: installable recipes with copy-paste setup prompts and honest maturity labels.
+- [Muse Platform](https://platform.muse.ai/): the official route for a business to submit its own connector for Meta review and directory listing.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: source-backed capability, exact auth and host boundaries, a setup prompt, read-only verification, write-approval guidance, a risk note, and an honest maturity label. No credentials, hostnames, or personal data in any file.
+
+## License
+
+MIT. Individual recipes link to their sources; third-party services, data, and trademarks belong to their owners.

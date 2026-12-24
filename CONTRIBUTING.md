@@ -1,0 +1,27 @@
+# Contributing
+
+Add a connector recipe by editing `catalog.json`, then run:
+
+```text
+python3 scripts/build.py
+```
+
+That validates the catalog, generates the recipe page under `recipes/`, and syncs `docs/catalog.json` for the website. Commit all three.
+
+## Entry requirements
+
+- **Source-backed**: link the official API/MCP docs or the project repository. Do not copy large text or code from a source whose license does not allow it; link instead.
+- **Exact boundaries**: transport, endpoint shape, auth type and header placement, and which hosts the credential may go to.
+- **Setup prompt**: one paste-able prompt that tells Muse the service, endpoint, and auth, says to collect the credential through the secure flow and never in chat, and ends with a read-only verification step.
+- **Least privilege**: a dedicated user or scoped key where the service supports it, read-only first, and explicit approval before writes, sends, purchases, or deletes.
+- **Risk note**: blast radius in plain language. Code execution, physical-world control, customer messaging, broad account access, and admin keys must be called out.
+- **Honest maturity**: use the labels in the README. "Verified" requires a real install and a described live test. Derived-from-docs recipes are "Community recipe, unverified" until someone tests them.
+- **No secrets or personal data**: no API keys, tokens, passwords, private hostnames, tailnet names, IP addresses, user IDs, or account details anywhere, including examples. Use `<my-host>` style placeholders.
+
+## Full packages
+
+A recipe that needs code, like Seerr, lives in its own folder under `recipes/<id>/` with a README, a setup prompt, parameterized helper code with no personal values, and a connector doc template. The catalog entry points at it and `scripts/build.py` leaves it alone.
+
+## Review bar
+
+A recipe is rejected if its prompt asks a user to paste a credential in chat, hides a write inside a read, disables approval prompts, or cannot say what data the connector can reach.

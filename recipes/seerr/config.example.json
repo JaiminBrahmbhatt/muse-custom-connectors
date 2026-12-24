@@ -1,0 +1,5 @@
+{
+  "host": "nas.example-tailnet.ts.net",
+  "port": 8443,
+  "api_user_id": "0"
+}

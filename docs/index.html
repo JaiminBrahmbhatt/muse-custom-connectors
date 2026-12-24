@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Custom Connectors</title>
+<meta name="description" content="Installable community recipes for Muse custom connectors. Copy a setup prompt and your Muse builds the connector.">
+<style>
+  :root { color-scheme: light dark; --bg:#0b0e14; --card:#141926; --text:#e8ecf4; --muted:#9aa6bd; --accent:#7cc4ff; --border:#26304a; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f6f8fc; --card:#ffffff; --text:#16203a; --muted:#5a6a8a; --accent:#0b6bcb; --border:#d9e2f2; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  .sub { color: var(--muted); line-height: 1.55; max-width: 70ch; }
+  .controls { display:flex; gap:12px; flex-wrap:wrap; margin: 24px 0; }
+  input[type=search], select { padding: 10px 14px; border-radius: 10px; border:1px solid var(--border); background:var(--card); color:var(--text); font-size:1rem; }
+  input[type=search] { flex: 1 1 260px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+  .card h2 { font-size:1.1rem; margin:0; }
+  .tags { display:flex; gap:6px; flex-wrap:wrap; }
+  .tag { font-size:.75rem; padding:3px 9px; border:1px solid var(--border); border-radius:999px; color:var(--muted); }
+  .tag.verified { color:var(--accent); border-color:var(--accent); }
+  .card p { margin:0; color:var(--muted); line-height:1.5; font-size:.95rem; }
+  .meta { font-size:.85rem; }
+  .risk { font-size:.85rem; border-left:3px solid var(--accent); padding-left:10px; }
+  .actions { margin-top:auto; display:flex; gap:10px; flex-wrap:wrap; }
+  button, .btn { padding:9px 14px; border-radius:10px; border:1px solid var(--border); background:transparent; color:var(--text); cursor:pointer; font-size:.92rem; text-decoration:none; }
+  button.primary { background:var(--accent); color:#04121f; border-color:var(--accent); font-weight:600; }
+  footer { margin-top:40px; color:var(--muted); font-size:.9rem; line-height:1.6; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Muse Custom Connectors</h1>
+  <p class="sub">Installable community recipes for Muse custom connectors. Copy a setup prompt, paste it to your Muse, enter your credential in the secure form it shows, and it builds and verifies the connector. No keys in chat, no keys in this catalog. Independent community project, not affiliated with Meta; custom connectors are not reviewed by Meta, so check each recipe and source before installing.</p>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search connectors, categories, auth..." aria-label="Search connectors">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="mat" aria-label="Maturity"><option value="">All maturity levels</option></select>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="sub" id="empty" hidden>No connectors match. Try a shorter search.</p>
+  <footer>
+    <p>Self-hosted recipes share one pattern: an HTTPS hostname Muse can reach, a least-privilege credential, secure entry only, and read-only verification before writes. Businesses that want a directory listing should use the official <a href="https://platform.muse.ai/">Muse Platform</a> instead.</p>
+  </footer>
+</main>
+<script>
+const grid = document.getElementById('grid');
+const q = document.getElementById('q'), cat = document.getElementById('cat'), mat = document.getElementById('mat');
+let entries = [];
+function esc(s){ return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function render(){
+  const needle = q.value.toLowerCase();
+  const shown = entries.filter(e =>
+    (!cat.value || e.category === cat.value) &&
+    (!mat.value || e.maturity === mat.value) &&
+    JSON.stringify(e).toLowerCase().includes(needle));
+  document.getElementById('empty').hidden = shown.length > 0;
+  grid.innerHTML = shown.map(e => `
+    <article class="card">
+      <h2>${esc(e.name)}</h2>
+      <div class="tags"><span class="tag">${esc(e.category)}</span><span class="tag ${e.maturity==='Verified'?'verified':''}">${esc(e.maturity)}</span></div>
+      <p>${esc(e.summary)}</p>
+      <p class="meta"><strong>Transport:</strong> ${esc(e.transport)}<br><strong>Auth:</strong> ${esc(e.auth)}</p>
+      <p class="risk">${esc(e.risk)}</p>
+      <div class="actions">
+        ${e.prompt ? `<button class="primary" data-copy="${esc(e.id)}">Copy setup prompt</button>` : ''}
+        <a class="btn" href="${esc(e.source)}" target="_blank" rel="noopener">Source</a>
+      </div>
+    </article>`).join('');
+  grid.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
+    const entry = entries.find(e => e.id === btn.dataset.copy);
+    await navigator.clipboard.writeText(entry.prompt);
+    btn.textContent = 'Copied';
+    setTimeout(() => btn.textContent = 'Copy setup prompt', 1600);
+  }));
+}
+fetch('catalog.json').then(r => r.json()).then(data => {
+  entries = data.connectors;
+  [...new Set(entries.map(e => e.category))].forEach(c => cat.add(new Option(c, c)));
+  [...new Set(entries.map(e => e.maturity))].forEach(m => mat.add(new Option(m, m)));
+  render();
+}).catch(() => { grid.innerHTML = '<p class="sub">Could not load catalog.json. Serve this folder over HTTP or open the repository README instead.</p>'; });
+[q, cat, mat].forEach(el => el.addEventListener('input', render));
+</script>
+</body>
+</html>
