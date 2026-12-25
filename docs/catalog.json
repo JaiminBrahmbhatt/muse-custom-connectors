@@ -307,9 +307,65 @@
       "summary": "Read your channel stats and new comments, and sort which ones need a reply. Runs on your own Cloudflare account.",
       "transport": "Streamable HTTP MCP at https://youtube-mcp-worker.<you>.workers.dev/mcp",
       "attribution": "Found on GitHub, 2026-12-24"
+    },
+    {
+      "id": "magnify",
+      "name": "Magnify",
+      "category": "Hosted MCP",
+      "summary": "Search and price flights, check Mag Miles and gift cards, and see bookings and orders on Magnify.",
+      "transport": "Remote streamable HTTP MCP at https://api.magnify.club/mcp",
+      "auth": "OAuth sign-in on Magnify, no API key",
+      "maturity": "Community recipe, unverified",
+      "risk": "Money. It can book flights and buy gift cards, and show voucher codes and PINs. Approve the exact trip, fare, traveller and total first, and only ask for voucher codes when you need them.",
+      "source": "https://magnify.club/mcp",
+      "recipe": "recipes/magnify.md",
+      "prompt": "Create a custom connector named magnify for the remote MCP server at https://api.magnify.club/mcp over streamable HTTP, using OAuth sign-in. Open the Magnify sign-in so I can approve it. After connecting, list its tools and show my Mag Miles balance as a read-only check. Do not book a flight, buy a gift card, or reveal any voucher code or PIN without showing me the exact details and total and getting my yes first.",
+      "attribution": "Found via @pranavrdate on Threads, https://www.threads.com/@pranavrdate/post/DhAWly8EXvT, 2026-12-25"
+    },
+    {
+      "id": "blender",
+      "name": "Blender (MCP for Blender)",
+      "category": "Community package",
+      "summary": "Describe a 3D scene and Muse builds and edits it in your own Blender through the MCP for Blender addon.",
+      "transport": "Local MCP server (uvx mcp-for-blender) talking to the Blender addon socket on port 9876, reached over your tailnet",
+      "auth": "None. The addon socket has no authentication or encryption",
+      "maturity": "Community recipe, unverified",
+      "risk": "High. Anyone who can reach the addon port can run Python inside Blender. Keep it on localhost or a private tailnet only, never expose or port-forward it, and save your work before Muse edits a scene.",
+      "source": "https://github.com/ahujasid/mcp-for-blender",
+      "recipe": "recipes/blender.md",
+      "prompt": "Build a custom connector named blender so you can work in my Blender. I will install the MCP for Blender addon from https://github.com/ahujasid/mcp-for-blender myself, enable it, and start its server; my computer is reachable on my tailnet at <my-host>. Run the mcp-for-blender MCP server on your side with BLENDER_HOST set to that host and BLENDER_PORT 9876. The addon socket has no authentication, so only ever connect over my private tailnet, never a public address. First verify read-only by listing the objects in my current scene. Do not create, change or delete anything, and do not run arbitrary Python, until I ask.",
+      "attribution": "Found via @wm_maull on Threads, https://www.threads.com/@wm_maull/post/DgybbyYkxmu, 2026-12-25"
+    },
+    {
+      "id": "obs-studio",
+      "name": "OBS Studio",
+      "category": "Self-hosted",
+      "summary": "Build and switch OBS scenes, sources and transitions by describing them, through the obs-websocket server built into OBS.",
+      "transport": "obs-websocket v5 protocol at ws://<my-host>:4455, reached over your tailnet",
+      "auth": "OBS WebSocket server password, collected through the secure flow",
+      "maturity": "Community recipe, unverified",
+      "risk": "Live output. Muse could switch scenes, mute sources, or start and stop a stream or recording. Keep authentication on, reach OBS only over your tailnet, never port-forward 4455, and approve before anything goes live.",
+      "source": "https://github.com/obsproject/obs-websocket",
+      "recipe": "recipes/obs-studio.md",
+      "prompt": "Build a custom connector named obs-studio for my OBS Studio. I have enabled the WebSocket server in OBS under Tools, WebSocket Server Settings, with authentication on, and my computer is reachable on my tailnet at <my-host> on port 4455. It speaks the obs-websocket v5 protocol. Ask me for the server password through the secure credential flow, never in this chat. First verify read-only by listing my scenes and the current program scene. Do not switch scenes, change sources, or start or stop streaming or recording until I ask.",
+      "attribution": "Found via @itswilberino on Threads, https://www.threads.com/@itswilberino/post/DhQ8WZqk75X, 2026-12-25"
+    },
+    {
+      "id": "baby-papago",
+      "name": "Baby Papago (Taiwan)",
+      "category": "Hosted MCP",
+      "summary": "Find nursing rooms, parent-child and accessible toilets, and drinking fountains across Taiwan, with floor, distance and walking directions.",
+      "transport": "Remote streamable HTTP MCP at https://baby-papago.hanigogoph.workers.dev/mcp",
+      "auth": "None, public and read-only",
+      "maturity": "Community recipe, unverified",
+      "risk": "Low. No sign-in. Your location questions go to the author's hosted server, and facility details come from Taiwan open government data, so check anything important on arrival.",
+      "source": "https://www.threads.com/@yl.sunnyhi/post/DhWfKxFjmrR",
+      "recipe": "recipes/baby-papago.md",
+      "prompt": "Create a custom connector named baby-papago for the remote MCP server at https://baby-papago.hanigogoph.workers.dev/mcp over streamable HTTP (public, no sign-in or API key). After connecting, list its tools and test it once by finding a nursing room or parent-child toilet near Taipei Main Station, showing the facility, floor and distance.",
+      "attribution": "Found via @yl.sunnyhi on Threads, https://www.threads.com/@yl.sunnyhi/post/DhWfKxFjmrR, 2026-12-25"
     }
   ],
   "description": "Installable community recipes for Muse custom connectors. Copy a setup prompt, paste it to your Muse, and it builds the connector with your own account and credentials.",
   "name": "Muse Custom Connectors",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }

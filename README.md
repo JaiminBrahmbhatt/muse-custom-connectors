@@ -22,7 +22,9 @@ This is an independent community project. It is not affiliated with, endorsed by
 | --- | --- | --- | --- |
 | [Amap (Gaode Maps)](recipes/amap.md) | Community package | API key as the key query parameter | Community, live-tested by author |
 | [Arcade](recipes/arcade.md) | Hosted MCP | OAuth sign-in | Official vendor guide |
+| [Baby Papago (Taiwan)](recipes/baby-papago.md) | Hosted MCP | None | Community recipe, unverified |
 | [Blotato](recipes/blotato.md) | Hosted MCP | API key in blotato-api-key header | Official vendor guide |
+| [Blender (MCP for Blender)](recipes/blender.md) | Community package | None, private tailnet only | Community recipe, unverified |
 | [China Shopping](recipes/muse-china-shopping.md) | Community package | API key header | Community, live-tested |
 | [Composio Connect](recipes/composio.md) | Hosted MCP | API key header | Official vendor guide |
 | [Context7](recipes/context7.md) | Hosted MCP | None needed at low limits | Community recipe, unverified |
@@ -33,7 +35,9 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [Immich](recipes/immich.md) | Self-hosted | Scoped API key | Community recipe, unverified |
 | [Jellyfin](recipes/jellyfin.md) | Self-hosted | API key | Community recipe, unverified |
 | [macro102 textbook](recipes/macro102.md) | Hosted MCP | None | Academic project |
+| [Magnify](recipes/magnify.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
+| [OBS Studio](recipes/obs-studio.md) | Self-hosted | WebSocket password | Community recipe, unverified |
 | [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token / OAuth | Official project guide |
 | [Paperless-ngx](recipes/paperless-ngx.md) | Self-hosted | Token | Community recipe, unverified |
 | [Parallel Search](recipes/parallel.md) | Hosted MCP | None for search and fetch | Official vendor guide |

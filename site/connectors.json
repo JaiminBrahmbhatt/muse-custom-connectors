@@ -169,5 +169,29 @@
     "note": "It’s read-only unless you turn on replies.",
     "logo": "youtube.svg",
     "size": "72%"
+  },
+  "magnify": {
+    "name": "Magnify",
+    "does": "Search flights, check Mag Miles and gift cards.",
+    "need": "Your Magnify sign-in.",
+    "note": "It can book and buy, so approve the exact total first."
+  },
+  "blender": {
+    "name": "Blender",
+    "does": "Build 3D scenes in your Blender by describing them.",
+    "need": "Blender with the MCP for Blender addon, on your tailnet.",
+    "note": "No password on that port. Keep it private, never public."
+  },
+  "obs-studio": {
+    "name": "OBS Studio",
+    "does": "Build and switch OBS scenes by describing them.",
+    "need": "OBS with its WebSocket server on, and its password.",
+    "note": "It can go live. Nothing streams until you say so."
+  },
+  "baby-papago": {
+    "name": "Baby Papago",
+    "does": "Find nursing rooms and family toilets in Taiwan.",
+    "need": "Nothing. No sign-in.",
+    "note": "Public Taiwan open data, read-only."
   }
 }
