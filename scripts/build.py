@@ -2,9 +2,9 @@
 """Validate catalog.json, generate recipe pages, and build the website."""
 import json
 import pathlib
+import shutil
+import subprocess
 import sys
-
-import build_site
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 catalog = json.loads((ROOT / "catalog.json").read_text())
@@ -68,5 +68,11 @@ for entry in catalog["connectors"]:
     recipe.write_text("\n".join(lines))
 
 (ROOT / "docs" / "catalog.json").write_text(json.dumps(catalog, indent=2) + "\n")
-build_site.build(catalog)
+# The website is built from Astryx components, which needs Node.js. Packages install once.
+SITE = ROOT / "site"
+if not shutil.which("node"):
+    sys.exit("The website needs Node.js 20 or later: https://nodejs.org")
+if not (SITE / "node_modules").exists():
+    subprocess.run(["npm", "ci"], cwd=SITE, check=True)
+subprocess.run(["node", "build.mjs"], cwd=SITE, check=True)
 print(f"ok: {len(catalog['connectors'])} connectors")

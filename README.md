@@ -44,7 +44,7 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [Wati](recipes/wati.md) | Hosted MCP | OAuth | Official vendor guide |
 | [YouTube comments](recipes/youtube.md) | Self-hosted | Bearer token you create | Community recipe, unverified |
 
-Machine-readable catalog: [`catalog.json`](catalog.json). The website at [muse-custom-connectors.vercel.app](https://muse-custom-connectors.vercel.app) renders it with search and Open in Muse / copy-prompt buttons; source lives in [`site/`](site/template.html) as plain HTML, CSS and JavaScript, with plain-language copy and logos in [`connectors.json`](site/connectors.json). `python3 scripts/build.py` renders it into `docs/`, which Vercel and GitHub Pages serve.
+Machine-readable catalog: [`catalog.json`](catalog.json). The website at [muse-custom-connectors.vercel.app](https://muse-custom-connectors.vercel.app) renders it with search and Open in Muse / copy-prompt buttons; source lives in [`site/`](site/page.mjs) and is made of [Astryx](https://astryx.atmeta.com/) components, with plain-language copy and logos in [`connectors.json`](site/connectors.json). `python3 scripts/build.py` renders it to ready-made HTML in `docs/`, which Vercel and GitHub Pages serve, so visitors never download React. The site's own theme is [`theme.js`](site/theme.js); the other themes in the menu come from Astryx.
 
 ## Self-hosted pattern
 

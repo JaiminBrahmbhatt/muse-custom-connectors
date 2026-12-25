@@ -1,0 +1,150 @@
+// Renders the site into docs/: one ready-made page, plus one small stylesheet per extra theme.
+import {execFileSync} from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath, pathToFileURL} from 'node:url';
+import postcss from 'postcss';
+import parseSelector from 'postcss-selector-parser';
+import React from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import {Theme} from '@astryxdesign/core/theme';
+import {Page} from './page.mjs';
+
+const SITE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.dirname(SITE), DOCS = path.join(ROOT, 'docs');
+const REPO = 'https://github.com/JaiminBrahmbhatt/muse-custom-connectors';
+const read = (...p) => fs.readFileSync(path.join(...p), 'utf8');
+const pkg = name => path.join(SITE, 'node_modules/@astryxdesign', name);
+const TINTS = ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'];
+const THEMES = [['muse', 'Muse'], ['neutral', 'Neutral'], ['stone', 'Stone'], ['matcha', 'Matcha'], ['butter', 'Butter'], ['chocolate', 'Chocolate'], ['y2k', 'Y2K'], ['gothic', 'Gothic', 'dark']];
+
+/* ---- Connectors ---- */
+
+// A packaged recipe keeps its complete prompt in a file, so put that on the page.
+const fullPrompt = e => {
+  if (path.basename(e.recipe) !== 'setup-prompt.md') return e.prompt;
+  return `${read(ROOT, e.recipe).split('\n').slice(1).join('\n').trim()}\n\nThe package mentioned above is this folder: ${REPO}/tree/main/${path.dirname(e.recipe)}`;
+};
+const extras = JSON.parse(read(SITE, 'connectors.json'));
+const connectors = Object.fromEntries(JSON.parse(read(ROOT, 'catalog.json')).connectors.map(e => {
+  const x = extras[e.id] ?? {};
+  return [e.id, {
+    title: x.name ?? e.name, does: x.does ?? e.summary, need: x.need ?? e.auth, note: x.note ?? e.risk,
+    logo: x.logo ? `logos/${x.logo}` : '', size: x.size ?? '100%',
+    tile: x.tile ?? (x.logo ? '#fff' : TINTS[[...e.id].reduce((n, ch) => n + ch.codePointAt(0), 0) % TINTS.length]),
+    prompt: fullPrompt(e), source: e.source.startsWith('http') ? e.source : '',
+    text: `${e.name} ${x.name ?? ''} ${e.summary} ${x.does ?? ''}`.toLowerCase(),
+  }];
+}).sort(([, a], [, b]) => a.title.toLowerCase() < b.title.toLowerCase() ? -1 : 1));
+
+/* ---- Themes ---- */
+
+const out = path.join(SITE, '.build');
+fs.mkdirSync(out, {recursive: true});
+execFileSync(process.execPath, [path.join(SITE, 'node_modules/.bin/astryx'), 'theme', 'build', 'theme.js', '--out', '.build/muse.css'], {cwd: SITE, stdio: 'pipe'});
+const {museTheme} = await import(pathToFileURL(path.join(out, 'muse.js')));
+const themeCss = slug => slug === 'muse' ? read(out, 'muse.css') : read(pkg(`theme-${slug}`), 'dist/theme.css');
+
+const swatch = slug => {
+  const vars = {};
+  postcss.parse(themeCss(slug)).walkDecls(/^--color-/, d => { vars[d.prop] ??= d.value; });
+  const value = n => vars[n].replace(/var\((--[\w-]+)\)/g, (_, v) => value(v));
+  return {body: value('--color-background-body'), accent: value('--color-accent')};
+};
+const themes = THEMES.map(([slug, name, only]) => ({slug, name, only, ...swatch(slug)}));
+
+/* ---- Page ---- */
+
+const app = renderToStaticMarkup(React.createElement(Theme, {theme: museTheme}, React.createElement(Page, {connectors, themes, repo: REPO})))
+  .replace(/<link rel="preload"[^>]*>/g, '') // React's image hints; the page is small enough without them
+  .replace(/^<div[^>]*data-astryx-theme=[^>]*>([\s\S]*)<\/div>$/, '$1'); // the theme sits on <html> instead of a wrapper
+if (app.includes('data-astryx-theme=')) throw new Error('The theme wrapper is still on the page, so other themes would not apply.');
+
+/* ---- Styles: keep only what this page uses ---- */
+
+const classes = new Set([...app.matchAll(/class="([^"]*)"/g)].flatMap(m => m[1].split(/\s+/)));
+const tags = new Set(['html', 'body', ...[...app.matchAll(/<([a-z][\w-]*)/gi)].map(m => m[1].toLowerCase())]);
+const used = selector => {
+  // Every part of the selector must be on the page; inside :is(), :where() and :not() anything goes unless all of it is missing.
+  const has = n => n.type === 'class' ? classes.has(n.value)
+    : n.type === 'tag' ? tags.has(n.value.toLowerCase())
+    : n.type === 'attribute' && /^data-(astryx-(?!theme)|variant|size$|type$|level$)/.test(n.attribute) ? app.includes(n.value ? `${n.attribute}="${n.value}"` : n.attribute)
+    : n.type === 'pseudo' && /^:(is|where)$/.test(n.value) ? n.nodes.some(part => part.nodes.every(has)) : true;
+  let ok;
+  parseSelector(s => { ok = s.nodes.every(part => part.nodes.every(has)); }).processSync(selector);
+  return ok;
+};
+// Older browsers lack @scope, so write each theme's scope into its selectors.
+const flattenScope = root => root.walkAtRules('scope', at => {
+  const scope = at.params.match(/\[data-astryx-theme="[^"]+"\]/)[0];
+  at.walkRules(rule => {
+    rule.selectors = rule.selectors.map(s => s.includes(':scope') ? s.replaceAll(':scope', scope) : `:where(${scope}) ${s}`);
+  });
+  at.replaceWith(at.nodes);
+});
+const purge = css => {
+  const root = postcss.parse(css);
+  root.walkComments(c => { c.remove(); });
+  flattenScope(root);
+  root.walkRules(rule => {
+    if (rule.parent.type === 'atrule' && /keyframes$/.test(rule.parent.name)) return;
+    const keep = rule.selectors.filter(used);
+    if (keep.length) rule.selectors = keep; else rule.remove();
+  });
+  return root;
+};
+const siteCss = read(SITE, 'site.css'), appJs = read(SITE, 'app.js');
+const base = [purge(read(pkg('core'), 'src/reset.css')), purge(read(pkg('core'), 'dist/astryx.css'))];
+const tidy = (roots, extra) => {
+  // Drop unused variables, animations and then-empty blocks, until nothing more goes.
+  for (let changed = true; changed;) {
+    changed = false;
+    const text = [...roots, ...extra].map(String).join('\n') + app;
+    const refs = new Set([...text.matchAll(/var\(\s*(--[\w-]+)/g)].map(m => m[1]));
+    const drop = n => { n.remove(); changed = true; };
+    for (const root of roots) {
+      root.walkDecls(/^--/, d => { if (!refs.has(d.prop)) drop(d); });
+      root.walkAtRules(a => {
+        if (a.name === 'property' ? !refs.has(a.params) : /keyframes$/.test(a.name) ? !new RegExp(`[:\\s,]${a.params}[\\s,;}]`).test(text.replaceAll(`keyframes ${a.params}`, '')) : a.nodes?.length === 0) drop(a);
+      });
+      root.walkRules(r => { if (!r.nodes.length) drop(r); });
+    }
+  }
+};
+const squeeze = css => String(css).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{};])\s*/g, '$1').replace(/,\s+/g, ',').replace(/;}/g, '}').trim();
+
+const muse = purge(themeCss('muse'));
+tidy([...base, muse], [siteCss]);
+const css = '@layer reset,astryx-base,astryx-theme;' + [...base, muse, siteCss].map(squeeze).join('').replaceAll('@layer reset,astryx-base,astryx-theme;', '');
+
+fs.rmSync(path.join(DOCS, 'themes'), {recursive: true, force: true});
+fs.mkdirSync(path.join(DOCS, 'themes'), {recursive: true});
+for (const {slug} of themes.slice(1)) {
+  const theme = purge(themeCss(slug));
+  tidy([theme], [...base, siteCss]);
+  const body = squeeze(theme);
+  // Ship only the Latin files of the fonts the page uses. Figtree is already on the site.
+  const dir = pkg(`theme-${slug}`), fonts = [];
+  postcss.parse(read(dir, 'fonts.css')).walkAtRules('font-face', face => {
+    const get = p => { let v; face.walkDecls(p, d => { v = d.value; }); return v; };
+    const family = get('font-family').replace(/["']/g, ''), file = get('src').match(/fonts\/([\w.-]+woff2)/)[1];
+    if (family === 'Figtree' || /-(latin-ext|vietnamese|cyrillic|greek|arabic|devanagari)/.test(file)) return;
+    if (!new RegExp(`font-family[\\w-]*:[^;}]*${family}`).test(body)) return;
+    fonts.push(`@font-face{font-family:"${family}";src:url(${file}) format("woff2");font-weight:${get('font-weight')};font-display:swap}`);
+    fs.copyFileSync(path.join(dir, 'fonts', file), path.join(DOCS, 'themes', file));
+    const licence = `${file.split('-latin')[0]}.LICENSE.txt`;
+    fs.copyFileSync(path.join(dir, 'fonts', licence), path.join(DOCS, 'themes', licence));
+  });
+  fs.writeFileSync(path.join(DOCS, 'themes', `${slug}.css`), fonts.join('') + body + '\n');
+}
+
+/* ---- Write ---- */
+
+const data = JSON.stringify(Object.fromEntries(Object.entries(connectors).map(([id, {text, ...c}]) => [id, c]))).replaceAll('<', '\\u003c');
+const js = s => s.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).join('\n');
+const page = Object.entries({css, app, data, early: js(read(SITE, 'early.js')), js: js(appJs)})
+  .reduce((html, [key, value]) => html.replace(`{{${key}}}`, () => value), read(SITE, 'shell.html'));
+fs.writeFileSync(path.join(DOCS, 'index.html'), page);
+for (const folder of fs.readdirSync(path.join(SITE, 'static'))) {
+  fs.rmSync(path.join(DOCS, folder), {recursive: true, force: true});
+  fs.cpSync(path.join(SITE, 'static', folder), path.join(DOCS, folder), {recursive: true});
+}
