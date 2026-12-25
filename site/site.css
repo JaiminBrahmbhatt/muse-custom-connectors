@@ -108,7 +108,7 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 .swap { font-size: 16px; }
 .text { max-height: 236px; margin-top: 8px; overflow: auto; padding: 14px 16px; border-radius: min(var(--radius-element), 14px); background: color-mix(in srgb, var(--color-text-primary) 7%, transparent); font-size: 16px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 30px 26px; }
-.actions > * { flex: 1 1 130px; padding-inline: 10px; }
+.actions > * { flex: 1 1 auto; min-width: max-content; padding-inline: 14px; }
 .paste { padding: 12px 30px 0; color: var(--soft); font-size: 15px; line-height: 1.4; }
 .fail { margin-bottom: 8px; font-size: 15px; }
 .source { padding: 12px 0; font-size: 16px; }
