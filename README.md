@@ -56,7 +56,7 @@ Machine-readable catalog: [`catalog.json`](catalog.json). The website at [muse-c
 
 ## Self-hosted pattern
 
-Seerr, Home Assistant, Immich, Paperless-ngx, Jellyfin, n8n, and OpenLore share one setup shape. See [docs/self-hosted.md](docs/self-hosted.md): an HTTPS hostname Muse can reach (Tailscale Serve on a MagicDNS name works well), a scoped credential for a dedicated Muse user, and a read-only verification call before any write. Muse only injects a saved key into HTTPS requests to a registered hostname, never to an IP address or plain HTTP.
+Seerr, Home Assistant, Immich, Paperless-ngx, Jellyfin, n8n, and OpenLore share one setup shape. See [guides/self-hosted.md](guides/self-hosted.md): an HTTPS hostname Muse can reach (Tailscale Serve on a MagicDNS name works well), a scoped credential for a dedicated Muse user, and a read-only verification call before any write. Muse only injects a saved key into HTTPS requests to a registered hostname, never to an IP address or plain HTTP.
 
 ## Maturity labels
 

@@ -7,6 +7,7 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+CHECK = "--check" in sys.argv[1:]
 catalog = json.loads((ROOT / "catalog.json").read_text())
 
 required = {"id", "name", "category", "summary", "transport", "auth",
@@ -19,6 +20,10 @@ for entry in catalog["connectors"]:
     if entry["id"] in ids:
         sys.exit(f"duplicate id {entry['id']}")
     ids.add(entry["id"])
+    if CHECK:
+        if not (ROOT / entry["recipe"]).exists():
+            sys.exit(f"{entry['id']}: recipe file {entry['recipe']} does not exist")
+        continue
     if entry["id"] == "seerr":
         continue
     recipe = ROOT / entry["recipe"]
@@ -66,6 +71,17 @@ for entry in catalog["connectors"]:
         "",
     ]
     recipe.write_text("\n".join(lines))
+
+extras = json.loads((ROOT / "site" / "connectors.json").read_text())
+if set(extras) != ids:
+    sys.exit(f"site/connectors.json ids differ from catalog: "
+             f"missing {sorted(ids - set(extras))}, extra {sorted(set(extras) - ids)}")
+for cid, extra in extras.items():
+    if extra.get("logo") and not (ROOT / "site" / "static" / "logos" / extra["logo"]).exists():
+        sys.exit(f"{cid}: logo {extra['logo']} does not exist")
+if CHECK:
+    print(f"ok: {len(catalog['connectors'])} connectors valid")
+    sys.exit(0)
 
 (ROOT / "docs" / "catalog.json").write_text(json.dumps(catalog, indent=2) + "\n")
 # The website is built from Astryx components, which needs Node.js. Packages install once.

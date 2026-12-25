@@ -15,7 +15,7 @@ const REPO = 'https://github.com/JaiminBrahmbhatt/muse-custom-connectors';
 const read = (...p) => fs.readFileSync(path.join(...p), 'utf8');
 const pkg = name => path.join(SITE, 'node_modules/@astryxdesign', name);
 const TINTS = ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'];
-const THEMES = [['muse', 'Muse'], ['neutral', 'Neutral'], ['stone', 'Stone'], ['matcha', 'Matcha'], ['butter', 'Butter'], ['chocolate', 'Chocolate'], ['y2k', 'Y2K'], ['gothic', 'Gothic', 'dark']];
+const THEMES = [['muse', 'Muse'], ['neutral', 'Neutral'], ['matcha', 'Matcha']];
 
 /* ---- Connectors ---- */
 
