@@ -253,20 +253,6 @@
       "attribution": "Found via @29meat_ai on X, https://x.com/29meat_ai/status/2130152125649097205, 2026-12-24"
     },
     {
-      "auth": "OAuth sign-in",
-      "category": "Hosted MCP",
-      "id": "linear",
-      "maturity": "Community recipe, unverified",
-      "name": "Linear",
-      "prompt": "Create a custom connector named linear for the remote MCP server at https://mcp.linear.app/mcp/readonly over streamable HTTP, using OAuth sign-in. Use exactly this read-only address. Open the sign-in so I can approve it, then list its tools and show me the open issues assigned to me.",
-      "recipe": "recipes/linear.md",
-      "risk": "Work data. This prompt uses the read-only address, so Muse cannot change anything in Linear.",
-      "source": "https://linear.app/docs/mcp",
-      "summary": "Search and read your Linear issues, projects and comments.",
-      "transport": "Remote streamable HTTP MCP at https://mcp.linear.app/mcp/readonly",
-      "attribution": "Found via a Reddit demo listed on shipwithmuse.live, https://shipwithmuse.live/builds/linear-connector-built-by-muse-in-under-a-minute, 2026-12-24"
-    },
-    {
       "auth": "None for search and fetch, optional API key as Bearer token",
       "category": "Hosted MCP",
       "id": "parallel",
@@ -279,20 +265,6 @@
       "summary": "Give Muse a dedicated web search and page reader. Free to start, no account.",
       "transport": "Remote streamable HTTP MCP at https://mcp.parallel.ai/mcp",
       "attribution": "Found via @Akki_AI7 on X, https://x.com/Akki_AI7/status/2125511159860052117, 2026-12-24"
-    },
-    {
-      "auth": "OAuth sign-in, no API key",
-      "category": "Hosted MCP",
-      "id": "postiz",
-      "maturity": "Official vendor guide",
-      "name": "Postiz",
-      "prompt": "Create a custom connector named postiz for the remote MCP server at https://mcp.postiz.com/mcp-oauth-dynamic over streamable HTTP, using OAuth sign-in. Send me the sign-in link so I can approve it. After connecting, list my connected channels. Do not schedule or publish anything without showing me the exact text, channel, and time first.",
-      "recipe": "recipes/postiz.md",
-      "risk": "Public posting. Approve the exact text, channel and time before anything is scheduled.",
-      "source": "https://postiz.com/blog/meta-muse-ai-connectors-schedule-social-media-posts",
-      "summary": "Plan and schedule social posts across the channels you connect in Postiz.",
-      "transport": "Remote streamable HTTP MCP at https://mcp.postiz.com/mcp-oauth-dynamic",
-      "attribution": "Found via shipwithmuse.live, 2026-12-24"
     },
     {
       "auth": "API key as Bearer token",

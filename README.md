@@ -32,14 +32,12 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [Home Assistant](recipes/home-assistant.md) | Self-hosted | OAuth | Community recipe, unverified |
 | [Immich](recipes/immich.md) | Self-hosted | Scoped API key | Community recipe, unverified |
 | [Jellyfin](recipes/jellyfin.md) | Self-hosted | API key | Community recipe, unverified |
-| [Linear](recipes/linear.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
 | [macro102 textbook](recipes/macro102.md) | Hosted MCP | None | Academic project |
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
 | [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token / OAuth | Official project guide |
 | [Paperless-ngx](recipes/paperless-ngx.md) | Self-hosted | Token | Community recipe, unverified |
 | [Parallel Search](recipes/parallel.md) | Hosted MCP | None for search and fetch | Official vendor guide |
 | [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
-| [Postiz](recipes/postiz.md) | Hosted MCP | OAuth sign-in | Official vendor guide |
 | [Seerr](recipes/seerr/README.md) | Self-hosted | API key + limited user header | Verified |
 | [Splitwise](recipes/splitwise.md) | Community package | API key as Bearer token | Community package, code reviewed |
 | [TickTick](recipes/ticktick.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |

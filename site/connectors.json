@@ -142,27 +142,11 @@
     "logo": "google-maps.svg",
     "size": "66%"
   },
-  "linear": {
-    "name": "Linear",
-    "does": "Search and read your Linear issues.",
-    "need": "Your Linear sign-in.",
-    "note": "This one is read-only, so Muse can’t change your issues.",
-    "logo": "linear.svg",
-    "size": "62%"
-  },
   "parallel": {
     "name": "Parallel Search",
     "does": "Search the web and read pages.",
     "need": "Nothing to start. It’s free without an account.",
     "note": "Your searches go to Parallel."
-  },
-  "postiz": {
-    "name": "Postiz",
-    "does": "Plan and schedule social posts.",
-    "need": "Your Postiz sign-in.",
-    "note": "Posts are public. Check the text, channel and time before you approve.",
-    "logo": "postiz.svg",
-    "size": "70%"
   },
   "splitwise": {
     "name": "Splitwise",

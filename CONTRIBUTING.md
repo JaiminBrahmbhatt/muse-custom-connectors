@@ -10,6 +10,7 @@ That validates the catalog, generates the recipe page under `recipes/`, and buil
 
 ## Entry requirements
 
+- **Not already official**: check Muse's official connector catalog first. If Muse already offers an official connector for the same service, do not add a custom recipe for it; a different service that merely does a similar job is fine.
 - **Source-backed and attributed**: link the official API/MCP docs or the project repository as `source`. When a recipe was found through a person or post, record it in `attribution` with the author handle, platform, post link, and date found, for example "Found via @handle on Threads, <post URL>, 2026-12-24". Credit the finder, verify against the primary source, and do not copy large text or code from a source whose license does not allow it; link instead.
 - **Exact boundaries**: transport, endpoint shape, auth type and header placement, and which hosts the credential may go to.
 - **Setup prompt**: one paste-able prompt that tells Muse the service, endpoint, and auth, says to collect the credential through the secure flow and never in chat, and ends with a read-only verification step.
