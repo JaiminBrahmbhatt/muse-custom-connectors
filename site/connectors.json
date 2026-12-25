@@ -60,7 +60,9 @@
     "name": "Wati",
     "does": "Work with WhatsApp contacts, chats and campaigns.",
     "need": "Your Wati sign-in.",
-    "note": "Muse can message customers. Read each draft before it goes out."
+    "note": "Muse can message customers. Read each draft before it goes out.",
+    "logo": "wati.svg",
+    "size": "100%"
   },
   "openlore": {
     "name": "OpenLore",
@@ -98,19 +100,25 @@
     "name": "Amap",
     "does": "Find places and routes in China.",
     "need": "A free Amap developer key (Web Service type).",
-    "note": "Your searches and start point go to Amap. This installs community code."
+    "note": "Your searches and start point go to Amap. This installs community code.",
+    "logo": "amap.svg",
+    "size": "84%"
   },
   "arcade": {
     "name": "Arcade",
     "does": "Bring your work apps through one gateway.",
     "need": "An Arcade gateway with the tools you want.",
-    "note": "Muse can use every tool in the gateway, so start with a few."
+    "note": "Muse can use every tool in the gateway, so start with a few.",
+    "logo": "arcade.svg",
+    "size": "100%"
   },
   "blotato": {
     "name": "Blotato",
     "does": "Schedule posts to your social accounts.",
     "need": "A Blotato API key.",
-    "note": "Posts are public. Check the text, account and time before you approve."
+    "note": "Posts are public. Check the text, account and time before you approve.",
+    "logo": "blotato.svg",
+    "size": "84%"
   },
   "context7": {
     "name": "Context7",
@@ -124,7 +132,9 @@
     "name": "DeepWiki",
     "does": "Ask how any public GitHub project works.",
     "need": "Nothing. It’s free and public.",
-    "note": "Answers are AI-written, so check important ones against the code."
+    "note": "Answers are AI-written, so check important ones against the code.",
+    "logo": "deepwiki.svg",
+    "size": "72%"
   },
   "garmin": {
     "name": "Garmin",
@@ -146,13 +156,17 @@
     "name": "Parallel Search",
     "does": "Search the web and read pages.",
     "need": "Nothing to start. It’s free without an account.",
-    "note": "Your searches go to Parallel."
+    "note": "Your searches go to Parallel.",
+    "logo": "parallel.svg",
+    "size": "72%"
   },
   "splitwise": {
     "name": "Splitwise",
     "does": "See who owes what and add shared expenses.",
     "need": "Splitwise Pro and an API key.",
-    "note": "The key has full account access. This installs community code."
+    "note": "The key has full account access. This installs community code.",
+    "logo": "splitwise.svg",
+    "size": "100%"
   },
   "ticktick": {
     "name": "TickTick",
@@ -174,19 +188,25 @@
     "name": "Magnify",
     "does": "Search flights, check Mag Miles and gift cards.",
     "need": "Your Magnify sign-in.",
-    "note": "It can book and buy, so approve the exact total first."
+    "note": "It can book and buy, so approve the exact total first.",
+    "logo": "magnify.svg",
+    "size": "84%"
   },
   "blender": {
     "name": "Blender",
     "does": "Build 3D scenes in your Blender by describing them.",
     "need": "Blender with the MCP for Blender addon, on your tailnet.",
-    "note": "No password on that port. Keep it private, never public."
+    "note": "No password on that port. Keep it private, never public.",
+    "logo": "blender.svg",
+    "size": "72%"
   },
   "obs-studio": {
     "name": "OBS Studio",
     "does": "Build and switch OBS scenes by describing them.",
     "need": "OBS with its WebSocket server on, and its password.",
-    "note": "It can go live. Nothing streams until you say so."
+    "note": "It can go live. Nothing streams until you say so.",
+    "logo": "obs-studio.svg",
+    "size": "72%"
   },
   "baby-papago": {
     "name": "Baby Papago",
@@ -198,24 +218,32 @@
     "name": "Desktop Commander",
     "does": "Reach files and terminal on your own computer.",
     "need": "The device agent running on your computer, OAuth sign-in.",
-    "note": "Full access to that machine. Approve every command."
+    "note": "Full access to that machine. Approve every command.",
+    "logo": "desktop-commander-remote.svg",
+    "size": "100%"
   },
   "openrouter": {
     "name": "OpenRouter",
     "does": "Ask hundreds of AI models with one key.",
     "need": "An OpenRouter API key with a credit limit.",
-    "note": "Paid models cost credits. Muse asks first."
+    "note": "Paid models cost credits. Muse asks first.",
+    "logo": "openrouter.svg",
+    "size": "72%"
   },
   "polar": {
     "name": "Polar",
     "does": "Check products, orders and subscriptions in your store.",
     "need": "A scoped Polar organization token.",
-    "note": "It can refund and change prices, so changes need your yes."
+    "note": "It can refund and change prices, so changes need your yes.",
+    "logo": "polar.svg",
+    "size": "84%"
   },
   "resend": {
     "name": "Resend",
     "does": "Send email from your own domain.",
     "need": "A sending-only Resend key and a verified domain.",
-    "note": "You approve the exact email before it sends."
+    "note": "You approve the exact email before it sends.",
+    "logo": "resend.svg",
+    "size": "72%"
   }
 }
