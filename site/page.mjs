@@ -37,6 +37,7 @@ const Hero = ({connectors}) => {
     h('div', {className: 'pitch'},
       h(Heading, {level: 1}, 'Connect your apps to Muse'),
       h(Text, {as: 'p', display: 'block', type: 'large', weight: 'normal', color: 'secondary'}, 'Pick an app and send its setup prompt. Muse builds the connection and checks that it works.'),
+      h(Text, {as: 'p', display: 'block', color: 'secondary'}, 'These are community custom connectors, not Muse’s official list. For apps Muse already supports, check Settings, then Connectors, in Muse first.'),
       h(Button, {label: 'Browse connectors', variant: 'primary', size: 'lg', href: '#connectors'})),
     h('div', {className: 'map', 'aria-hidden': true},
       h('svg', {viewBox: '0 0 480 420', fill: 'none'},
