@@ -60,9 +60,7 @@
     "name": "Wati",
     "does": "Work with WhatsApp contacts, chats and campaigns.",
     "need": "Your Wati sign-in.",
-    "note": "Muse can message customers. Read each draft before it goes out.",
-    "logo": "wati-placeholder.svg",
-    "size": "100%"
+    "note": "Muse can message customers. Read each draft before it goes out."
   },
   "openlore": {
     "name": "OpenLore",
@@ -85,9 +83,7 @@
     "name": "China Shopping",
     "does": "Compare prices on Taobao, JD and Pinduoduo.",
     "need": "A Haina API key, which needs approval.",
-    "note": "It can’t order or pay. Check the final price on the product page.",
-    "logo": "shopping-placeholder.svg",
-    "size": "100%"
+    "note": "It can’t order or pay. Check the final price on the product page."
   },
   "pi-muse-connector": {
     "name": "Pi Muse",
@@ -97,5 +93,97 @@
     "logo": "pi.svg",
     "size": "92%",
     "tile": "#0c1440"
+  },
+  "amap": {
+    "name": "Amap",
+    "does": "Find places and routes in China.",
+    "need": "A free Amap developer key (Web Service type).",
+    "note": "Your searches and start point go to Amap. This installs community code."
+  },
+  "arcade": {
+    "name": "Arcade",
+    "does": "Bring your work apps through one gateway.",
+    "need": "An Arcade gateway with the tools you want.",
+    "note": "Muse can use every tool in the gateway, so start with a few."
+  },
+  "blotato": {
+    "name": "Blotato",
+    "does": "Schedule posts to your social accounts.",
+    "need": "A Blotato API key.",
+    "note": "Posts are public. Check the text, account and time before you approve."
+  },
+  "context7": {
+    "name": "Context7",
+    "does": "Look up current docs for code libraries.",
+    "need": "Nothing to start. A free key raises the limits.",
+    "note": "Your questions go to Context7, so leave private code out.",
+    "logo": "context7.webp",
+    "size": "100%"
+  },
+  "deepwiki": {
+    "name": "DeepWiki",
+    "does": "Ask how any public GitHub project works.",
+    "need": "Nothing. It’s free and public.",
+    "note": "Answers are AI-written, so check important ones against the code."
+  },
+  "garmin": {
+    "name": "Garmin",
+    "does": "Ask about your sleep, heart rate and training.",
+    "need": "Your own copy running on a free Cloudflare account.",
+    "note": "Unofficial, not made by Garmin. Your data stays in your own account.",
+    "logo": "garmin.svg",
+    "size": "72%"
+  },
+  "google-maps": {
+    "name": "Google Maps",
+    "does": "Find places, routes and weather.",
+    "need": "A Google Maps API key with billing on.",
+    "note": "Google can charge for use, so set a limit on the key.",
+    "logo": "google-maps.svg",
+    "size": "66%"
+  },
+  "linear": {
+    "name": "Linear",
+    "does": "Search and read your Linear issues.",
+    "need": "Your Linear sign-in.",
+    "note": "This one is read-only, so Muse can’t change your issues.",
+    "logo": "linear.svg",
+    "size": "62%"
+  },
+  "parallel": {
+    "name": "Parallel Search",
+    "does": "Search the web and read pages.",
+    "need": "Nothing to start. It’s free without an account.",
+    "note": "Your searches go to Parallel."
+  },
+  "postiz": {
+    "name": "Postiz",
+    "does": "Plan and schedule social posts.",
+    "need": "Your Postiz sign-in.",
+    "note": "Posts are public. Check the text, channel and time before you approve.",
+    "logo": "postiz.svg",
+    "size": "70%"
+  },
+  "splitwise": {
+    "name": "Splitwise",
+    "does": "See who owes what and add shared expenses.",
+    "need": "Splitwise Pro and an API key.",
+    "note": "The key has full account access. This installs community code."
+  },
+  "ticktick": {
+    "name": "TickTick",
+    "does": "Manage your tasks, lists and habits.",
+    "need": "Your TickTick sign-in.",
+    "note": "Muse can change and complete tasks, so check before you approve.",
+    "logo": "ticktick.svg",
+    "size": "66%"
+  },
+  "youtube": {
+    "name": "YouTube",
+    "does": "Read and sort new comments on your channel.",
+    "need": "Your own copy on a free Cloudflare account, and a YouTube API key.",
+    "note": "It’s read-only unless you turn on replies.",
+    "logo": "youtube.svg",
+    "size": "72%"
   }
 }

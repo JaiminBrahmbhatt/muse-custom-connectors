@@ -1,0 +1,25 @@
+# Amap (Gaode Maps)
+
+Search places in China, plan routes, check weather and get tap-to-navigate links through the official Amap MCP server.
+
+- Category: Community package
+- Transport: Remote streamable HTTP MCP at https://mcp.amap.com/mcp
+- Auth: API key as the key query parameter, Web Service key type
+- Maturity: Community, live-tested by author
+- Risk: Low to medium. Read-only tools, but place searches and your start point go to Amap. The package was reviewed at the pinned commit only.
+- Source: https://github.com/tan000tan/amap-for-muse
+- Found via: Found on GitHub, 2026-12-24
+
+## Setup prompt
+
+Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+
+```text
+Install the custom connector in this repo for me: https://github.com/tan000tan/amap-for-muse at commit 237836eb39fd47740760aea4d4ca0f327d9809c0. Follow its README and put the connector folder at ~/workspace/custom-connectors/custom.amap/. Then ask me for my Amap Web Service API key through the secure credential flow; do not ask me to paste the key in chat. The only API host is mcp.amap.com. Run list-tools to verify, then try one place search and show me the result.
+```
+
+## Safety
+
+- Start read-only and verify with a harmless call before any write.
+- Use the least-privilege credential the service offers.
+- Ask before actions that change data, send messages, or spend money.

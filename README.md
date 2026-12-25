@@ -20,18 +20,31 @@ This is an independent community project. It is not affiliated with, endorsed by
 
 | Connector | Category | Auth | Maturity |
 | --- | --- | --- | --- |
-| [Seerr](recipes/seerr/README.md) | Self-hosted | API key + limited user header | Verified |
-| [Composio Connect](recipes/composio.md) | Hosted MCP | API key header | Official vendor guide |
-| [Wati](recipes/wati.md) | Hosted MCP | OAuth | Official vendor guide |
-| [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token / OAuth | Official project guide |
+| [Amap (Gaode Maps)](recipes/amap.md) | Community package | API key as the key query parameter | Community, live-tested by author |
+| [Arcade](recipes/arcade.md) | Hosted MCP | OAuth sign-in | Official vendor guide |
+| [Blotato](recipes/blotato.md) | Hosted MCP | API key in blotato-api-key header | Official vendor guide |
 | [China Shopping](recipes/muse-china-shopping.md) | Community package | API key header | Community, live-tested |
-| [macro102 textbook](recipes/macro102.md) | Hosted MCP | None | Academic project |
+| [Composio Connect](recipes/composio.md) | Hosted MCP | API key header | Official vendor guide |
+| [Context7](recipes/context7.md) | Hosted MCP | None needed at low limits | Community recipe, unverified |
+| [DeepWiki](recipes/deepwiki.md) | Hosted MCP | None | Community recipe, unverified |
+| [Garmin](recipes/garmin.md) | Self-hosted | OAuth sign-in on your own server | Official project guide |
+| [Google Maps](recipes/google-maps.md) | Hosted MCP | API key in X-Goog-Api-Key header | Community recipe, unverified |
 | [Home Assistant](recipes/home-assistant.md) | Self-hosted | OAuth | Community recipe, unverified |
 | [Immich](recipes/immich.md) | Self-hosted | Scoped API key | Community recipe, unverified |
-| [Paperless-ngx](recipes/paperless-ngx.md) | Self-hosted | Token | Community recipe, unverified |
 | [Jellyfin](recipes/jellyfin.md) | Self-hosted | API key | Community recipe, unverified |
+| [Linear](recipes/linear.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
+| [macro102 textbook](recipes/macro102.md) | Hosted MCP | None | Academic project |
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
+| [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token / OAuth | Official project guide |
+| [Paperless-ngx](recipes/paperless-ngx.md) | Self-hosted | Token | Community recipe, unverified |
+| [Parallel Search](recipes/parallel.md) | Hosted MCP | None for search and fetch | Official vendor guide |
 | [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
+| [Postiz](recipes/postiz.md) | Hosted MCP | OAuth sign-in | Official vendor guide |
+| [Seerr](recipes/seerr/README.md) | Self-hosted | API key + limited user header | Verified |
+| [Splitwise](recipes/splitwise.md) | Community package | API key as Bearer token | Community package, code reviewed |
+| [TickTick](recipes/ticktick.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
+| [Wati](recipes/wati.md) | Hosted MCP | OAuth | Official vendor guide |
+| [YouTube comments](recipes/youtube.md) | Self-hosted | Bearer token you create | Community recipe, unverified |
 
 Machine-readable catalog: [`catalog.json`](catalog.json). The website at [muse-custom-connectors.vercel.app](https://muse-custom-connectors.vercel.app) renders it with search and Open in Muse / copy-prompt buttons; source lives in [`site/`](site/template.html) as plain HTML, CSS and JavaScript, with plain-language copy and logos in [`connectors.json`](site/connectors.json). `python3 scripts/build.py` renders it into `docs/`, which Vercel and GitHub Pages serve.
 
@@ -44,8 +57,13 @@ Seerr, Home Assistant, Immich, Paperless-ngx, Jellyfin, n8n, and OpenLore share 
 - **Verified**: installed and live-tested end to end by a contributor, with the verification described in the recipe.
 - **Official vendor/project guide**: the service itself publishes Muse setup instructions.
 - **Community, live-tested**: a community package whose author reports live verification.
+- **Community package, code reviewed**: community code read at the pinned commit, not yet live-tested.
 - **Community recipe, unverified**: derived from official API/MCP docs, not yet live-tested. Pull requests that verify one are very welcome.
 - **Link only**: listed for awareness with a risk note; no setup prompt is copied.
+
+## Likes
+
+The website sorts A to Z, or by likes. Counts live in a Redis database connected to the Vercel project (Storage, then Upstash for Redis), which sets `KV_REST_API_URL` and `KV_REST_API_TOKEN` for [`api/likes.js`](api/likes.js). Until one is connected, the website hides likes and the Popular sort.
 
 ## Related projects
 

@@ -40,11 +40,17 @@
   <section class="wrap" id="connectors" aria-labelledby="connectors-title">
     <div class="bar">
       <h2 id="connectors-title">Connectors</h2>
+      <div class="tools">
+      <div class="sort" role="group" aria-label="Sort connectors" hidden>
+        <button type="button" data-sort="name" aria-pressed="true">A to Z</button>
+        <button type="button" data-sort="likes" aria-pressed="false">Popular</button>
+      </div>
       <label class="search" hidden>
         <span class="sr">Search connectors</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg>
         <input type="search" placeholder="Search apps or photos…" autocomplete="off">
       </label>
+      </div>
     </div>
     <ul class="list">
 {{items}}
@@ -68,7 +74,7 @@
 <dialog aria-labelledby="sheet-title">
   <div class="sheet">
     <form method="dialog"><button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
-    <div class="sheet-top"><span class="tile"><img alt="" width="72" height="72"></span><div><h2 id="sheet-title" tabindex="-1"></h2><p data-f="does"></p></div></div>
+    <div class="sheet-top"><span class="tile"></span><div><h2 id="sheet-title" tabindex="-1"></h2><p data-f="does"></p></div></div>
     <dl><dt>You’ll need</dt><dd data-f="need"></dd><dt>Good to know</dt><dd data-f="note"></dd></dl>
     <section class="prompt" aria-labelledby="prompt-title">
       <h3 id="prompt-title">Setup prompt</h3>
