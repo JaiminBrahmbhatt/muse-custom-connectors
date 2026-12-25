@@ -1,0 +1,31 @@
+name: Validate catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate catalog entries
+        run: python3 scripts/build.py --check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Build the website
+        run: python3 scripts/build.py
+      - name: Check that docs/ is up to date
+        run: |
+          git add -A
+          git diff --cached --exit-code --stat
