@@ -29,7 +29,7 @@ p { margin: 0; }
 
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; padding-block: 14px; font-weight: 600; }
 .top a { display: inline-block; padding: 10px 0; text-decoration: none; }
-.top nav { display: flex; align-items: center; gap: 24px; font-size: 16px; }
+.top nav { display: flex; align-items: center; gap: 12px; font-size: 16px; }
 .brand { font-weight: 700; letter-spacing: -.01em; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px 56px; padding-block: 32px 72px; }
@@ -49,6 +49,8 @@ p { margin: 0; }
 #themes [aria-pressed="true"] { color: var(--color-text-primary); }
 .modes button:disabled { opacity: .4; }
 .top nav button { min-height: 44px; font-size: 16px; }
+.top nav a[aria-label] { display: inline-flex; width: 44px; height: 44px; padding: 0; }
+.top nav a[aria-label] svg { width: 24px; height: 24px; }
 .swatch { display: block; flex: none; min-width: 22px; width: 22px; height: 22px; border-radius: 50%; box-shadow: 0 0 0 1px var(--color-border-emphasized); }
 
 .tile { color-scheme: light; color: #0c1440; font-size: 25px; font-weight: 700; display: grid; place-items: center; flex: none; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px #0c14401a; }
@@ -87,6 +89,10 @@ dialog[open] { display: flex; opacity: 1; transform: none; animation: rise .22s 
 dialog[open]::backdrop { opacity: 1; background: var(--color-overlay); }
 dialog { border-radius: min(var(--radius-container), 24px); background: var(--color-background-popover); }
 html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
+/* On short screens the text scrolls and the buttons stay in view. */
+dialog .astryx-layout, dialog .astryx-layout > div, dialog div:has(> .astryx-layout-content) { display: flex; flex-direction: column; min-height: 0; }
+dialog .astryx-layout > div > div:not(.astryx-layout-footer) { flex: 0 1 auto; min-height: 0; }
+dialog .astryx-layout-footer { flex: none; }
 .sheet { position: relative; padding: 30px 30px 14px; background: radial-gradient(320px 210px at 0 0, var(--wash-1), transparent), radial-gradient(360px 230px at 100% 0, var(--wash-2), transparent); background-repeat: no-repeat; }
 .close { position: absolute; right: 14px; top: 14px; }
 .close button { width: 44px; height: 44px; }
@@ -103,6 +109,7 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 .text { max-height: 236px; margin-top: 8px; overflow: auto; padding: 14px 16px; border-radius: min(var(--radius-element), 14px); background: color-mix(in srgb, var(--color-text-primary) 7%, transparent); font-size: 16px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 30px 26px; }
 .actions > * { flex: 1 1 130px; padding-inline: 10px; }
+.paste { padding: 12px 30px 0; color: var(--soft); font-size: 15px; line-height: 1.4; }
 .fail { margin-bottom: 8px; font-size: 15px; }
 .source { padding: 12px 0; font-size: 16px; }
 .source * { font-size: inherit; }
@@ -116,13 +123,14 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 }
 @media (max-width: 620px) {
   .top nav a[href="#how"] { display: none; }
-  .top nav { gap: 14px; }
+  .top nav { gap: 6px; }
   .top { gap: 0 10px; }
   .list { grid-template-columns: minmax(0, 1fr); }
   .list li { min-height: 88px; padding-block: 14px; }
   .search { flex-basis: 100%; }
   dialog { width: 100%; max-width: none; margin: auto 0 0; border-end-start-radius: 0; border-end-end-radius: 0; }
   .sheet { padding: 24px 20px 10px; }
+  .paste { padding-inline: 20px; }
   .actions { padding: 12px 20px calc(18px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 400px) { .top nav button span[dir] { position: absolute; width: 1px; overflow: hidden; clip-path: inset(50%); } }

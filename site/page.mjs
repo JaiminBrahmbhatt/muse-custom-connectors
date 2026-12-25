@@ -18,6 +18,9 @@ const noop = () => {};
 const svg = (...paths) => h('svg', {viewBox: '0 0 24 24', width: 20, height: 20, fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true}, ...paths);
 const halfMoon = svg(h('circle', {key: 1, cx: 12, cy: 12, r: 9}), h('path', {key: 2, d: 'M12 3v18a9 9 0 0 0 0-18z', fill: 'currentColor'}));
 
+// GitHub's own mark, from their @primer/octicons package.
+const githubMark = h('svg', {viewBox: '0 0 24 24', width: 24, height: 24, fill: 'currentColor', 'aria-hidden': true}, h('path', {d: 'M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943'}));
+
 // Hero picture: where each app sits (x, y) on a 480 x 420 canvas, wired to Muse in the middle.
 const HERO = {
   'home-assistant': [74, 72], immich: [240, 44], jellyfin: [406, 78],
@@ -71,6 +74,7 @@ const Details = () => h(Dialog, {isOpen: false, onOpenChange: noop, width: 560, 
         h('p', {className: 'source'}, h(Link, {href: '#', target: '_blank', rel: 'noopener', hasUnderline: true}, 'Check the source')),
         h('p', {className: 'fail', role: 'status', hidden: true}, 'Your browser blocked copying. Select the prompt above and copy it.'))),
     footer: h(LayoutFooter, {padding: 0},
+      h('p', {className: 'paste', hidden: true}, 'Open in Muse also copies the prompt. If the chat is empty, paste it in.'),
       h('div', {className: 'actions'},
         h(Button, {label: 'Open in Muse', variant: 'primary', size: 'lg', href: '#', target: '_blank', rel: 'noopener', 'data-act': 'open'}),
         h(Button, {label: 'Copy prompt', size: 'lg', 'data-act': 'copy'}))),
@@ -85,7 +89,7 @@ const STEPS = [
 export const Page = ({connectors, themes, repo}) => h(React.Fragment, null,
   h('header', {className: 'top wrap'},
     h('a', {className: 'brand', href: './'}, 'Muse Custom Connectors'),
-    h('nav', null, h('a', {href: '#how'}, 'How it works'), h('a', {href: repo}, 'GitHub'),
+    h('nav', null, h('a', {href: '#how'}, 'How it works'), h(IconButton, {label: 'GitHub repository', variant: 'ghost', size: 'lg', href: repo, icon: githubMark}),
       h(Button, {label: 'Theme', icon: halfMoon, size: 'lg', popoverTarget: 'themes'}))),
   h(ThemeMenu, {themes}),
   h('main', null,
