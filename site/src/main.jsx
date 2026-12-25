@@ -34,7 +34,7 @@ const url = s => /^https?:\/\//.test(s) ? s : `${REPO}/blob/main/${s}`;
 function ConnectorCard({c, onCopy}) {
   const [open, setOpen] = useState(false);
   return (
-    <Card elevation="low">
+    <div className="cardwrap"><Card elevation="low">
       <VStack gap={3}>
         <HStack gap={3} vAlign="start">
           <Avatar name={c.name} shape="rounded" size="lg" tooltip={false} />
@@ -75,11 +75,11 @@ function ConnectorCard({c, onCopy}) {
             onClick={() => onCopy(c)} />
         </HStack>
       </VStack>
-    </Card>
+    </Card></div>
   );
 }
 
-function App() {
+function App({themeSlug, setThemeSlug}) {
   const [data, setData] = useState(null);
   const [error, setError] = useState(false);
   const [q, setQ] = useState('');
@@ -132,6 +132,9 @@ function App() {
             <Link href="#catalog" color="secondary">Catalog</Link>
             <Link href="#how" color="secondary">How it works</Link>
             <Link href={REPO} isExternalLink color="secondary">GitHub</Link>
+            <Selector label="Theme" isLabelHidden size="sm" width={118}
+              options={[{value:'neutral',label:'Neutral'},{value:'stone',label:'Stone'},{value:'matcha',label:'Matcha'}]}
+              value={themeSlug} onChange={v => v && setThemeSlug(v)} />
           </HStack>
         </div>
       </header>
@@ -139,7 +142,8 @@ function App() {
       <main className="wrap">
         <section className="hero">
           <VStack gap={4} hAlign="center">
-            <Heading level={1} type="display-2" justify="center" textWrap="balance">
+            <Badge label="Community recipes · secure by design" variant="info" />
+            <Heading level={1} type="display-1" justify="center" textWrap="balance">
               Connect anything to Muse, one prompt at a time.
             </Heading>
             <Text type="large" color="secondary" justify="center">
@@ -157,15 +161,34 @@ function App() {
                 ))}
             </HStack>
             {data && (
-              <Text type="supporting" color="secondary">
-                <Text type="supporting" weight="bold">{all.length}</Text> recipes ·{' '}
-                <Text type="supporting" weight="bold">{verified}</Text> verified or official ·{' '}
-                <Text type="supporting" weight="bold">{categories.length}</Text> categories ·
-                updated {data.updated}
-              </Text>
+              <div className="stats">
+                {[[all.length,'recipes'],[verified,'verified or official'],[categories.length,'categories'],[data.updated,'last updated']]
+                  .map(([n,l]) => (
+                    <Card key={l} variant="muted" padding={3}>
+                      <VStack gap={0.5} hAlign="center">
+                        <Text type="large" weight="bold">{n}</Text>
+                        <Text type="supporting" color="secondary">{l}</Text>
+                      </VStack>
+                    </Card>
+                  ))}
+              </div>
             )}
           </VStack>
         </section>
+
+        {data && !q && !category && !maturity && (
+          <section className="featured">
+            <HStack gap={3} vAlign="center">
+              <Heading level={2}>Start here</Heading>
+              <Badge label="Most trusted" variant="success" />
+            </HStack>
+            <Text color="secondary">Verified and official recipes first. Everything below is searchable and filterable.</Text>
+            <div className="grid">
+              {[...all].sort((a,b)=>rank(a.maturity)-rank(b.maturity)||a.name.localeCompare(b.name))
+                .slice(0,3).map(c => <ConnectorCard key={'f-'+c.id} c={c} onCopy={copy} />)}
+            </div>
+          </section>
+        )}
 
         <section id="catalog" className="toolbar">
           <div className="searchrow">
@@ -264,10 +287,18 @@ function App() {
   );
 }
 
-createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <Theme theme={themes[defaultThemeSlug]}>
-      <App />
+function Root() {
+  const [slug, setSlug] = useState(() => {
+    try { return localStorage.getItem('mcc-theme') || defaultThemeSlug; } catch { return defaultThemeSlug; }
+  });
+  const set = v => { setSlug(v); try { localStorage.setItem('mcc-theme', v); } catch {} };
+  return (
+    <Theme theme={themes[slug] ?? themes[defaultThemeSlug]}>
+      <App themeSlug={slug} setThemeSlug={set} />
     </Theme>
-  </React.StrictMode>
+  );
+}
+
+createRoot(document.getElementById('root')).render(
+  <React.StrictMode><Root /></React.StrictMode>
 );

@@ -25,3 +25,18 @@
 .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:50;
   background:var(--color-text-primary);color:var(--color-background-body);
   border-radius:var(--radius-full,999px);padding:11px 22px;box-shadow:var(--shadow-med)}
+.hero{position:relative;padding-top:72px}
+.hero::before{content:"";position:absolute;inset:-40px -30vw auto;height:420px;z-index:-1;
+  background:
+    radial-gradient(560px 300px at 22% 0%,color-mix(in srgb,var(--color-accent) 26%,transparent),transparent 70%),
+    radial-gradient(560px 300px at 80% 10%,color-mix(in srgb,var(--color-accent) 14%,transparent),transparent 70%);
+  pointer-events:none}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(120px,1fr));gap:12px;width:100%;max-width:720px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+.featured{margin-top:44px;display:flex;flex-direction:column;gap:10px}
+.toolbar{position:sticky;top:53px;z-index:15;border-radius:16px;
+  background:color-mix(in srgb,var(--color-background-body) 88%,transparent);
+  backdrop-filter:blur(14px);padding-inline:14px}
+.cardwrap{height:100%;transition:transform .16s ease}
+.cardwrap:hover{transform:translateY(-3px)}
+.cardwrap>*{height:100%}
