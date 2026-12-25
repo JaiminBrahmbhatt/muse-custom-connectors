@@ -40,3 +40,19 @@
 .cardwrap{height:100%;transition:transform .16s ease}
 .cardwrap:hover{transform:translateY(-3px)}
 .cardwrap>*{height:100%}
+html,body{overflow-x:clip;max-width:100%}
+.page{overflow-x:clip}
+.hero::before{inset:-40px 0 auto}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr))}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.searchrow>*{min-width:0;max-width:100%}
+.nav{flex-wrap:wrap}
+@media(max-width:720px){
+  .nav{gap:8px}
+  .searchrow{flex-direction:column}
+  .searchrow>*{width:100%!important;flex:none}
+  .hero{padding-top:44px}
+  .wrap{padding-inline:16px}
+}
+img,svg{max-width:100%}
