@@ -1,8 +1,11 @@
 (() => {
   const data = JSON.parse(document.getElementById('data').textContent);
-  const $ = s => document.querySelector(s);
-  const dialog = $('dialog'), input = $('.search input'), rows = [...document.querySelectorAll('.list li')];
-  const open = $('.actions .primary'), copy = $('.copy'), fail = $('.fail'), title = $('#sheet-title');
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const dialog = $('dialog'), input = $('.search input'), rows = $$('.list > li');
+  const open = $('[data-act=open]'), copy = $('[data-act=copy]'), fail = $('.fail'), title = $('#sheet-title');
+  const source = $('.source'), swap = $('.swap'), prompt = $('.prompt');
+  const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
+  const id = a => a.getAttribute('href').slice(1);
   let current, pushed = false;
 
   // The address holds the open connector, so each one can be linked to and Back closes it.
@@ -18,31 +21,33 @@
       const img = new Image(72, 72);
       img.alt = ''; img.src = c.logo; img.style.width = img.style.height = c.size; tile.append(img);
     } else tile.textContent = c.title[0];
-    open.textContent = c.prompt ? 'Open in Muse' : 'Read the source';
+    label(open, c.prompt ? 'Open in Muse' : 'Read the source');
     open.href = c.prompt ? 'https://muse.ai/?prompt=' + encodeURIComponent(c.prompt) : c.source;
-    copy.textContent = 'Copy prompt';
-    copy.hidden = $('.prompt').hidden = !c.prompt;
-    $('.swap').hidden = !/<[^>]+>/.test(c.prompt);
-    $('.text').scrollTop = 0; fail.hidden = true;
-    const source = $('.source'); source.hidden = !c.prompt || !c.source; source.href = c.source;
+    label(copy, 'Copy prompt');
+    copy.hidden = prompt.hidden = !c.prompt;
+    swap.hidden = !/<[^>]+>/.test(c.prompt);
+    fail.hidden = true;
+    source.hidden = !c.prompt || !c.source; source.firstElementChild.href = c.source || '#';
     if (!dialog.open) dialog.showModal();
-    dialog.scrollTop = 0; title.focus();
+    dialog.querySelectorAll('*').forEach(n => { if (n.scrollTop) n.scrollTop = 0; });
+    title.focus();
   };
-  const show = id => { pushed = true; location.hash = id; };
+  const show = name => { pushed = true; location.hash = name; };
 
   addEventListener('hashchange', sync);
   dialog.addEventListener('close', () => {
     if (!data[decodeURIComponent(location.hash.slice(1))]) return;
     if (pushed) history.back(); else history.replaceState(null, '', location.pathname + location.search);
   });
-  dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('click', e => { if (e.target === dialog || e.target.closest('.close button')) dialog.close(); });
+  // The whole row opens its connector, not just the words in it.
   $('.list').addEventListener('click', e => {
-    const a = e.target.closest('a');
+    const a = e.target.closest('li')?.querySelector('a');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    e.preventDefault(); show(a.dataset.id);
+    e.preventDefault(); show(id(a));
   });
   copy.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(current.prompt); copy.textContent = 'Prompt copied'; }
+    try { await navigator.clipboard.writeText(current.prompt); label(copy, 'Prompt copied'); }
     catch { fail.hidden = false; }
   });
 
@@ -55,7 +60,39 @@
   input.addEventListener('input', filter);
   input.addEventListener('keydown', e => {
     const first = rows.find(r => !r.hidden);
-    if (e.key === 'Enter' && input.value.trim() && first) { input.blur(); show(first.firstElementChild.dataset.id); }
+    if (e.key === 'Enter' && input.value.trim() && first) { input.blur(); show(id(first.querySelector('a'))); }
   });
-  filter(); sync();
+
+  // Theme and light/dark choices, remembered on this device. early.js applies them on the next visit.
+  const root = document.documentElement, looks = $$('[data-theme-choice]'), modes = $$('[data-mode-choice]');
+  const store = (key, value) => { try { value ? localStorage.setItem(key, value) : localStorage.removeItem(key); } catch {} };
+  const load = key => { try { return localStorage.getItem(key) || ''; } catch { return ''; } };
+  // Astryx draws pressed and unpressed buttons with different classes, so borrow both sets from the page.
+  const press = buttons => {
+    const on = buttons.find(b => b.getAttribute('aria-pressed') === 'true').className;
+    const off = buttons.find(b => b.getAttribute('aria-pressed') === 'false').className;
+    return chosen => buttons.forEach(b => { b.className = b === chosen ? on : off; b.setAttribute('aria-pressed', b === chosen); });
+  };
+  const pressLook = press(looks), pressMode = press(modes);
+  let mode = load('mode');
+  const paint = () => {
+    const look = looks.find(b => b.dataset.themeChoice === root.dataset.astryxTheme), only = look.dataset.only;
+    if (only || mode) root.dataset.theme = only || mode; else delete root.dataset.theme;
+    pressLook(look);
+    pressMode(modes.find(b => b.dataset.modeChoice === (only || mode)) || modes[0]);
+    modes.forEach(b => { b.disabled = !!only && b.dataset.modeChoice !== only; });
+    $('meta[name=theme-color]').content = getComputedStyle(document.body).backgroundColor;
+  };
+  looks.forEach(b => b.addEventListener('click', () => {
+    const name = b.dataset.themeChoice, apply = () => { if (wanted === name) { root.dataset.astryxTheme = name; paint(); } };
+    wanted = name; store('theme', name === 'muse' ? '' : name);
+    if (name === 'muse' || $(`link[data-look=${name}]`)) return apply();
+    const link = Object.assign(document.createElement('link'), {rel: 'stylesheet', href: `themes/${name}.css`, onload: apply});
+    link.dataset.look = name; document.head.append(link);
+  }));
+  let wanted;
+  modes.forEach(b => b.addEventListener('click', () => { mode = b.dataset.modeChoice; store('mode', mode); paint(); }));
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paint);
+
+  filter(); paint(); sync();
 })();

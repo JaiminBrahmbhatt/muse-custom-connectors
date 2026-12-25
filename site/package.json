@@ -1,0 +1,24 @@
+{
+  "name": "muse-custom-connectors-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@astryxdesign/cli": "^0.7.35",
+    "@astryxdesign/core": "^0.7.35",
+    "@astryxdesign/theme-butter": "^0.7.35",
+    "@astryxdesign/theme-chocolate": "^0.7.35",
+    "@astryxdesign/theme-gothic": "^0.7.35",
+    "@astryxdesign/theme-matcha": "^0.7.35",
+    "@astryxdesign/theme-neutral": "^0.7.35",
+    "@astryxdesign/theme-stone": "^0.7.35",
+    "@astryxdesign/theme-y2k": "^0.7.35",
+    "@stylexjs/stylex": "^0.19.2",
+    "postcss": "^8.5.35",
+    "postcss-selector-parser": "^7.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
