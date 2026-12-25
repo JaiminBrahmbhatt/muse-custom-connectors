@@ -68,9 +68,7 @@ def build(catalog):
     items = "\n".join(
         f'<li data-text="{html.escape(c["_text"])}"><a href="#{i}" data-id="{i}">'
         f'{tile(c, 56)}<span><strong>{html.escape(c["title"])}</strong>{html.escape(c["does"])}</span></a>'
-        f'<button class="like" type="button" aria-pressed="false" aria-label="Like {html.escape(c["title"])}" hidden>'
-        f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3.500 15 3.500 9A4.700 4.700 0 0 1 12 6.300 4.700 4.700 0 0 1 20.500 9C20.500 15 12 20 12 20z"/></svg>'
-        f'<span></span></button></li>'
+        '</li>'
         for i, c in ((i, connectors[i]) for i in ids))
 
     hero = {i: p for i, p in HERO.items() if i in connectors}
