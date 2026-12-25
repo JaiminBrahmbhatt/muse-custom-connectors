@@ -54,50 +54,8 @@
   };
   input.addEventListener('input', filter);
   input.addEventListener('keydown', e => {
-    const first = [...$('.list').children].find(r => !r.hidden);
+    const first = rows.find(r => !r.hidden);
     if (e.key === 'Enter' && input.value.trim() && first) { input.blur(); show(first.firstElementChild.dataset.id); }
   });
   filter(); sync();
-
-  // Likes are shared between visitors. If the counter can't be reached, the page stays without them.
-  const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
-  const list = $('.list'), sort = $('.sort');
-  const likes = async () => {
-    const r = await fetch('/api/likes');
-    if (!r.ok) return;
-    const {counts} = await r.json(), mine = new Set(load('liked', []));
-    let visitor = load('visitor', ''); if (!visitor) save('visitor', visitor = crypto.randomUUID());
-    const draw = (b, id) => {
-      const n = counts[id] || 0, on = mine.has(id);
-      b.setAttribute('aria-pressed', on); b.lastElementChild.textContent = n || '';
-      b.setAttribute('aria-label', `Like ${data[id].title}, ${n} ${n === 1 ? 'like' : 'likes'}`);
-    };
-    rows.forEach(row => {
-      const id = row.firstElementChild.dataset.id, b = row.querySelector('.like');
-      draw(b, id); b.hidden = false;
-      b.addEventListener('click', async () => {
-        if (b.busy) return;
-        b.busy = true;
-        const on = !mine.has(id), before = counts[id] || 0;
-        const set = (liked, n) => { mine[liked ? 'add' : 'delete'](id); counts[id] = n; draw(b, id); };
-        set(on, Math.max(0, before + (on ? 1 : -1)));
-        try {
-          const r = await fetch('/api/likes', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({id, visitor, on})});
-          if (!r.ok) throw 0;
-          set(on, (await r.json()).count);
-        } catch { set(!on, before); }
-        save('liked', [...mine]); b.busy = false;
-      });
-    });
-    sort.hidden = false;
-    sort.addEventListener('click', e => {
-      const by = e.target.dataset.sort; if (!by) return;
-      sort.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === e.target));
-      const order = [...rows];
-      if (by === 'likes') order.sort((x, y) => (counts[y.firstElementChild.dataset.id] || 0) - (counts[x.firstElementChild.dataset.id] || 0));
-      list.append(...order);
-    });
-  };
-  likes().catch(() => {});
 })();

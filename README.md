@@ -59,10 +59,6 @@ Seerr, Home Assistant, Immich, Paperless-ngx, Jellyfin, n8n, and OpenLore share 
 - **Community recipe, unverified**: derived from official API/MCP docs, not yet live-tested. Pull requests that verify one are very welcome.
 - **Link only**: listed for awareness with a risk note; no setup prompt is copied.
 
-## Likes
-
-The website sorts A to Z, or by likes. Counts live in a Redis database connected to the Vercel project (Storage, then Upstash for Redis), which sets `KV_REST_API_URL` and `KV_REST_API_TOKEN` for [`api/likes.js`](api/likes.js). Until one is connected, the website hides likes and the Popular sort.
-
 ## Related projects
 
 - [awesome-muse-connectors](https://github.com/Anil-matcha/awesome-muse-connectors): a broad catalog of community connector skills and Meta-named integrations. This repo is narrower: installable recipes with copy-paste setup prompts and honest maturity labels.
