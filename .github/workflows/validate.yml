@@ -1,0 +1,32 @@
+name: Validate catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      # v6 or later: this repo uses SHA-256 commit ids, which older versions cannot fetch.
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Validate catalog entries
+        run: python3 scripts/build.py --check
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Build the website
+        run: python3 scripts/build.py
+      - name: Check that docs/ is up to date
+        run: |
+          git add -A
+          git diff --cached --exit-code --stat
