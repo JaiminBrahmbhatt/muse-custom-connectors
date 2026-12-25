@@ -88,7 +88,7 @@ const STEPS = [
 
 export const Page = ({connectors, themes, repo}) => h(React.Fragment, null,
   h('header', {className: 'top wrap'},
-    h('a', {className: 'brand', href: './'}, 'Muse Custom Connectors'),
+    h('a', {className: 'brand', href: './'}, h('img', {src: 'favicon.svg', alt: '', width: 36, height: 36}), h('span', null, 'Muse Custom Connectors')),
     h('nav', null, h('a', {href: '#how'}, 'How it works'), h(IconButton, {label: 'GitHub repository', variant: 'ghost', size: 'lg', href: repo, icon: githubMark}),
       h(Button, {label: 'Theme', icon: halfMoon, size: 'lg', popoverTarget: 'themes'}))),
   h(ThemeMenu, {themes}),
