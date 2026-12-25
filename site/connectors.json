@@ -193,5 +193,29 @@
     "does": "Find nursing rooms and family toilets in Taiwan.",
     "need": "Nothing. No sign-in.",
     "note": "Public Taiwan open data, read-only."
+  },
+  "desktop-commander-remote": {
+    "name": "Desktop Commander",
+    "does": "Reach files and terminal on your own computer.",
+    "need": "The device agent running on your computer, OAuth sign-in.",
+    "note": "Full access to that machine. Approve every command."
+  },
+  "openrouter": {
+    "name": "OpenRouter",
+    "does": "Ask hundreds of AI models with one key.",
+    "need": "An OpenRouter API key with a credit limit.",
+    "note": "Paid models cost credits. Muse asks first."
+  },
+  "polar": {
+    "name": "Polar",
+    "does": "Check products, orders and subscriptions in your store.",
+    "need": "A scoped Polar organization token.",
+    "note": "It can refund and change prices, so changes need your yes."
+  },
+  "resend": {
+    "name": "Resend",
+    "does": "Send email from your own domain.",
+    "need": "A sending-only Resend key and a verified domain.",
+    "note": "You approve the exact email before it sends."
   }
 }

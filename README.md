@@ -29,6 +29,7 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [Composio Connect](recipes/composio.md) | Hosted MCP | API key header | Official vendor guide |
 | [Context7](recipes/context7.md) | Hosted MCP | None needed at low limits | Community recipe, unverified |
 | [DeepWiki](recipes/deepwiki.md) | Hosted MCP | None | Community recipe, unverified |
+| [Desktop Commander Remote](recipes/desktop-commander-remote.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
 | [Garmin](recipes/garmin.md) | Self-hosted | OAuth sign-in on your own server | Official project guide |
 | [Google Maps](recipes/google-maps.md) | Hosted MCP | API key in X-Goog-Api-Key header | Community recipe, unverified |
 | [Home Assistant](recipes/home-assistant.md) | Self-hosted | OAuth | Community recipe, unverified |
@@ -39,9 +40,12 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
 | [OBS Studio](recipes/obs-studio.md) | Self-hosted | WebSocket password | Community recipe, unverified |
 | [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token / OAuth | Official project guide |
+| [OpenRouter](recipes/openrouter.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
 | [Paperless-ngx](recipes/paperless-ngx.md) | Self-hosted | Token | Community recipe, unverified |
 | [Parallel Search](recipes/parallel.md) | Hosted MCP | None for search and fetch | Official vendor guide |
 | [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
+| [Polar](recipes/polar.md) | Hosted API | Organization token as Bearer header | Community recipe, unverified |
+| [Resend](recipes/resend.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
 | [Seerr](recipes/seerr/README.md) | Self-hosted | API key + limited user header | Verified |
 | [Splitwise](recipes/splitwise.md) | Community package | API key as Bearer token | Community package, code reviewed |
 | [TickTick](recipes/ticktick.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |

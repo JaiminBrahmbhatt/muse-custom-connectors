@@ -1,0 +1,25 @@
+# Polar
+
+Check products, orders, subscriptions and checkout links in your Polar store, the merchant of record for digital products.
+
+- Category: Hosted API
+- Transport: REST API at https://api.polar.sh/v1
+- Auth: Organization Access Token as Authorization: Bearer header, collected through the secure flow
+- Maturity: Community recipe, unverified
+- Risk: Money. An organization token can manage products, prices, checkouts, orders and subscriptions, and issue refunds. Scope the token to only what you need, start read-only, and approve every change or refund.
+- Source: https://polar.sh/docs/api-reference/2027-01/introduction
+- Found via: Found via a shared skills and connectors directory compiled by Joe Nolan, 2026-12-25
+
+## Setup prompt
+
+Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+
+```text
+Build a custom connector named polar for the Polar API at https://api.polar.sh/v1. Auth is my Organization Access Token sent as an Authorization: Bearer header; ask me for the token through the secure credential flow, never in this chat, and only ever send it to api.polar.sh. Verify read-only by listing my products and my most recent orders. Do not create or change products, prices, checkouts or subscriptions, and never issue a refund, without showing me the exact details and getting my yes first.
+```
+
+## Safety
+
+- Start read-only and verify with a harmless call before any write.
+- Use the least-privilege credential the service offers.
+- Ask before actions that change data, send messages, or spend money.
