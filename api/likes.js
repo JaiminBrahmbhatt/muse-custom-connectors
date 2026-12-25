@@ -22,9 +22,11 @@ module.exports = async (req, res) => {
   if (!base || !token) return res.status(503).json({error: 'Likes are not set up yet.'});
   try {
     if (req.method === 'GET') {
-      const list = [...ids];
-      const sizes = await redis(...list.map(id => ['SCARD', `likes:${id}`]));
-      return res.status(200).json({counts: Object.fromEntries(list.map((id, i) => [id, sizes[i]]))});
+      // One command per visit, however many connectors there are.
+      const [flat] = await redis(['HGETALL', 'likes']);
+      const counts = {};
+      for (let i = 0; i < flat.length; i += 2) if (ids.has(flat[i])) counts[flat[i]] = Number(flat[i + 1]);
+      return res.status(200).json({counts});
     }
     if (req.method !== 'POST') { res.setHeader('Allow', 'GET, POST'); return res.status(405).json({error: 'Use GET or POST.'}); }
 
@@ -39,6 +41,7 @@ module.exports = async (req, res) => {
     if (tries > CHANGES_PER_HOUR) return res.status(429).json({error: 'Too many changes. Try again later.'});
 
     const [, count] = await redis([on ? 'SADD' : 'SREM', `likes:${id}`, visitor], ['SCARD', `likes:${id}`]);
+    await redis(['HSET', 'likes', id, count]); // the total each visit reads
     return res.status(200).json({id, count});
   } catch (e) {
     console.error(e);
