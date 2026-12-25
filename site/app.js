@@ -6,6 +6,9 @@
   const source = $('.source'), swap = $('.swap'), prompt = $('.prompt');
   const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
   const id = a => a.getAttribute('href').slice(1);
+  // Meta's link settings (muse.ai/.well-known/apple-app-site-association) hand /chat to the Muse app, but not the home page.
+  const phone = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+  const paste = $('.paste');
   let current, pushed = false;
 
   // The address holds the open connector, so each one can be linked to and Back closes it.
@@ -22,7 +25,9 @@
       img.alt = ''; img.src = c.logo; img.style.width = img.style.height = c.size; tile.append(img);
     } else tile.textContent = c.title[0];
     label(open, c.prompt ? 'Open in Muse' : 'Read the source');
-    open.href = c.prompt ? 'https://muse.ai/?prompt=' + encodeURIComponent(c.prompt) : c.source;
+    open.href = c.prompt ? `https://muse.ai/${phone ? 'chat' : ''}?prompt=${encodeURIComponent(c.prompt)}` : c.source;
+    if (phone && c.prompt) open.removeAttribute('target'); else open.target = '_blank';
+    paste.hidden = !phone || !c.prompt;
     label(copy, 'Copy prompt');
     copy.hidden = prompt.hidden = !c.prompt;
     swap.hidden = !/<[^>]+>/.test(c.prompt);
@@ -46,6 +51,8 @@
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault(); show(id(a));
   });
+  // The app may open without the prompt filled in, so copy it on the way out. Don't wait, or the tap stops counting as one.
+  open.addEventListener('click', () => { if (phone && current.prompt) navigator.clipboard?.writeText(current.prompt).catch(() => {}); });
   copy.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(current.prompt); label(copy, 'Prompt copied'); }
     catch { fail.hidden = false; }
