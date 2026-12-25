@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Validate catalog.json, generate recipe pages, and sync the website copy."""
+"""Validate catalog.json, generate recipe pages, and build the website."""
 import json
 import pathlib
 import sys
+
+import build_site
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 catalog = json.loads((ROOT / "catalog.json").read_text())
@@ -66,4 +68,5 @@ for entry in catalog["connectors"]:
     recipe.write_text("\n".join(lines))
 
 (ROOT / "docs" / "catalog.json").write_text(json.dumps(catalog, indent=2) + "\n")
+build_site.build(catalog)
 print(f"ok: {len(catalog['connectors'])} connectors")

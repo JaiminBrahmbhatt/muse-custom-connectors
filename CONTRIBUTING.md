@@ -6,7 +6,7 @@ Add a connector recipe by editing `catalog.json`, then run:
 python3 scripts/build.py
 ```
 
-That validates the catalog, generates the recipe page under `recipes/`, and syncs `docs/catalog.json` for the website. Commit all three.
+That validates the catalog, generates the recipe page under `recipes/`, and builds the website into `docs/`. Commit all of it. To give the connector a logo and plain-language copy on the website, add it to `site/connectors.json` first (optional).
 
 ## Entry requirements
 

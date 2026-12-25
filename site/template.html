@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Custom Connectors: connect your apps to Muse</title>
+<meta name="description" content="Community setup prompts that connect your apps to Muse. Pick an app, send its prompt, and enter your key in Muse’s secure form.">
+<meta name="theme-color" content="#e6f3ff">
+<link rel="canonical" href="https://muse-custom-connectors.vercel.app/">
+<meta property="og:title" content="Muse Custom Connectors">
+<meta property="og:description" content="Community setup prompts that connect your apps to Muse.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://muse-custom-connectors.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230c1440'/%3E%3Cpath d='M35 30v18a15 15 0 0 0 30 0V30' stroke='white' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='72' r='7' fill='white'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/figtree-v1.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{css}}</style>
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="./">Muse Custom Connectors</a>
+  <nav><a href="#how">How it works</a><a href="{{repo}}">GitHub</a></nav>
+</header>
+<main>
+  <section class="hero wrap">
+    <div class="pitch">
+      <h1>Connect your apps to Muse</h1>
+      <p>Pick an app and send its setup prompt. Muse builds the connection and checks that it works.</p>
+      <a class="button primary" href="#connectors">Browse connectors</a>
+    </div>
+    <div class="map" aria-hidden="true">
+      <svg viewBox="0 0 480 420" fill="none">
+        <defs><linearGradient id="wire" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="440" y2="380"><stop stop-color="#12b8b0"/><stop offset=".5" stop-color="#2f6bff"/><stop offset="1" stop-color="#e04fc0"/></linearGradient></defs>
+        <g stroke="url(#wire)" stroke-width="2.5" stroke-linecap="round">{{wires}}</g>
+      </svg>
+      {{nodes}}
+      <span class="hub">Muse</span>
+    </div>
+  </section>
+
+  <section class="wrap" id="connectors" aria-labelledby="connectors-title">
+    <div class="bar">
+      <h2 id="connectors-title">Connectors</h2>
+      <label class="search" hidden>
+        <span class="sr">Search connectors</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg>
+        <input type="search" placeholder="Search apps or photos…" autocomplete="off">
+      </label>
+    </div>
+    <ul class="list">
+{{items}}
+    </ul>
+    <p class="none" role="status" hidden>Nothing matches that. Try an app name, or <a href="{{repo}}/issues/new">request it on GitHub</a>.</p>
+  </section>
+
+  <section class="wrap how" id="how">
+    <h2>How it works</h2>
+    <ol>
+      <li><strong>Pick a connector</strong>See what it does and what you’ll need before you start.</li>
+      <li><strong>Send the prompt to Muse</strong>Open it in Muse, or copy it and paste it in.</li>
+      <li><strong>Add your key in the secure form</strong>Muse checks that it works. Never paste a key into a chat.</li>
+    </ol>
+  </section>
+</main>
+<footer class="wrap">
+  <p>Independent community project, not affiliated with Meta or the apps shown. Logos belong to their owners. Meta doesn’t review custom connectors, so check each one before you install it.</p>
+</footer>
+
+<dialog aria-labelledby="sheet-title">
+  <div class="sheet">
+    <form method="dialog"><button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+    <div class="sheet-top"><span class="tile"><img alt="" width="72" height="72"></span><div><h2 id="sheet-title" tabindex="-1"></h2><p data-f="does"></p></div></div>
+    <dl><dt>You’ll need</dt><dd data-f="need"></dd><dt>Good to know</dt><dd data-f="note"></dd></dl>
+    <section class="prompt" aria-labelledby="prompt-title">
+      <h3 id="prompt-title">Setup prompt</h3>
+      <p class="swap">Swap the parts in &lt;brackets&gt; for your own details.</p>
+      <div class="text" data-f="prompt" tabindex="0"></div>
+    </section>
+    <a class="source" target="_blank" rel="noopener">Check the source</a>
+    <p class="fail" role="status" hidden>Your browser blocked copying. Select the prompt above and copy it.</p>
+    <div class="actions"><a class="button primary" target="_blank" rel="noopener"></a><button class="button copy" type="button">Copy prompt</button></div>
+  </div>
+</dialog>
+<script type="application/json" id="data">{{data}}</script>
+<script>{{js}}</script>
+</body>
+</html>

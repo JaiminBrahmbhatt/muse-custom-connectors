@@ -33,7 +33,7 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
 | [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
 
-Machine-readable catalog: [`catalog.json`](catalog.json). The website at [muse-custom-connectors.vercel.app](https://muse-custom-connectors.vercel.app) renders it with search and Open in Muse / copy-prompt buttons; source lives in [`site/`](site/src/main.jsx) (React), with plain-language copy and logos in [`friendly.js`](site/src/friendly.js), built into `docs/` which GitHub Pages also serves. Rebuild with `cd site && npm install && npm run build`.
+Machine-readable catalog: [`catalog.json`](catalog.json). The website at [muse-custom-connectors.vercel.app](https://muse-custom-connectors.vercel.app) renders it with search and Open in Muse / copy-prompt buttons; source lives in [`site/`](site/template.html) as plain HTML, CSS and JavaScript, with plain-language copy and logos in [`connectors.json`](site/connectors.json). `python3 scripts/build.py` renders it into `docs/`, which Vercel and GitHub Pages serve.
 
 ## Self-hosted pattern
 

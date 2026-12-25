@@ -1,0 +1,101 @@
+{
+  "home-assistant": {
+    "name": "Home Assistant",
+    "does": "Check and control your smart home.",
+    "need": "Your server address and sign-in.",
+    "note": "Keep locks, garage doors and alarms unshared.",
+    "logo": "home-assistant.webp",
+    "size": "66%"
+  },
+  "immich": {
+    "name": "Immich",
+    "does": "Find photos, albums and people in your library.",
+    "need": "Your server address and an API key.",
+    "note": "Give the key read-only access.",
+    "logo": "immich.svg",
+    "size": "84%"
+  },
+  "jellyfin": {
+    "name": "Jellyfin",
+    "does": "Browse your movies and shows.",
+    "need": "Your server address and an API key.",
+    "note": "This key is close to admin access, so keep it private.",
+    "logo": "jellyfin.svg",
+    "size": "66%"
+  },
+  "seerr": {
+    "name": "Seerr",
+    "does": "Ask for a movie or show and Muse requests it on your server.",
+    "need": "Your server address, an API key and a limited Seerr user.",
+    "note": "The key alone has admin access. The limited user keeps Muse in bounds.",
+    "logo": "seerr.svg",
+    "size": "70%"
+  },
+  "paperless-ngx": {
+    "name": "Paperless-ngx",
+    "does": "Search your scanned documents.",
+    "need": "Your server address and a token.",
+    "note": "Set up a separate user for Muse and start read-only.",
+    "logo": "paperless-ngx.svg",
+    "size": "68%"
+  },
+  "n8n": {
+    "name": "n8n",
+    "does": "Run the workflows you choose.",
+    "need": "Your server address and sign-in.",
+    "note": "Share only a few. A workflow can do anything its logins allow.",
+    "logo": "n8n.svg",
+    "size": "76%"
+  },
+  "composio": {
+    "name": "Composio",
+    "does": "Reach many apps through one connection.",
+    "need": "A Composio API key.",
+    "note": "One key reaches every app you link there, so link only what you need.",
+    "logo": "composio.webp",
+    "size": "100%",
+    "tile": "#171614"
+  },
+  "wati": {
+    "name": "Wati",
+    "does": "Work with WhatsApp contacts, chats and campaigns.",
+    "need": "Your Wati sign-in.",
+    "note": "Muse can message customers. Read each draft before it goes out.",
+    "logo": "wati-placeholder.svg",
+    "size": "100%"
+  },
+  "openlore": {
+    "name": "OpenLore",
+    "does": "Search your team’s knowledge base.",
+    "need": "Your server address and a read-only token.",
+    "note": "Your server will be on the public internet, so require sign-in.",
+    "logo": "openlore.svg",
+    "size": "100%"
+  },
+  "macro102": {
+    "name": "macro102",
+    "does": "Ask questions of an open economics textbook.",
+    "need": "Nothing. It’s free and public.",
+    "note": "A safe one to try first.",
+    "logo": "macro102.webp",
+    "size": "100%",
+    "tile": "#0b1425"
+  },
+  "muse-china-shopping": {
+    "name": "China Shopping",
+    "does": "Compare prices on Taobao, JD and Pinduoduo.",
+    "need": "A Haina API key, which needs approval.",
+    "note": "It can’t order or pay. Check the final price on the product page.",
+    "logo": "shopping-placeholder.svg",
+    "size": "100%"
+  },
+  "pi-muse-connector": {
+    "name": "Pi Muse",
+    "does": "Hand coding tasks to the Pi agent on your computer.",
+    "need": "Pi running at a public web address.",
+    "note": "High risk. It runs code on your machine with weak protection, so read the source first.",
+    "logo": "pi.svg",
+    "size": "92%",
+    "tile": "#0c1440"
+  }
+}
