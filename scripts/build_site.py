@@ -37,14 +37,18 @@ def squeeze_js(js):
     return "\n".join(line for line in lines if line and not line.startswith("//"))
 
 
+TINTS = ("#d9f5ef", "#dfe8ff", "#eae2ff", "#ffe1f3")
+
+
 def tile(c, px):
+    if not c["logo"]:  # no logo file: show the first letter
+        return f'<span class="tile" style="background:{c["tile"]}">{html.escape(c["title"][0])}</span>'
     return (f'<span class="tile" style="background:{c["tile"]}"><img src="{c["logo"]}" alt="" '
             f'width="{px}" height="{px}" style="width:{c["size"]};height:{c["size"]}"></span>')
 
 
 def build(catalog):
     extras = json.loads((SITE / "connectors.json").read_text())
-    order = list(extras)
     connectors = {}
     for entry in catalog["connectors"]:
         x = extras.get(entry["id"], {})
@@ -53,18 +57,20 @@ def build(catalog):
             "does": x.get("does", entry["summary"]),
             "need": x.get("need", entry["auth"]),
             "note": x.get("note", entry["risk"]),
-            "logo": "logos/" + x.get("logo", "default.svg"),
+            "logo": "logos/" + x["logo"] if x.get("logo") else "",
             "size": x.get("size", "100%"),
-            "tile": x.get("tile", "#fff"),
+            "tile": x.get("tile", "#fff" if x.get("logo") else TINTS[sum(map(ord, entry["id"])) % len(TINTS)]),
             "prompt": full_prompt(entry),
             "source": entry["source"] if entry["source"].startswith("http") else "",
             "_text": f'{entry["name"]} {x.get("name", "")} {entry["summary"]} {x.get("does", "")}'.lower(),
         }
-    ids = sorted(connectors, key=lambda i: (order.index(i) if i in order else len(order),
-                                            connectors[i]["title"].lower()))
+    ids = sorted(connectors, key=lambda i: connectors[i]["title"].lower())
     items = "\n".join(
         f'<li data-text="{html.escape(c["_text"])}"><a href="#{i}" data-id="{i}">'
-        f'{tile(c, 56)}<span><strong>{html.escape(c["title"])}</strong>{html.escape(c["does"])}</span></a></li>'
+        f'{tile(c, 56)}<span><strong>{html.escape(c["title"])}</strong>{html.escape(c["does"])}</span></a>'
+        f'<button class="like" type="button" aria-pressed="false" aria-label="Like {html.escape(c["title"])}" hidden>'
+        f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3.500 15 3.500 9A4.700 4.700 0 0 1 12 6.300 4.700 4.700 0 0 1 20.500 9C20.500 15 12 20 12 20z"/></svg>'
+        f'<span></span></button></li>'
         for i, c in ((i, connectors[i]) for i in ids))
 
     hero = {i: p for i, p in HERO.items() if i in connectors}
