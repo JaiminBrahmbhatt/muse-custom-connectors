@@ -30,7 +30,8 @@ p { margin: 0; }
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; padding-block: 14px; font-weight: 600; }
 .top a { display: inline-block; padding: 10px 0; text-decoration: none; }
 .top nav { display: flex; align-items: center; gap: 12px; font-size: 16px; }
-.brand { font-weight: 700; letter-spacing: -.01em; }
+.top .brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 700; letter-spacing: -.01em; }
+.brand img { display: block; }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 24px 56px; padding-block: 32px 72px; }
 .pitch h1 { font-size: clamp(44px, 6.2vw, 76px); line-height: 1; }
@@ -133,5 +134,6 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
   .paste { padding-inline: 20px; }
   .actions { padding: 12px 20px calc(18px + env(safe-area-inset-bottom)); }
 }
-@media (max-width: 400px) { .top nav button span[dir] { position: absolute; width: 1px; overflow: hidden; clip-path: inset(50%); } }
+/* Phones get the logo alone. Its name stays for screen readers. */
+@media (max-width: 620px) { .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .map path, dialog[open] { animation: none; } }
