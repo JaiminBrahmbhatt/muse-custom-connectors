@@ -7,8 +7,11 @@
   const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
   const id = a => a.getAttribute('href').slice(1);
   // Meta's link settings (muse.ai/.well-known/apple-app-site-association) hand /chat to the Muse app, but not the home page.
-  const phone = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+  // The Android app fills in the prompt from the link. The iPhone app ignores it, so there people paste.
+  const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+  const phone = apple || /Android/.test(navigator.userAgent);
   const paste = $('.paste');
+  if (apple) paste.textContent = 'This copies the prompt and opens Muse. Then paste it into the chat.';
   let current, pushed = false;
 
   // The address holds the open connector, so each one can be linked to and Back closes it.
@@ -24,7 +27,7 @@
       const img = new Image(72, 72);
       img.alt = ''; img.src = c.logo; img.style.width = img.style.height = c.size; tile.append(img);
     } else tile.textContent = c.title[0];
-    label(open, c.prompt ? 'Open in Muse' : 'Read the source');
+    label(open, !c.prompt ? 'Read the source' : apple ? 'Copy and open Muse' : 'Open in Muse');
     open.href = c.prompt ? `https://muse.ai/${phone ? 'chat' : ''}?prompt=${encodeURIComponent(c.prompt)}` : c.source;
     if (phone && c.prompt) open.removeAttribute('target'); else open.target = '_blank';
     paste.hidden = !phone || !c.prompt;
@@ -51,8 +54,19 @@
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault(); show(id(a));
   });
-  // The app may open without the prompt filled in, so copy it on the way out. Don't wait, or the tap stops counting as one.
-  open.addEventListener('click', () => { if (phone && current.prompt) navigator.clipboard?.writeText(current.prompt).catch(() => {}); });
+  // Copy before the app takes over. This way finishes at once; the newer way can be cut off by the switch, so it is the backup.
+  const copyNow = text => {
+    const put = e => { e.preventDefault(); e.clipboardData.setData('text/plain', text); };
+    const chosen = getSelection();
+    let ok = false;
+    chosen.selectAllChildren($('.text'));
+    document.addEventListener('copy', put);
+    try { ok = document.execCommand('copy'); } catch {}
+    document.removeEventListener('copy', put);
+    chosen.removeAllRanges();
+    if (!ok) navigator.clipboard?.writeText(text).catch(() => { fail.hidden = false; });
+  };
+  open.addEventListener('click', () => { if (phone && current.prompt) copyNow(current.prompt); });
   copy.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(current.prompt); label(copy, 'Prompt copied'); }
     catch { fail.hidden = false; }
