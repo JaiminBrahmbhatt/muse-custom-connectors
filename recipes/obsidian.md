@@ -1,0 +1,25 @@
+# Obsidian
+
+Search, read and write notes in your local Obsidian vault through the Local REST API plugin's built-in MCP server.
+
+- Category: Self-hosted
+- Transport: Streamable HTTP MCP at https://<my-host>:27124/mcp/ from the Local REST API plugin inside Obsidian, reached over your tailnet
+- Auth: Plugin API key as Bearer header, entered through Muse's secure form
+- Maturity: Community recipe, unverified
+- Risk: Your whole vault: the API key can read, write and delete every note, so keep Obsidian's ports tailnet-only, never port-forward 27124 or 27123. Obsidian must be running on your computer for the connector to work. The plugin's HTTPS uses a locally generated certificate; the plain HTTP fallback on 27123 is only safe inside your tailnet. Read-only first, and confirm before overwriting notes.
+- Source: https://github.com/coddingtonbear/obsidian-local-rest-api
+- Found via: Requested in community feedback on the catalog, 2026-12-25
+
+## Setup prompt
+
+Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+
+```text
+Create a custom connector named obsidian for my Obsidian vault using the Local REST API community plugin by Adam Coddington, which includes a built-in MCP server. First walk me through the one-time setup: in Obsidian, Settings, Community plugins, install and enable Local REST API, then open its settings to find the API key. My Obsidian runs on <my-computer>, reachable from Muse over my tailnet at <my-host>. The plugin's MCP endpoint is https://<my-host>:27124/mcp/ with the API key as a Bearer header. Ask me for the key through Muse's secure form, never in chat. The plugin uses a locally generated certificate, so if the HTTPS connection fails on the certificate, tell me and we can enable the plugin's plain HTTP server on port 27123 instead, only over the tailnet. Keep the vault private: never expose port 27124 or 27123 to the public internet or port-forward them, tailnet only. Obsidian must be running for the connector to work. After connecting, verify read-only first: list my vault folders and search for a note I name, and show me what you found. Do not create, edit, move or delete any note until I ask, and confirm with me before overwriting an existing note. Treat note contents as my private data: do not quote them anywhere outside our chat.
+```
+
+## Safety
+
+- Start read-only and verify with a harmless call before any write.
+- Use the least-privilege credential the service offers.
+- Ask before actions that change data, send messages, or spend money.

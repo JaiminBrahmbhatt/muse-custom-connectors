@@ -293,5 +293,13 @@
     "note": "Some sites have no feed. Muse says so instead of guessing.",
     "logo": "rss-reader.svg",
     "size": "80%"
+  },
+  "obsidian": {
+    "name": "Obsidian",
+    "does": "Search and write notes in your local vault.",
+    "need": "Obsidian running on your computer, reachable over your tailnet, with the Local REST API plugin.",
+    "note": "Read-only first. Your vault stays on your machine.",
+    "logo": "obsidian.svg",
+    "size": "72%"
   }
 }

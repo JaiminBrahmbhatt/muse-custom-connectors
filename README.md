@@ -47,6 +47,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
 | [NVIDIA NIM](recipes/nvidia-nim.md) | Hosted API | API key as Bearer <redacted> | Community recipe, unverified |
 | [OBS Studio](recipes/obs-studio.md) | Self-hosted | WebSocket password | Community recipe, unverified |
+| [Obsidian](recipes/obsidian.md) | Self-hosted | Plugin API key as Bearer <redacted> | Community recipe, unverified |
 | [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token / OAuth | Official project guide |
 | [OpenRouter](recipes/openrouter.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
 | [Paperless-ngx](recipes/paperless-ngx.md) | Self-hosted | Token | Community recipe, unverified |
