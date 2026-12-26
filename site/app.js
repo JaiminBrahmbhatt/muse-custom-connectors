@@ -1,7 +1,8 @@
 (() => {
   const data = JSON.parse(document.getElementById('data').textContent);
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-  const dialog = $('dialog'), input = $('.search input'), rows = $$('.list > li');
+  const dialog = $('dialog'), input = $('.search input');
+  let rows = $$('[data-panel=community] > li');
   const open = $('[data-act=open]'), copy = $('[data-act=copy]'), share = $('[data-act=share]'), fail = $('.fail'), title = $('#sheet-title');
   const source = $('.source'), swap = $('.swap'), prompt = $('.prompt');
   const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
@@ -88,10 +89,17 @@
     rows.forEach(r => { r.hidden = !words.every(w => r.dataset.text.includes(w)); });
     $('.none').hidden = rows.some(r => !r.hidden);
   };
+  // Community / Official tabs. Search and the empty state follow the open tab.
+  $$('[data-tab]').forEach(tab => tab.addEventListener('click', () => {
+    $$('[data-tab]').forEach(t => t.setAttribute('aria-selected', t === tab));
+    $$('[data-panel]').forEach(panel => { panel.hidden = panel.dataset.panel !== tab.dataset.tab; });
+    rows = $$(`[data-panel=${tab.dataset.tab}] li[data-text]`);
+    filter();
+  }));
   input.addEventListener('input', filter);
   input.addEventListener('keydown', e => {
     const first = rows.find(r => !r.hidden);
-    if (e.key === 'Enter' && input.value.trim() && first) { input.blur(); show(id(first.querySelector('a'))); }
+    if (e.key === 'Enter' && input.value.trim() && first?.querySelector('a')) { input.blur(); show(id(first.querySelector('a'))); }
   });
 
   // Theme and light/dark choices, remembered on this device. early.js applies them on the next visit.

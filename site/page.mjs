@@ -91,7 +91,7 @@ const STEPS = [
   ['Add your key in the secure form', 'Muse checks that it works. Never paste a key into a chat.'],
 ];
 
-export const Page = ({connectors, themes, repo}) => h(React.Fragment, null,
+export const Page = ({connectors, official, themes, repo}) => h(React.Fragment, null,
   h('header', {className: 'top wrap'},
     h('a', {className: 'brand', href: './'}, h('img', {src: 'favicon.svg', alt: '', width: 36, height: 36}), h('span', null, 'Muse Custom Connectors')),
     h('nav', null, h('a', {href: '#how'}, 'How it works'), h(IconButton, {label: 'GitHub repository', variant: 'ghost', size: 'lg', href: repo, icon: githubMark}),
@@ -104,8 +104,19 @@ export const Page = ({connectors, themes, repo}) => h(React.Fragment, null,
         h(Heading, {level: 2, id: 'connectors-title'}, 'Connectors'),
         h('div', {className: 'search', hidden: true},
           h(TextInput, {label: 'Search connectors', isLabelHidden: true, type: 'search', startIcon: 'search', size: 'lg', placeholder: 'Search apps or photos…', autoComplete: 'off', value: '', onChange: noop}))),
-      h(List, {className: 'list'}, Object.entries(connectors).map(([id, c]) =>
+      h('div', {className: 'tabs', role: 'tablist', 'aria-label': 'Connector type'},
+        h('button', {type: 'button', role: 'tab', 'aria-selected': 'true', 'data-tab': 'community'}, `Community (${Object.keys(connectors).length})`),
+        h('button', {type: 'button', role: 'tab', 'aria-selected': 'false', 'data-tab': 'official'}, `Official (${official.connectors.length})`)),
+      h(List, {className: 'list', 'data-panel': 'community'}, Object.entries(connectors).map(([id, c]) =>
         h(ListItem, {key: id, href: `#${id}`, 'data-text': c.text, label: c.title, description: h('span', null, c.does), startContent: h(Tile, {c, px: 56})}))),
+      h('div', {'data-panel': 'official', hidden: true},
+        h(Text, {as: 'p', display: 'block', color: 'secondary', className: 'official-note'},
+          'Apps Muse already supports officially. Connect them in Muse under Settings, then Connectors. Availability varies by country and account, and this list only covers publicly documented connectors, so check the app for the full directory. ',
+          h(Link, {href: official.source, target: '_blank', rel: 'noopener', hasUnderline: true}, 'Source')),
+        h('ul', {className: 'list official-list'}, official.connectors.map(c =>
+          h('li', {key: c.name, 'data-text': `${c.name} ${c.category} ${c.does}`.toLowerCase()},
+            h('span', {className: 'tile'}, c.name[0]),
+            h('span', null, h('span', {className: 'official-name'}, c.name), h('span', {className: 'official-does'}, `${c.does} `, h('em', null, c.category))))))),
       h('p', {className: 'none', role: 'status', hidden: true}, 'Nothing matches that. Try an app name, or ',
         h(Link, {href: `${repo}/issues/new?template=connector-request.yml`, target: '_blank', rel: 'noopener', hasUnderline: true}, 'request it on GitHub'), '.')),
     h('section', {className: 'wrap how', id: 'how'},

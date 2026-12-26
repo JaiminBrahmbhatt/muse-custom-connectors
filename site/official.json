@@ -1,0 +1,371 @@
+{
+  "updated": "2026-12-26",
+  "source": "https://www.superagnt.com/muse/connectors",
+  "connectors": [
+    {
+      "name": "Facebook",
+      "category": "Meta apps",
+      "does": "Read and post on your Facebook account."
+    },
+    {
+      "name": "Instagram",
+      "category": "Meta apps",
+      "does": "Read and publish on Instagram."
+    },
+    {
+      "name": "Threads",
+      "category": "Meta apps",
+      "does": "Read and publish on Threads."
+    },
+    {
+      "name": "Meta Business Manager",
+      "category": "Meta apps",
+      "does": "Ad accounts, Pages and Instagram analytics."
+    },
+    {
+      "name": "Interests",
+      "category": "Meta apps",
+      "does": "Share your interests summary with Meta apps."
+    },
+    {
+      "name": "Messenger",
+      "category": "Meta apps",
+      "does": "Read and send Messenger chats."
+    },
+    {
+      "name": "Instagram Messages",
+      "category": "Meta apps",
+      "does": "Read and send Instagram DMs."
+    },
+    {
+      "name": "Threads Messages",
+      "category": "Meta apps",
+      "does": "Read and send Threads DMs."
+    },
+    {
+      "name": "Shopping Search (Meta Catalog)",
+      "category": "Meta apps",
+      "does": "Search products across many stores."
+    },
+    {
+      "name": "Gmail",
+      "category": "Email, calendar and contacts",
+      "does": "Search, read and send email."
+    },
+    {
+      "name": "Google Calendar",
+      "category": "Email, calendar and contacts",
+      "does": "See and manage your calendar."
+    },
+    {
+      "name": "Outlook",
+      "category": "Email, calendar and contacts",
+      "does": "Mail, calendar and contacts."
+    },
+    {
+      "name": "Google Contacts",
+      "category": "Email, calendar and contacts",
+      "does": "Look up and manage contacts."
+    },
+    {
+      "name": "Google Tasks",
+      "category": "Email, calendar and contacts",
+      "does": "Manage your task lists."
+    },
+    {
+      "name": "Calendly",
+      "category": "Email, calendar and contacts",
+      "does": "Book and manage meetings."
+    },
+    {
+      "name": "Notion",
+      "category": "Docs, notes and team work",
+      "does": "Pages, databases and notes."
+    },
+    {
+      "name": "Granola",
+      "category": "Docs, notes and team work",
+      "does": "Meeting notes."
+    },
+    {
+      "name": "Asana",
+      "category": "Docs, notes and team work",
+      "does": "Projects and tasks."
+    },
+    {
+      "name": "Box",
+      "category": "Docs, notes and team work",
+      "does": "Files and folders."
+    },
+    {
+      "name": "Dropbox",
+      "category": "Docs, notes and team work",
+      "does": "Files and folders."
+    },
+    {
+      "name": "Slack",
+      "category": "Docs, notes and team work",
+      "does": "Team chat and channels."
+    },
+    {
+      "name": "Zoom",
+      "category": "Docs, notes and team work",
+      "does": "Meetings and recordings."
+    },
+    {
+      "name": "Google Docs",
+      "category": "Docs, notes and team work",
+      "does": "Read and write documents."
+    },
+    {
+      "name": "Google Drive",
+      "category": "Docs, notes and team work",
+      "does": "Find and share files."
+    },
+    {
+      "name": "Google Sheets",
+      "category": "Docs, notes and team work",
+      "does": "Read and edit spreadsheets."
+    },
+    {
+      "name": "Google Slides",
+      "category": "Docs, notes and team work",
+      "does": "Read and edit presentations."
+    },
+    {
+      "name": "Google Forms",
+      "category": "Docs, notes and team work",
+      "does": "Forms and responses."
+    },
+    {
+      "name": "Airtable",
+      "category": "Docs, notes and team work",
+      "does": "Bases, records and workflows."
+    },
+    {
+      "name": "Shopify",
+      "category": "Running a business",
+      "does": "Your store, orders and products."
+    },
+    {
+      "name": "Stripe",
+      "category": "Running a business",
+      "does": "Payments, customers and invoices."
+    },
+    {
+      "name": "Intuit QuickBooks",
+      "category": "Running a business",
+      "does": "Books and invoices."
+    },
+    {
+      "name": "Xero",
+      "category": "Running a business",
+      "does": "Accounting and invoices."
+    },
+    {
+      "name": "Gusto",
+      "category": "Running a business",
+      "does": "Payroll and HR."
+    },
+    {
+      "name": "Canva",
+      "category": "Running a business",
+      "does": "Designs and social posts."
+    },
+    {
+      "name": "Figma",
+      "category": "Running a business",
+      "does": "Design files."
+    },
+    {
+      "name": "Adobe",
+      "category": "Running a business",
+      "does": "Creative Cloud tools."
+    },
+    {
+      "name": "Klaviyo",
+      "category": "Running a business",
+      "does": "Email campaigns and flows."
+    },
+    {
+      "name": "Hootsuite",
+      "category": "Running a business",
+      "does": "Social profiles and analytics."
+    },
+    {
+      "name": "Zendesk",
+      "category": "Running a business",
+      "does": "Support tickets."
+    },
+    {
+      "name": "HubSpot",
+      "category": "Sales and CRM",
+      "does": "CRM, leads and pipeline."
+    },
+    {
+      "name": "HighLevel",
+      "category": "Sales and CRM",
+      "does": "CRM and marketing."
+    },
+    {
+      "name": "Close",
+      "category": "Sales and CRM",
+      "does": "Sales pipeline."
+    },
+    {
+      "name": "Crunchbase",
+      "category": "Sales and CRM",
+      "does": "Company data."
+    },
+    {
+      "name": "lemlist",
+      "category": "Sales and CRM",
+      "does": "Outreach campaigns."
+    },
+    {
+      "name": "Onsa",
+      "category": "Sales and CRM",
+      "does": "Outreach campaigns."
+    },
+    {
+      "name": "Link by Stripe",
+      "category": "Money, shopping and travel",
+      "does": "Pay at checkout with approval."
+    },
+    {
+      "name": "Shop Pay",
+      "category": "Money, shopping and travel",
+      "does": "Pay with your Shop Pay wallet."
+    },
+    {
+      "name": "PayPal",
+      "category": "Money, shopping and travel",
+      "does": "Pay with PayPal."
+    },
+    {
+      "name": "Shopify Catalog",
+      "category": "Money, shopping and travel",
+      "does": "Find and buy products."
+    },
+    {
+      "name": "Walmart",
+      "category": "Money, shopping and travel",
+      "does": "Shop Walmart."
+    },
+    {
+      "name": "Instacart",
+      "category": "Money, shopping and travel",
+      "does": "Groceries delivered."
+    },
+    {
+      "name": "Expedia",
+      "category": "Money, shopping and travel",
+      "does": "Hotels and stays."
+    },
+    {
+      "name": "OpenTable",
+      "category": "Money, shopping and travel",
+      "does": "Restaurant reservations."
+    },
+    {
+      "name": "Ticketmaster",
+      "category": "Money, shopping and travel",
+      "does": "Event tickets."
+    },
+    {
+      "name": "Fever",
+      "category": "Money, shopping and travel",
+      "does": "Local events and experiences."
+    },
+    {
+      "name": "Spotify",
+      "category": "Money, shopping and travel",
+      "does": "Music and playlists."
+    },
+    {
+      "name": "Plaid (Finances)",
+      "category": "Money, shopping and travel",
+      "does": "Balances and transactions."
+    },
+    {
+      "name": "DoorDash",
+      "category": "Money, shopping and travel",
+      "does": "Food delivery."
+    },
+    {
+      "name": "Grubhub",
+      "category": "Money, shopping and travel",
+      "does": "Food delivery."
+    },
+    {
+      "name": "Duffel",
+      "category": "Money, shopping and travel",
+      "does": "Flights and hotels."
+    },
+    {
+      "name": "Printify",
+      "category": "Money, shopping and travel",
+      "does": "Print-on-demand orders."
+    },
+    {
+      "name": "Apple Health",
+      "category": "Health, home and devices",
+      "does": "Health, sleep and workouts."
+    },
+    {
+      "name": "Android SMS",
+      "category": "Health, home and devices",
+      "does": "Text messages on Android."
+    },
+    {
+      "name": "Function Health",
+      "category": "Health, home and devices",
+      "does": "Lab results."
+    },
+    {
+      "name": "HealthEx",
+      "category": "Health, home and devices",
+      "does": "Health records."
+    },
+    {
+      "name": "Withings",
+      "category": "Health, home and devices",
+      "does": "Health devices and measurements."
+    },
+    {
+      "name": "Peloton",
+      "category": "Health, home and devices",
+      "does": "Workouts and classes."
+    },
+    {
+      "name": "Philips Hue",
+      "category": "Health, home and devices",
+      "does": "Smart lights."
+    },
+    {
+      "name": "Tessie",
+      "category": "Health, home and devices",
+      "does": "Tesla controls and data."
+    },
+    {
+      "name": "GitHub",
+      "category": "Building, code and security",
+      "does": "Code, issues and pull requests."
+    },
+    {
+      "name": "Lovable",
+      "category": "Building, code and security",
+      "does": "Build web apps from a description."
+    },
+    {
+      "name": "1Password",
+      "category": "Building, code and security",
+      "does": "Sign in with saved logins."
+    },
+    {
+      "name": "Tailscale",
+      "category": "Building, code and security",
+      "does": "Reach devices on your private network."
+    }
+  ]
+}
