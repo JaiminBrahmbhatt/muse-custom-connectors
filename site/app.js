@@ -2,7 +2,7 @@
   const data = JSON.parse(document.getElementById('data').textContent);
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const dialog = $('dialog'), input = $('.search input'), rows = $$('.list > li');
-  const open = $('[data-act=open]'), copy = $('[data-act=copy]'), fail = $('.fail'), title = $('#sheet-title');
+  const open = $('[data-act=open]'), copy = $('[data-act=copy]'), share = $('[data-act=share]'), fail = $('.fail'), title = $('#sheet-title');
   const source = $('.source'), swap = $('.swap'), prompt = $('.prompt');
   const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
   const id = a => a.getAttribute('href').slice(1);
@@ -18,7 +18,7 @@
   const sync = () => {
     const c = data[decodeURIComponent(location.hash.slice(1))];
     if (!c) { pushed = false; if (dialog.open) dialog.close(); return; }
-    current = c;
+    current = {...c, id: decodeURIComponent(location.hash.slice(1))};
     title.textContent = c.title;
     dialog.querySelectorAll('[data-f]').forEach(n => { n.textContent = c[n.dataset.f]; });
     const tile = $('.sheet .tile');
@@ -31,7 +31,7 @@
     open.href = c.prompt ? `https://muse.ai/${phone ? 'chat' : ''}?prompt=${encodeURIComponent(c.prompt)}` : c.source;
     if (phone && c.prompt) open.removeAttribute('target'); else open.target = '_blank';
     paste.hidden = !phone || !c.prompt;
-    label(copy, 'Copy prompt');
+    label(copy, 'Copy prompt'); label(share, 'Share');
     copy.hidden = prompt.hidden = !c.prompt;
     swap.hidden = !/<[^>]+>/.test(c.prompt);
     fail.hidden = true;
@@ -69,6 +69,16 @@
   open.addEventListener('click', () => { if (phone && current.prompt) copyNow(current.prompt); });
   copy.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(current.prompt); label(copy, 'Prompt copied'); }
+    catch { fail.hidden = false; }
+  });
+  // Share the direct link to this connector. Phones get the share sheet; elsewhere the link is copied.
+  share.addEventListener('click', async () => {
+    const url = `${location.origin}${location.pathname}#${current.id}`;
+    if (navigator.share) {
+      try { await navigator.share({title: `${current.title} for Muse`, text: current.does, url}); return; }
+      catch (e) { if (e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); label(share, 'Link copied'); }
     catch { fail.hidden = false; }
   });
 

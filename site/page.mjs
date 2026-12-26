@@ -81,7 +81,8 @@ const Details = () => h(Dialog, {isOpen: false, onOpenChange: noop, width: 560, 
       h('p', {className: 'paste', hidden: true}, 'Open in Muse also copies the prompt. If the chat is empty, paste it in.'),
       h('div', {className: 'actions'},
         h(Button, {label: 'Open in Muse', variant: 'primary', size: 'lg', href: '#', target: '_blank', rel: 'noopener', 'data-act': 'open'}),
-        h(Button, {label: 'Copy prompt', size: 'lg', 'data-act': 'copy'}))),
+        h(Button, {label: 'Copy prompt', size: 'lg', 'data-act': 'copy'}),
+        h(Button, {label: 'Share', size: 'lg', 'data-act': 'share'}))),
   }));
 
 const STEPS = [
