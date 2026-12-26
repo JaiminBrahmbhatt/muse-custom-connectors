@@ -109,7 +109,9 @@
   $('.search').hidden = false;
   const tabs = $$('[data-tab]'), none = $('.none'), elsewhere = $('.elsewhere');
   const lists = Object.fromEntries(tabs.map(t => [t.dataset.tab, $$(`[data-panel=${t.dataset.tab}] li[data-text]`)]));
-  let tab = 'community';
+  const officialList = $('.official-list');
+  let tab = 'community', expanded = false;
+  $('.all button').addEventListener('click', () => { expanded = true; filter(); officialList.querySelector('.more a').focus({preventScroll: true}); });
   // Search covers both tabs: each tab shows how many matches it has, and an empty one points to the other.
   const filter = () => {
     const words = input.value.toLowerCase().split(/\s+/).filter(Boolean), found = {};
@@ -119,6 +121,9 @@
       found[name] = lists[name].filter(r => !r.hidden).length;
       t.textContent = `${t.dataset.label} (${found[name]})`;
     });
+    // The long Official list starts short. Searching looks through all of it.
+    officialList.classList.toggle('full', expanded || !!words.length);
+    $('.all').hidden = expanded || !!words.length;
     const other = tabs.find(t => t.dataset.tab !== tab);
     none.hidden = !!found[tab] || !!found[other.dataset.tab];
     elsewhere.hidden = !!found[tab] || !found[other.dataset.tab];
