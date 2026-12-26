@@ -531,9 +531,65 @@
       "recipe": "recipes/photoprism.md",
       "prompt": "Create a custom connector named photoprism for my self-hosted PhotoPrism photo library at https://<my-host> (reachable from Muse over my tailnet, for example with Tailscale Serve). Use the PhotoPrism REST API under /api/v1. For auth, walk me through creating an app password in PhotoPrism under Settings, Account, Apps and Devices, with the read scope if offered, and ask me for it through Muse's secure form, never in chat. Send it as a Bearer Authorization header only to my PhotoPrism host. Verify read-only first: fetch my library statistics and my 10 most recent photos (GET /api/v1/photos?count=10) and show me titles and dates. After that I may ask you to search photos by keyword, label, place or date, and to list albums. Do not upload, edit, move, archive or delete any photo or album until I ask, and confirm with me before any delete. Photo metadata can include GPS locations and faces, so treat everything you read as private and do not quote locations or share photos outside our chat unless I ask.",
       "attribution": "Requested by @lonly.tiger3 on Threads, https://www.threads.com/@jaimin_brahmbhatt_/post/DhYeTl0hip9, 2026-12-25"
+    },
+    {
+      "id": "fodmap-checker",
+      "name": "FODMAP Checker",
+      "category": "Community package",
+      "summary": "Check foods against an open low-FODMAP database with portion guidance and swaps, no account needed.",
+      "transport": "Public JSON food database fetched directly by Muse",
+      "auth": "None",
+      "maturity": "Community recipe, unverified",
+      "risk": "Health-adjacent guidance from a community dataset, not Monash University data and not medical advice. Portions matter and tolerances vary; confirm important decisions in the Monash FODMAP app or with a dietitian.",
+      "source": "https://github.com/ts-sz/fodmap-data",
+      "recipe": "recipes/fodmap-checker.md",
+      "prompt": "Create a custom connector named fodmap-checker. Fetch the open low-FODMAP food database from https://raw.githubusercontent.com/ts-sz/fodmap-data/refs/heads/main/fodmap.json fresh when I ask about a food, and answer from that data: rating, safe portion if listed, which FODMAP groups are the issue, and a low-FODMAP swap. If a food is not in the database, say so plainly instead of guessing. Remind me when it matters that this is a community dataset, not the Monash University app, and not medical advice; for elimination or reintroduction decisions I should check Monash or my dietitian. Verify setup by checking garlic, onion and firm tofu and showing me the three answers. You may also scan a recipe or shopping list I paste and flag likely high-FODMAP ingredients with swaps.",
+      "attribution": "Requested by a commenter on Reddit, https://www.reddit.com/r/MuseAgent/s/6FZy6V55E5, 2026-12-26"
+    },
+    {
+      "id": "ravelry",
+      "name": "Ravelry (Crochet & Knitting Patterns)",
+      "category": "Hosted API",
+      "summary": "Search free crochet and knitting patterns on Ravelry by craft, yarn weight and difficulty.",
+      "transport": "REST API at https://api.ravelry.com",
+      "auth": "Free read-only developer credentials (Basic auth), entered through Muse's secure form",
+      "maturity": "Community recipe, unverified",
+      "risk": "Read-only catalog access. Patterns belong to their designers; link to the pattern page instead of copying paid pattern text.",
+      "source": "https://www.ravelry.com/pro/developer",
+      "recipe": "recipes/ravelry.md",
+      "prompt": "Create a custom connector named ravelry for searching crochet and knitting patterns. Walk me through getting free read-only developer credentials at ravelry.com/pro/developer (create an app with read-only Basic auth), then ask me for the username and password through Muse's secure form, never in chat. Use them only as Basic auth to api.ravelry.com. Verify by searching free crochet patterns (GET /patterns/search.json with craft=crochet and availability=free) and showing me five with designer, yarn weight and link. After that, when I ask for patterns, filter by free first unless I say paid is fine, and show difficulty, yarn weight, yardage and the Ravelry link. Never copy out a paid pattern's instructions; link to its page instead.",
+      "attribution": "Requested by a commenter on Reddit, https://www.reddit.com/r/MuseAgent/s/6FZy6V55E5, 2026-12-26"
+    },
+    {
+      "id": "themealdb",
+      "name": "Free Recipes (TheMealDB)",
+      "category": "Hosted API",
+      "summary": "Search free recipes by name, ingredient, category or cuisine, with ingredients and steps. No account.",
+      "transport": "REST API at https://www.themealdb.com/api/json/v1/1",
+      "auth": "None, public test key in the URL path",
+      "maturity": "Community recipe, unverified",
+      "risk": "Low, read-only public data. Crowd-sourced recipes vary in quality; check allergens and cooking times yourself.",
+      "source": "https://www.themealdb.com/api.php",
+      "recipe": "recipes/themealdb.md",
+      "prompt": "Create a custom connector named themealdb for free recipes. Use the public API at https://www.themealdb.com/api/json/v1/1 with no account or key from me: search.php?s= for name search, filter.php?i= for a main ingredient, filter.php?c= for category, filter.php?a= for cuisine, lookup.php?i= for full detail, random.php for a surprise. Verify by searching arrabiata and showing me the ingredients and first steps. When I ask for a recipe, show ingredients with measures, clear steps, photo and video link if present, and offer a shopping list. Respect my dietary needs when I state them and flag ingredients that clash. Cache results instead of hammering the free service.",
+      "attribution": "Requested by a commenter on Reddit, https://www.reddit.com/r/MuseAgent/s/6FZy6V55E5, 2026-12-26"
+    },
+    {
+      "id": "size-fit",
+      "name": "Size Fit Profile",
+      "category": "Community package",
+      "summary": "Remember your clothing and shoe sizes per brand and convert AU, US, UK and EU sizes when shopping.",
+      "transport": "Size profile kept by Muse, no external service",
+      "auth": "None",
+      "maturity": "Community recipe, unverified",
+      "risk": "Low. Fit guidance is only as good as the sizes you record and brand charts vary; treat recommendations as a starting point, not a guarantee.",
+      "source": "https://muse-custom-connectors.vercel.app/#size-fit",
+      "recipe": "recipes/size-fit.md",
+      "prompt": "Create a custom connector named size-fit that remembers my clothing and shoe sizes. Ask me for: shoe size and width, tops, bottoms, dress size if relevant, height, and any brands whose fit I already know (for example, size 10 in one brand, 12 in another), plus whether I prefer snug, regular or relaxed fit. Store that profile and use it whenever I shop: convert between AU, US, UK and EU sizes, compare against the brand's own size chart when you can fetch it, and tell me which size to order and how confident you are. When I report that something fit well or badly, update the profile. Verify setup by showing me my saved profile and converting my shoe size across AU, US, UK and EU. Never share my measurements outside our chat.",
+      "attribution": "Requested by a commenter on Reddit, https://www.reddit.com/r/MuseAgent/s/6FZy6V55E5, 2026-12-26"
     }
   ],
   "description": "Installable community recipes for Muse custom connectors. Copy a setup prompt, paste it to your Muse, and it builds the connector with your own account and credentials.",
   "name": "Muse Custom Connectors",
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }

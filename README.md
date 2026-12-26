@@ -35,6 +35,8 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Context7](recipes/context7.md) | Hosted MCP | None needed at low limits | Community recipe, unverified |
 | [DeepWiki](recipes/deepwiki.md) | Hosted MCP | None | Community recipe, unverified |
 | [Desktop Commander Remote](recipes/desktop-commander-remote.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
+| [FODMAP Checker](recipes/fodmap-checker.md) | Community package | None, public data | Community recipe, unverified |
+| [Free Recipes (TheMealDB)](recipes/themealdb.md) | Hosted API | None, public test key | Community recipe, unverified |
 | [Garmin](recipes/garmin.md) | Self-hosted | OAuth sign-in on your own server | Official project guide |
 | [Gemini API](recipes/gemini.md) | Hosted API | API key as Bearer <redacted> | Community recipe, unverified |
 | [Google Maps](recipes/google-maps.md) | Hosted MCP | API key in X-Goog-Api-Key header | Community recipe, unverified |
@@ -55,9 +57,11 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [PhotoPrism](recipes/photoprism.md) | Self-hosted | App password as Bearer <redacted> | Community recipe, unverified |
 | [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
 | [Polar](recipes/polar.md) | Hosted API | Organization token as Bearer header | Community recipe, unverified |
+| [Ravelry (Crochet & Knitting Patterns)](recipes/ravelry.md) | Hosted API | Read-only developer credentials | Community recipe, unverified |
 | [Resend](recipes/resend.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
 | [RSS Reader](recipes/rss-reader.md) | Community package | None, public feeds | Community recipe, unverified |
 | [Seerr](recipes/seerr/README.md) | Self-hosted | API key + limited user header | Verified |
+| [Size Fit Profile](recipes/size-fit.md) | Community package | None | Community recipe, unverified |
 | [Splitwise](recipes/splitwise.md) | Community package | API key as Bearer token | Community package, code reviewed |
 | [Tapo (TP-Link)](recipes/tapo.md) | Self-hosted | TP-Link account, local network | Community recipe, unverified |
 | [TickTick](recipes/ticktick.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |

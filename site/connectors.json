@@ -309,5 +309,37 @@
     "note": "Read-only first. Photos and locations stay private.",
     "logo": "photoprism.svg",
     "size": "80%"
+  },
+  "fodmap-checker": {
+    "name": "FODMAP Checker",
+    "does": "Check if a food is low FODMAP, with portions and swaps.",
+    "need": "Nothing. No account or key.",
+    "note": "Community data, not Monash. Not medical advice.",
+    "logo": "fodmap-checker.svg",
+    "size": "80%"
+  },
+  "ravelry": {
+    "name": "Ravelry",
+    "does": "Find free crochet and knitting patterns.",
+    "need": "Free Ravelry developer credentials.",
+    "note": "Read-only. Links to designer pages.",
+    "logo": "ravelry.svg",
+    "size": "80%"
+  },
+  "themealdb": {
+    "name": "Free Recipes",
+    "does": "Search recipes by ingredient or cuisine.",
+    "need": "Nothing. No account or key.",
+    "note": "Crowd-sourced, quality varies.",
+    "logo": "themealdb.svg",
+    "size": "80%"
+  },
+  "size-fit": {
+    "name": "Size Fit Profile",
+    "does": "Remember your sizes and convert AU/US/UK/EU when shopping.",
+    "need": "Your sizes and brands that fit you.",
+    "note": "Guidance, not a guarantee.",
+    "logo": "size-fit.svg",
+    "size": "80%"
   }
 }

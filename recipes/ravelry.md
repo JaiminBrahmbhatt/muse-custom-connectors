@@ -1,0 +1,25 @@
+# Ravelry (Crochet & Knitting Patterns)
+
+Search free crochet and knitting patterns on Ravelry by craft, yarn weight and difficulty.
+
+- Category: Hosted API
+- Transport: REST API at https://api.ravelry.com
+- Auth: Free read-only developer credentials (Basic auth), entered through Muse's secure form
+- Maturity: Community recipe, unverified
+- Risk: Read-only catalog access. Patterns belong to their designers; link to the pattern page instead of copying paid pattern text.
+- Source: https://www.ravelry.com/pro/developer
+- Found via: Requested by a commenter on Reddit, https://www.reddit.com/r/MuseAgent/s/6FZy6V55E5, 2026-12-26
+
+## Setup prompt
+
+Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+
+```text
+Create a custom connector named ravelry for searching crochet and knitting patterns. Walk me through getting free read-only developer credentials at ravelry.com/pro/developer (create an app with read-only Basic auth), then ask me for the username and password through Muse's secure form, never in chat. Use them only as Basic auth to api.ravelry.com. Verify by searching free crochet patterns (GET /patterns/search.json with craft=crochet and availability=free) and showing me five with designer, yarn weight and link. After that, when I ask for patterns, filter by free first unless I say paid is fine, and show difficulty, yarn weight, yardage and the Ravelry link. Never copy out a paid pattern's instructions; link to its page instead.
+```
+
+## Safety
+
+- Start read-only and verify with a harmless call before any write.
+- Use the least-privilege credential the service offers.
+- Ask before actions that change data, send messages, or spend money.
