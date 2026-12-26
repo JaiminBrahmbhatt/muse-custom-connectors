@@ -48,9 +48,19 @@
     dialog.querySelectorAll('*').forEach(n => { if (n.scrollTop) n.scrollTop = 0; });
     title.focus({preventScroll: true});
   };
-  const show = name => { pushed = true; location.hash = name; };
+  let place = null;
+  const show = name => { pushed = true; place = scrollY; location.hash = name; };
 
-  addEventListener('hashchange', sync);
+  // Going back to an address like #connectors would scroll to it, so return to where the visitor was.
+  addEventListener('hashchange', () => {
+    const wasOpen = dialog.open;
+    sync();
+    if (wasOpen && !dialog.open && place !== null) {
+      const top = place; place = null;
+      const stay = () => scrollTo({top, behavior: 'instant'});
+      stay(); requestAnimationFrame(stay);
+    }
+  });
   dialog.addEventListener('close', () => {
     if (!data[decodeURIComponent(location.hash.slice(1))]) return;
     if (pushed) history.back(); else history.replaceState(null, '', location.pathname + location.search);
