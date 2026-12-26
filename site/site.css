@@ -74,7 +74,7 @@ p { margin: 0; }
 .search { flex: 0 1 340px; min-width: 0; }
 .search input { width: 100%; min-width: 0; font-size: 17px; }
 .search .astryx-text-input { height: 50px; padding-inline: 14px; }
-.list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; margin: 0; padding: 0; list-style: none; }
+.list { overflow: visible; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; margin: 0; padding: 0; list-style: none; }
 .list li { gap: 16px; min-height: 104px; padding: 16px 0; border-top: 1px solid var(--line); border-radius: 0; background: none; }
 .list li:hover a > span:first-child { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .list .tile { width: var(--tile-size); height: var(--tile-size); border-radius: var(--tile-radius); }
