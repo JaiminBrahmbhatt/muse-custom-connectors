@@ -40,6 +40,8 @@ p { margin: 0; }
 [data-astryx-theme="matcha"] .pitch h1 { line-height: 1.5; font-size: clamp(36px, 5vw, 58px); }
 .pitch p { max-width: 34ch; margin: 22px 0 30px; font-size: 20px; line-height: 1.5; }
 .pitch a, .actions > * { min-height: 52px; padding-inline: 24px; font-size: 17px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.pitch .cta + p { margin-top: 16px; font-size: 15px; }
 /* Theme menu */
 #themes { position: absolute; inset: 66px max(18px, calc((100vw - 1160px) / 2 + 40px)) auto auto; width: 330px; max-width: calc(100vw - 36px); margin: 0; padding: 14px; border: 1px solid var(--line); border-radius: min(var(--radius-container), 20px); background: var(--color-background-popover); color: inherit; box-shadow: var(--shadow-high); }
 .modes, .looks { display: grid; gap: 6px; }

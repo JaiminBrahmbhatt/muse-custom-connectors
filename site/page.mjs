@@ -31,14 +31,17 @@ const HERO = {
 const Tile = ({c, px, style}) => h('span', {className: 'tile', style: {background: c.tile, ...style}},
   c.logo ? h('img', {src: c.logo, alt: '', width: px, height: px, style: {width: c.size, height: c.size}}) : c.title[0]);
 
-const Hero = ({connectors}) => {
+const Hero = ({connectors, repo}) => {
   const spots = Object.entries(HERO).filter(([id]) => connectors[id]);
   return h('section', {className: 'hero wrap'},
     h('div', {className: 'pitch'},
       h(Heading, {level: 1}, 'Connect your apps to Muse'),
       h(Text, {as: 'p', display: 'block', type: 'large', weight: 'normal', color: 'secondary'}, 'Pick an app and send its setup prompt. Muse builds the connection and checks that it works.'),
       h(Text, {as: 'p', display: 'block', color: 'secondary'}, 'These are community custom connectors, not Muse’s official list. For apps Muse already supports, check Settings, then Connectors, in Muse first.'),
-      h(Button, {label: 'Browse connectors', variant: 'primary', size: 'lg', href: '#connectors'})),
+      h('div', {className: 'cta'},
+        h(Button, {label: 'Browse connectors', variant: 'primary', size: 'lg', href: '#connectors'}),
+        h(Button, {label: 'Request a connector', variant: 'secondary', size: 'lg', href: `${repo}/issues/new?template=connector-request.yml`, target: '_blank', rel: 'noopener'})),
+      h(Text, {as: 'p', display: 'block', color: 'secondary', type: 'supporting'}, 'Want one that is not here? Request it, or ', h(Link, {href: `${repo}/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement`, target: '_blank', rel: 'noopener', hasUnderline: true}, 'vote on open requests'), ' with a thumbs-up.')),
     h('div', {className: 'map', 'aria-hidden': true},
       h('svg', {viewBox: '0 0 480 420', fill: 'none'},
         h('defs', null, h('linearGradient', {id: 'wire', gradientUnits: 'userSpaceOnUse', x1: 40, y1: 40, x2: 440, y2: 380},
@@ -94,7 +97,7 @@ export const Page = ({connectors, themes, repo}) => h(React.Fragment, null,
       h(Button, {label: 'Theme', icon: halfMoon, size: 'lg', popoverTarget: 'themes'}))),
   h(ThemeMenu, {themes}),
   h('main', null,
-    h(Hero, {connectors}),
+    h(Hero, {connectors, repo}),
     h('section', {className: 'wrap', id: 'connectors', 'aria-labelledby': 'connectors-title'},
       h('div', {className: 'bar'},
         h(Heading, {level: 2, id: 'connectors-title'}, 'Connectors'),
@@ -103,7 +106,7 @@ export const Page = ({connectors, themes, repo}) => h(React.Fragment, null,
       h(List, {className: 'list'}, Object.entries(connectors).map(([id, c]) =>
         h(ListItem, {key: id, href: `#${id}`, 'data-text': c.text, label: c.title, description: h('span', null, c.does), startContent: h(Tile, {c, px: 56})}))),
       h('p', {className: 'none', role: 'status', hidden: true}, 'Nothing matches that. Try an app name, or ',
-        h(Link, {href: `${repo}/issues/new`, hasUnderline: true}, 'request it on GitHub'), '.')),
+        h(Link, {href: `${repo}/issues/new?template=connector-request.yml`, target: '_blank', rel: 'noopener', hasUnderline: true}, 'request it on GitHub'), '.')),
     h('section', {className: 'wrap how', id: 'how'},
       h(Heading, {level: 2}, 'How it works'),
       h('ol', null, STEPS.map(([title, text]) => h('li', {key: title}, h(Heading, {level: 3}, title), h(Text, {as: 'p', display: 'block', color: 'secondary'}, text)))))),

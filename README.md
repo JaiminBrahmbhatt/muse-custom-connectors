@@ -16,6 +16,10 @@ This is an independent community project. It is not affiliated with, endorsed by
 4. Enter the credential only in Muse's secure form.
 5. Let Muse verify read-only first. Only then ask it to change anything.
 
+## Request a connector
+
+Want a recipe that is not here? [Open a connector request](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/new?template=connector-request.yml). The form asks for the app, what you would use it for, and any API or MCP link you know. To vote for someone else's request, thumbs-up it in the [open requests list](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement). Most-wanted first.
+
 ## Catalog
 
 | Connector | Category | Auth | Maturity |

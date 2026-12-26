@@ -1,0 +1,51 @@
+name: Connector request
+description: Ask for a new custom connector recipe, or vote on existing requests with a thumbs-up
+title: "[Request] "
+labels: ["feature request", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the request. Before opening a new one, check the [open requests](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) and thumbs-up yours if it is already there. That is how we see what people want next.
+
+        One check first: if Muse already supports the app officially (Settings, then Connectors, in Muse), we will not add a custom recipe for it.
+  - type: input
+    id: app
+    attributes:
+      label: App or service
+      description: The name of the app or service you want Muse to connect to.
+      placeholder: e.g. Miniflux
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What would you use it for?
+      description: The job you want Muse to do with it. One or two lines is plenty.
+      placeholder: e.g. A morning digest from my own RSS feeds.
+    validations:
+      required: true
+  - type: input
+    id: api
+    attributes:
+      label: API or MCP link (if you know one)
+      description: A link to the service's API docs or an existing MCP server speeds things up a lot.
+      placeholder: https://
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: How does it run?
+      options:
+        - Hosted service with an account
+        - Self-hosted on my own machine or NAS
+        - Local app on my computer
+        - Not sure
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I checked Muse's official connectors (Settings, then Connectors) and this app is not already there.
+          required: true
+        - label: I searched the open requests and this is not a duplicate.
+          required: true
