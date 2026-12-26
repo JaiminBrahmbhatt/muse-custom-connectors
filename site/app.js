@@ -58,9 +58,8 @@
 
   // Going back to an address like #connectors would scroll to it, so return to where the visitor was.
   addEventListener('hashchange', () => {
-    const wasOpen = dialog.open;
     sync();
-    if (wasOpen && !dialog.open && place !== null) {
+    if (!dialog.open && place !== null) {
       const top = place; place = null;
       const stay = () => scrollTo({top, behavior: 'instant'});
       stay(); requestAnimationFrame(stay);

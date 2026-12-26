@@ -90,7 +90,7 @@ p { margin: 0; }
 .official-does { display: block; font-size: 16px; line-height: 1.35; color: var(--soft); }
 .official-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .official-list li > span:not(.tile) { flex: 1; min-width: 0; overflow-wrap: anywhere; }
-.elsewhere { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 14px; padding: 24px 0; border-top: 1px solid var(--line); }
+.elsewhere { font-size: 16px; display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 14px; padding: 24px 0; border-top: 1px solid var(--line); }
 .elsewhere .pill-action { margin: 0; min-height: 44px; background: none; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
 .official-list:not(.full) .more { display: none; }
 .all { padding: 24px 0 0; border-top: 1px solid var(--line); text-align: center; }
@@ -157,6 +157,8 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
   .sheet { padding: 0 20px 10px; }
   .sheet-top { margin: 0 -20px; padding: 24px 60px 12px 20px; }
   .paste, .fail { padding-inline: 20px; }
+  .actions > * { padding-inline: 10px; }
+  [data-act="share"] { min-width: 84px; }
   .actions { padding: 12px 20px calc(18px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 360px) { .tabs button { padding-inline: 12px; font-size: 15px; } }
