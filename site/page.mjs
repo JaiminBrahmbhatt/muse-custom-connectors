@@ -116,7 +116,7 @@ export const Page = ({connectors, official, themes, repo}) => h(React.Fragment, 
           h(Link, {href: official.source, target: '_blank', rel: 'noopener', hasUnderline: true}, 'Source')),
         h('ul', {className: 'list official-list'}, official.connectors.map(c =>
           h('li', {key: c.name, 'data-text': `${c.name} ${c.category} ${c.does}`.toLowerCase()},
-            h('span', {className: 'tile official-tile'}, c.logo ? h('img', {src: c.logo, alt: '', loading: 'lazy', width: 34, height: 34}) : c.name[0]),
+            h('span', {className: 'tile official-tile'}, c.logo ? h('img', {src: c.logo, alt: '', loading: 'lazy', width: 45, height: 45}) : c.name[0]),
             h('span', null, h('span', {className: 'official-name'}, c.name), h('span', {className: 'official-does'}, `${c.does} `, h('em', null, c.category))),
             h('a', {className: 'official-connect', href: `https://muse.ai/chat?prompt=${encodeURIComponent(`Connect my ${c.name} account`)}`}, 'Connect'))))),
       h('p', {className: 'none', role: 'status', hidden: true}, 'Nothing matches that. Try an app name, or ',
