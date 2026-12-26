@@ -90,6 +90,8 @@ p { margin: 0; }
 .official-does { display: block; font-size: 16px; line-height: 1.35; color: var(--soft); }
 .official-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .official-list li > span:not(.tile) { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.elsewhere { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 14px; padding: 24px 0; border-top: 1px solid var(--line); }
+.elsewhere .pill-action { margin: 0; min-height: 44px; background: none; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
 .none { padding: 32px 0; border-top: 1px solid var(--line); }
 
 .how { padding-top: 88px; }

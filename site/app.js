@@ -10,7 +10,6 @@
   }, true);
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const dialog = $('dialog'), input = $('.search input');
-  let rows = $$('[data-panel=community] > li');
   const open = $('[data-act=open]'), copy = $('[data-act=copy]'), share = $('[data-act=share]'), fail = $('.fail'), title = $('#sheet-title');
   const source = $('.source'), swap = $('.swap'), prompt = $('.prompt');
   const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
@@ -98,22 +97,35 @@
   });
 
   $('.search').hidden = false;
+  const tabs = $$('[data-tab]'), none = $('.none'), elsewhere = $('.elsewhere');
+  const lists = Object.fromEntries(tabs.map(t => [t.dataset.tab, $$(`[data-panel=${t.dataset.tab}] li[data-text]`)]));
+  let tab = 'community';
+  // Search covers both tabs: each tab shows how many matches it has, and an empty one points to the other.
   const filter = () => {
-    const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
-    rows.forEach(r => { r.hidden = !words.every(w => r.dataset.text.includes(w)); });
-    $('.none').hidden = rows.some(r => !r.hidden);
+    const words = input.value.toLowerCase().split(/\s+/).filter(Boolean), found = {};
+    tabs.forEach(t => {
+      const name = t.dataset.tab;
+      lists[name].forEach(r => { r.hidden = !words.every(w => r.dataset.text.includes(w)); });
+      found[name] = lists[name].filter(r => !r.hidden).length;
+      t.textContent = `${t.dataset.label} (${found[name]})`;
+    });
+    const other = tabs.find(t => t.dataset.tab !== tab);
+    none.hidden = !!found[tab] || !!found[other.dataset.tab];
+    elsewhere.hidden = !!found[tab] || !found[other.dataset.tab];
+    if (!elsewhere.hidden) elsewhere.firstElementChild.textContent = `Show ${found[other.dataset.tab]} in ${other.dataset.label}`;
   };
-  // Community / Official tabs. Search and the empty state follow the open tab.
-  $$('[data-tab]').forEach(tab => tab.addEventListener('click', () => {
-    $$('[data-tab]').forEach(t => t.setAttribute('aria-selected', t === tab));
-    $$('[data-panel]').forEach(panel => { panel.hidden = panel.dataset.panel !== tab.dataset.tab; });
-    rows = $$(`[data-panel=${tab.dataset.tab}] li[data-text]`);
+  const choose = t => {
+    tab = t.dataset.tab;
+    tabs.forEach(o => o.setAttribute('aria-selected', o === t));
+    $$('[data-panel]').forEach(panel => { panel.hidden = panel.dataset.panel !== tab; });
     filter();
-  }));
+  };
+  tabs.forEach(t => t.addEventListener('click', () => choose(t)));
+  elsewhere.firstElementChild.addEventListener('click', () => { const t = tabs.find(o => o.dataset.tab !== tab); choose(t); t.focus(); });
   input.addEventListener('input', filter);
   input.addEventListener('keydown', e => {
-    const first = rows.find(r => !r.hidden);
-    if (e.key === 'Enter' && input.value.trim() && first?.querySelector('a')) { input.blur(); show(id(first.querySelector('a'))); }
+    const first = lists[tab].find(r => !r.hidden)?.querySelector('a');
+    if (e.key === 'Enter' && input.value.trim() && first) { input.blur(); show(id(first)); }
   });
 
   // Theme and light/dark choices, remembered on this device. early.js applies them on the next visit.
