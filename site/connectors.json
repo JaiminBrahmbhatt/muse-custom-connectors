@@ -66,7 +66,7 @@
   },
   "openlore": {
     "name": "OpenLore",
-    "does": "Search your team’s knowledge base.",
+    "does": "Search your team\u2019s knowledge base.",
     "need": "Your server address and a read-only token.",
     "note": "Your server will be on the public internet, so require sign-in.",
     "logo": "openlore.svg",
@@ -75,7 +75,7 @@
   "macro102": {
     "name": "macro102",
     "does": "Ask questions of an open economics textbook.",
-    "need": "Nothing. It’s free and public.",
+    "need": "Nothing. It\u2019s free and public.",
     "note": "A safe one to try first.",
     "logo": "macro102.webp",
     "size": "100%",
@@ -85,7 +85,7 @@
     "name": "China Shopping",
     "does": "Compare prices on Taobao, JD and Pinduoduo.",
     "need": "A Haina API key, which needs approval.",
-    "note": "It can’t order or pay. Check the final price on the product page."
+    "note": "It can\u2019t order or pay. Check the final price on the product page."
   },
   "pi-muse-connector": {
     "name": "Pi Muse",
@@ -131,7 +131,7 @@
   "deepwiki": {
     "name": "DeepWiki",
     "does": "Ask how any public GitHub project works.",
-    "need": "Nothing. It’s free and public.",
+    "need": "Nothing. It\u2019s free and public.",
     "note": "Answers are AI-written, so check important ones against the code.",
     "logo": "deepwiki.svg",
     "size": "72%"
@@ -155,7 +155,7 @@
   "parallel": {
     "name": "Parallel Search",
     "does": "Search the web and read pages.",
-    "need": "Nothing to start. It’s free without an account.",
+    "need": "Nothing to start. It\u2019s free without an account.",
     "note": "Your searches go to Parallel.",
     "logo": "parallel.svg",
     "size": "72%"
@@ -180,7 +180,7 @@
     "name": "YouTube",
     "does": "Read and sort new comments on your channel.",
     "need": "Your own copy on a free Cloudflare account, and a YouTube API key.",
-    "note": "It’s read-only unless you turn on replies.",
+    "note": "It\u2019s read-only unless you turn on replies.",
     "logo": "youtube.svg",
     "size": "72%"
   },
@@ -245,5 +245,37 @@
     "note": "You approve the exact email before it sends.",
     "logo": "resend.svg",
     "size": "72%"
+  },
+  "gemini": {
+    "name": "Gemini API",
+    "does": "Ask Gemini for a second opinion, free tier.",
+    "need": "A free AI Studio API key.",
+    "note": "Free-tier chats may train Google models.",
+    "logo": "gemini.svg",
+    "size": "72%"
+  },
+  "groq": {
+    "name": "Groq",
+    "does": "Fast open-model answers on the free plan.",
+    "need": "A free Groq API key.",
+    "note": "About 100 requests a day per model.",
+    "logo": "groq.svg",
+    "size": "80%"
+  },
+  "nvidia-nim": {
+    "name": "NVIDIA NIM",
+    "does": "Free hosted Kimi, GLM, Nemotron and more.",
+    "need": "A free NVIDIA API key.",
+    "note": "Evaluation only, prompts are recorded.",
+    "logo": "nvidia-nim.svg",
+    "size": "80%"
+  },
+  "cloudflare-workers-ai": {
+    "name": "Cloudflare Workers AI",
+    "does": "Open models on Cloudflare, 10k free Neurons a day.",
+    "need": "A Workers AI scoped token.",
+    "note": "Free plan cap errors, no surprise bill.",
+    "logo": "cloudflare-workers-ai.svg",
+    "size": "80%"
   }
 }

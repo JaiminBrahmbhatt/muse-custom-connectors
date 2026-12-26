@@ -26,18 +26,22 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [Blotato](recipes/blotato.md) | Hosted MCP | API key in blotato-api-key header | Official vendor guide |
 | [Blender (MCP for Blender)](recipes/blender.md) | Community package | None, private tailnet only | Community recipe, unverified |
 | [China Shopping](recipes/muse-china-shopping.md) | Community package | API key header | Community, live-tested |
+| [Cloudflare Workers AI](recipes/cloudflare-workers-ai.md) | Hosted API | Scoped API token as Bearer <redacted> | Community recipe, unverified |
 | [Composio Connect](recipes/composio.md) | Hosted MCP | API key header | Official vendor guide |
 | [Context7](recipes/context7.md) | Hosted MCP | None needed at low limits | Community recipe, unverified |
 | [DeepWiki](recipes/deepwiki.md) | Hosted MCP | None | Community recipe, unverified |
 | [Desktop Commander Remote](recipes/desktop-commander-remote.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
 | [Garmin](recipes/garmin.md) | Self-hosted | OAuth sign-in on your own server | Official project guide |
+| [Gemini API](recipes/gemini.md) | Hosted API | API key as Bearer <redacted> | Community recipe, unverified |
 | [Google Maps](recipes/google-maps.md) | Hosted MCP | API key in X-Goog-Api-Key header | Community recipe, unverified |
+| [Groq](recipes/groq.md) | Hosted API | API key as Bearer <redacted> | Community recipe, unverified |
 | [Home Assistant](recipes/home-assistant.md) | Self-hosted | OAuth | Community recipe, unverified |
 | [Immich](recipes/immich.md) | Self-hosted | Scoped API key | Community recipe, unverified |
 | [Jellyfin](recipes/jellyfin.md) | Self-hosted | API key | Community recipe, unverified |
 | [macro102 textbook](recipes/macro102.md) | Hosted MCP | None | Academic project |
 | [Magnify](recipes/magnify.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth / token | Community recipe, unverified |
+| [NVIDIA NIM](recipes/nvidia-nim.md) | Hosted API | API key as Bearer <redacted> | Community recipe, unverified |
 | [OBS Studio](recipes/obs-studio.md) | Self-hosted | WebSocket password | Community recipe, unverified |
 | [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token / OAuth | Official project guide |
 | [OpenRouter](recipes/openrouter.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
