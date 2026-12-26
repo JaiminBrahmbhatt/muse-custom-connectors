@@ -13,6 +13,9 @@
   const open = $('[data-act=open]'), copy = $('[data-act=copy]'), share = $('[data-act=share]'), fail = $('.fail'), title = $('#sheet-title');
   const source = $('.source'), swap = $('.swap'), prompt = $('.prompt');
   const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
+  // Confirm on the button without changing its width, so the buttons never move under a finger.
+  const done = button => { button.style.width = `${button.offsetWidth}px`; button.style.flex = 'none'; button.style.minWidth = 0; label(button, 'Copied'); };
+  const undone = (button, text) => { button.removeAttribute('style'); label(button, text); };
   const id = a => a.getAttribute('href').slice(1);
   // Meta's link settings (muse.ai/.well-known/apple-app-site-association) hand /chat to the Muse app, but not the home page.
   // The Android app fills in the prompt from the link. The iPhone app ignores it, so there people paste.
@@ -39,7 +42,7 @@
     open.href = c.prompt ? `https://muse.ai/${phone ? 'chat' : ''}?prompt=${encodeURIComponent(c.prompt)}` : c.source;
     if (phone && c.prompt) open.removeAttribute('target'); else open.target = '_blank';
     paste.hidden = !phone || !c.prompt;
-    label(copy, 'Copy prompt'); label(share, 'Share');
+    undone(copy, 'Copy prompt'); undone(share, 'Share');
     copy.hidden = prompt.hidden = !c.prompt;
     swap.hidden = !/<[^>]+>/.test(c.prompt);
     fail.hidden = true;
@@ -92,7 +95,7 @@
   });
   if (apple) $('.official-how').textContent = 'Tap Connect to copy a short message and open Muse, then paste it into the chat.';
   copy.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(current.prompt); label(copy, 'Prompt copied'); }
+    try { await navigator.clipboard.writeText(current.prompt); done(copy); }
     catch { fail.hidden = false; }
   });
   // Share the direct link to this connector. Phones get the share sheet; elsewhere the link is copied.
@@ -102,7 +105,7 @@
       try { await navigator.share({title: `${current.title} for Muse`, text: current.does, url}); return; }
       catch (e) { if (e.name === 'AbortError') return; }
     }
-    try { await navigator.clipboard.writeText(url); label(share, 'Link copied'); }
+    try { await navigator.clipboard.writeText(url); done(share); }
     catch { fail.hidden = false; }
   });
 
