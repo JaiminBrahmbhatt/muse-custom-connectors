@@ -52,6 +52,7 @@ This is an independent community project. It is not affiliated with, endorsed by
 | [Resend](recipes/resend.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
 | [Seerr](recipes/seerr/README.md) | Self-hosted | API key + limited user header | Verified |
 | [Splitwise](recipes/splitwise.md) | Community package | API key as Bearer token | Community package, code reviewed |
+| [Tapo (TP-Link)](recipes/tapo.md) | Self-hosted | TP-Link account, local network | Community recipe, unverified |
 | [TickTick](recipes/ticktick.md) | Hosted MCP | OAuth sign-in | Community recipe, unverified |
 | [Wati](recipes/wati.md) | Hosted MCP | OAuth | Official vendor guide |
 | [YouTube comments](recipes/youtube.md) | Self-hosted | Bearer token you create | Community recipe, unverified |

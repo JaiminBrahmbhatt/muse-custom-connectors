@@ -66,7 +66,7 @@
   },
   "openlore": {
     "name": "OpenLore",
-    "does": "Search your team\u2019s knowledge base.",
+    "does": "Search your team’s knowledge base.",
     "need": "Your server address and a read-only token.",
     "note": "Your server will be on the public internet, so require sign-in.",
     "logo": "openlore.svg",
@@ -75,7 +75,7 @@
   "macro102": {
     "name": "macro102",
     "does": "Ask questions of an open economics textbook.",
-    "need": "Nothing. It\u2019s free and public.",
+    "need": "Nothing. It’s free and public.",
     "note": "A safe one to try first.",
     "logo": "macro102.webp",
     "size": "100%",
@@ -85,7 +85,7 @@
     "name": "China Shopping",
     "does": "Compare prices on Taobao, JD and Pinduoduo.",
     "need": "A Haina API key, which needs approval.",
-    "note": "It can\u2019t order or pay. Check the final price on the product page."
+    "note": "It can’t order or pay. Check the final price on the product page."
   },
   "pi-muse-connector": {
     "name": "Pi Muse",
@@ -131,7 +131,7 @@
   "deepwiki": {
     "name": "DeepWiki",
     "does": "Ask how any public GitHub project works.",
-    "need": "Nothing. It\u2019s free and public.",
+    "need": "Nothing. It’s free and public.",
     "note": "Answers are AI-written, so check important ones against the code.",
     "logo": "deepwiki.svg",
     "size": "72%"
@@ -155,7 +155,7 @@
   "parallel": {
     "name": "Parallel Search",
     "does": "Search the web and read pages.",
-    "need": "Nothing to start. It\u2019s free without an account.",
+    "need": "Nothing to start. It’s free without an account.",
     "note": "Your searches go to Parallel.",
     "logo": "parallel.svg",
     "size": "72%"
@@ -180,7 +180,7 @@
     "name": "YouTube",
     "does": "Read and sort new comments on your channel.",
     "need": "Your own copy on a free Cloudflare account, and a YouTube API key.",
-    "note": "It\u2019s read-only unless you turn on replies.",
+    "note": "It’s read-only unless you turn on replies.",
     "logo": "youtube.svg",
     "size": "72%"
   },
@@ -276,6 +276,14 @@
     "need": "A Workers AI scoped token.",
     "note": "Free plan cap errors, no surprise bill.",
     "logo": "cloudflare-workers-ai.svg",
+    "size": "80%"
+  },
+  "tapo": {
+    "name": "Tapo",
+    "does": "Check camera detections and sensor state at home.",
+    "need": "Tapo cameras or hub on your home network, reachable over your tailnet.",
+    "note": "Read-only first. Newer models are untested.",
+    "logo": "tapo.svg",
     "size": "80%"
   }
 }
