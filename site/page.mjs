@@ -29,7 +29,7 @@ const HERO = {
 };
 
 const Tile = ({c, px, style}) => h('span', {className: 'tile', style: {background: c.tile, ...style}},
-  c.logo ? h('img', {src: c.logo, alt: '', width: px, height: px, style: {width: c.size, height: c.size}}) : c.title[0]);
+  c.logo ? h('img', {src: c.logo, alt: '', loading: 'lazy', 'data-letter': c.title[0], width: px, height: px, style: {width: c.size, height: c.size}}) : c.title[0]);
 
 const Hero = ({connectors, repo}) => {
   const spots = Object.entries(HERO).filter(([id]) => connectors[id]);
@@ -116,7 +116,7 @@ export const Page = ({connectors, official, themes, repo}) => h(React.Fragment, 
           h(Link, {href: official.source, target: '_blank', rel: 'noopener', hasUnderline: true}, 'Source')),
         h('ul', {className: 'list official-list'}, official.connectors.map(c =>
           h('li', {key: c.name, 'data-text': `${c.name} ${c.category} ${c.does}`.toLowerCase()},
-            h(Tile, {c: {logo: c.logo, size: '80%', tile: '#fff', title: c.name}, px: 56}),
+            h(Tile, {c: {logo: c.logo, size: '80%', tile: c.logo ? '#fff' : ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'][[...c.name].reduce((n, ch) => n + ch.codePointAt(0), 0) % 4], title: c.name}, px: 56}),
             h('span', null, h('span', {className: 'official-name'}, c.name), h('span', {className: 'official-does'}, `${c.does} `, h('em', null, c.category))),
             h('a', {className: 'pill pill-action', href: `https://muse.ai/chat?prompt=${encodeURIComponent(`Connect my ${c.name} account`)}`}, 'Connect'))))),
       h('p', {className: 'none', role: 'status', hidden: true}, 'Nothing matches that. Try an app name, or ',

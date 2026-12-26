@@ -1,5 +1,13 @@
 (() => {
   const data = JSON.parse(document.getElementById('data').textContent);
+  // A logo that fails to load becomes a full letter tile, same as connectors without one.
+  document.addEventListener('error', e => {
+    const img = e.target;
+    if (img.tagName !== 'IMG' || !img.dataset.letter) return;
+    const tile = img.parentElement;
+    tile.style.background = ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'][[...img.dataset.letter].reduce((n, ch) => n + ch.codePointAt(0), 0) % 4];
+    tile.textContent = img.dataset.letter;
+  }, true);
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const dialog = $('dialog'), input = $('.search input');
   let rows = $$('[data-panel=community] > li');
