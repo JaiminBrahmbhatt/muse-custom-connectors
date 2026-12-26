@@ -15,7 +15,7 @@ const REPO = 'https://github.com/JaiminBrahmbhatt/muse-custom-connectors';
 const read = (...p) => fs.readFileSync(path.join(...p), 'utf8');
 const pkg = name => path.join(SITE, 'node_modules/@astryxdesign', name);
 const TINTS = ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'];
-const THEMES = [['muse', 'Muse'], ['neutral', 'Neutral'], ['matcha', 'Matcha']];
+const THEMES = [['muse', 'Muse'], ['neutral', 'Neutral'], ['stone', 'Stone'], ['matcha', 'Matcha'], ['butter', 'Butter'], ['chocolate', 'Chocolate'], ['y2k', 'Y2K'], ['gothic', 'Gothic']];
 
 /* ---- Connectors ---- */
 
@@ -131,10 +131,9 @@ for (const {slug} of themes.slice(1)) {
     const family = get('font-family').replace(/["']/g, ''), file = get('src').match(/fonts\/([\w.-]+woff2)/)[1];
     if (family === 'Figtree' || /-(latin-ext|vietnamese|cyrillic|greek|arabic|devanagari)/.test(file)) return;
     if (!new RegExp(`font-family[\\w-]*:[^;}]*${family}`).test(body)) return;
-    fonts.push(`@font-face{font-family:"${family}";src:url(${file}) format("woff2");font-weight:${get('font-weight')};font-display:swap}`);
-    fs.copyFileSync(path.join(dir, 'fonts', file), path.join(DOCS, 'themes', file));
-    const licence = `${file.split('-latin')[0]}.LICENSE.txt`;
-    fs.copyFileSync(path.join(dir, 'fonts', licence), path.join(DOCS, 'themes', licence));
+    // Fonts load from the Fontsource CDN so no binary font files live in the repo.
+    const fam = file.split('-latin')[0], rest = file.slice(fam.length + 1).replace('latin-opsz-', 'latin-400-');
+    fonts.push(`@font-face{font-family:"${family}";src:url(https://cdn.jsdelivr.net/fontsource/fonts/${fam}@latest/${rest}) format("woff2");font-weight:${get('font-weight')};font-display:swap}`);
   });
   fs.writeFileSync(path.join(DOCS, 'themes', `${slug}.css`), fonts.join('') + body + '\n');
 }
