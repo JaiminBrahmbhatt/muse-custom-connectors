@@ -107,10 +107,11 @@ html:has(dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 dialog .astryx-layout, dialog .astryx-layout > div, dialog div:has(> .astryx-layout-content) { display: flex; flex-direction: column; min-height: 0; }
 dialog .astryx-layout > div > div:not(.astryx-layout-footer) { flex: 0 1 auto; min-height: 0; }
 dialog .astryx-layout-footer { flex: none; }
-.sheet { position: relative; padding: 30px 30px 14px; background: radial-gradient(320px 210px at 0 0, var(--wash-1), transparent), radial-gradient(360px 230px at 100% 0, var(--wash-2), transparent); background-repeat: no-repeat; }
+.sheet { position: relative; padding: 0 30px 14px; background: radial-gradient(320px 210px at 0 0, var(--wash-1), transparent), radial-gradient(360px 230px at 100% 0, var(--wash-2), transparent); background-repeat: no-repeat; }
 .close { position: absolute; right: 14px; top: 14px; }
 .close button { width: 44px; height: 44px; }
-.sheet-top { display: flex; align-items: center; gap: 18px; padding-right: 40px; }
+.sheet-top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 18px; padding: 30px 40px 14px 0; background: var(--color-background-popover); }
+dialog .astryx-layout-content { overflow-y: auto; overscroll-behavior: contain; }
 .sheet-top .tile { font-size: 34px; width: 76px; height: 76px; border-radius: 19px; }
 .sheet-top h2 { font-size: 30px; }
 .sheet-top h2:focus { outline: 0; }
@@ -143,7 +144,8 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
   .list li { min-height: 88px; padding-block: 14px; }
   .search { flex-basis: 100%; }
   dialog { width: 100%; max-width: none; margin: auto 0 0; border-end-start-radius: 0; border-end-end-radius: 0; }
-  .sheet { padding: 24px 20px 10px; }
+  .sheet { padding: 0 20px 10px; }
+  .sheet-top { padding-top: 24px; }
   .paste { padding-inline: 20px; }
   .actions { padding: 12px 20px calc(18px + env(safe-area-inset-bottom)); }
 }
