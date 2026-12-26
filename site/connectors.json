@@ -301,5 +301,13 @@
     "note": "Read-only first. Your vault stays on your machine.",
     "logo": "obsidian.svg",
     "size": "72%"
+  },
+  "photoprism": {
+    "name": "PhotoPrism",
+    "does": "Search your self-hosted photo library by label, place or date.",
+    "need": "Your PhotoPrism server, reachable over your tailnet, and an app password.",
+    "note": "Read-only first. Photos and locations stay private.",
+    "logo": "photoprism.svg",
+    "size": "80%"
   }
 }

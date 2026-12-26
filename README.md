@@ -52,6 +52,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [OpenRouter](recipes/openrouter.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
 | [Paperless-ngx](recipes/paperless-ngx.md) | Self-hosted | Token | Community recipe, unverified |
 | [Parallel Search](recipes/parallel.md) | Hosted MCP | None for search and fetch | Official vendor guide |
+| [PhotoPrism](recipes/photoprism.md) | Self-hosted | App password as Bearer <redacted> | Community recipe, unverified |
 | [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
 | [Polar](recipes/polar.md) | Hosted API | Organization token as Bearer header | Community recipe, unverified |
 | [Resend](recipes/resend.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
