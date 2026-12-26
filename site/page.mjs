@@ -111,7 +111,7 @@ export const Page = ({connectors, official, themes, repo}) => h(React.Fragment, 
         h(ListItem, {key: id, href: `#${id}`, 'data-text': c.text, label: c.title, description: h('span', null, c.does), startContent: h(Tile, {c, px: 56})}))),
       h('div', {'data-panel': 'official', hidden: true},
         h(Text, {as: 'p', display: 'block', color: 'secondary', className: 'official-note'},
-          'Apps Muse already supports officially. Connect them in Muse under Settings, then Connectors. Availability varies by country and account, and this list only covers publicly documented connectors, so check the app for the full directory. ',
+          'Apps Muse already supports officially. Connect them in Muse under Settings, then Connectors. Availability varies by country and account, so check Settings in Muse for what you can connect. ',
           h(Link, {href: official.source, target: '_blank', rel: 'noopener', hasUnderline: true}, 'Source')),
         h('ul', {className: 'list official-list'}, official.connectors.map(c =>
           h('li', {key: c.name, 'data-text': `${c.name} ${c.category} ${c.does}`.toLowerCase()},

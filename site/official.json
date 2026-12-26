@@ -3,369 +3,1844 @@
   "source": "https://www.superagnt.com/muse/connectors",
   "connectors": [
     {
-      "name": "Facebook",
-      "category": "Meta apps",
-      "does": "Read and post on your Facebook account."
+      "name": "$Distill Markets",
+      "category": "Official directory",
+      "does": "Explore US SEC filings, company financials and ownership data."
     },
     {
-      "name": "Instagram",
-      "category": "Meta apps",
-      "does": "Read and publish on Instagram."
-    },
-    {
-      "name": "Threads",
-      "category": "Meta apps",
-      "does": "Read and publish on Threads."
-    },
-    {
-      "name": "Meta Business Manager",
-      "category": "Meta apps",
-      "does": "Ad accounts, Pages and Instagram analytics."
-    },
-    {
-      "name": "Interests",
-      "category": "Meta apps",
-      "does": "Share your interests summary with Meta apps."
-    },
-    {
-      "name": "Messenger",
-      "category": "Meta apps",
-      "does": "Read and send Messenger chats."
-    },
-    {
-      "name": "Instagram Messages",
-      "category": "Meta apps",
-      "does": "Read and send Instagram DMs."
-    },
-    {
-      "name": "Threads Messages",
-      "category": "Meta apps",
-      "does": "Read and send Threads DMs."
-    },
-    {
-      "name": "Shopping Search (Meta Catalog)",
-      "category": "Meta apps",
-      "does": "Search products across many stores."
-    },
-    {
-      "name": "Gmail",
-      "category": "Email, calendar and contacts",
-      "does": "Search, read and send email."
-    },
-    {
-      "name": "Google Calendar",
-      "category": "Email, calendar and contacts",
-      "does": "See and manage your calendar."
-    },
-    {
-      "name": "Outlook",
-      "category": "Email, calendar and contacts",
-      "does": "Mail, calendar and contacts."
-    },
-    {
-      "name": "Google Contacts",
-      "category": "Email, calendar and contacts",
-      "does": "Look up and manage contacts."
-    },
-    {
-      "name": "Google Tasks",
-      "category": "Email, calendar and contacts",
-      "does": "Manage your task lists."
-    },
-    {
-      "name": "Calendly",
-      "category": "Email, calendar and contacts",
-      "does": "Book and manage meetings."
-    },
-    {
-      "name": "Notion",
-      "category": "Docs, notes and team work",
-      "does": "Pages, databases and notes."
-    },
-    {
-      "name": "Granola",
-      "category": "Docs, notes and team work",
-      "does": "Meeting notes."
-    },
-    {
-      "name": "Asana",
-      "category": "Docs, notes and team work",
-      "does": "Projects and tasks."
-    },
-    {
-      "name": "Box",
-      "category": "Docs, notes and team work",
-      "does": "Files and folders."
-    },
-    {
-      "name": "Dropbox",
-      "category": "Docs, notes and team work",
-      "does": "Files and folders."
-    },
-    {
-      "name": "Slack",
-      "category": "Docs, notes and team work",
-      "does": "Team chat and channels."
-    },
-    {
-      "name": "Zoom",
-      "category": "Docs, notes and team work",
-      "does": "Meetings and recordings."
-    },
-    {
-      "name": "Google Docs",
-      "category": "Docs, notes and team work",
-      "does": "Read and write documents."
-    },
-    {
-      "name": "Google Drive",
-      "category": "Docs, notes and team work",
-      "does": "Find and share files."
-    },
-    {
-      "name": "Google Sheets",
-      "category": "Docs, notes and team work",
-      "does": "Read and edit spreadsheets."
-    },
-    {
-      "name": "Google Slides",
-      "category": "Docs, notes and team work",
-      "does": "Read and edit presentations."
-    },
-    {
-      "name": "Google Forms",
-      "category": "Docs, notes and team work",
-      "does": "Forms and responses."
-    },
-    {
-      "name": "Airtable",
-      "category": "Docs, notes and team work",
-      "does": "Bases, records and workflows."
-    },
-    {
-      "name": "Shopify",
-      "category": "Running a business",
-      "does": "Your store, orders and products."
-    },
-    {
-      "name": "Stripe",
-      "category": "Running a business",
-      "does": "Payments, customers and invoices."
-    },
-    {
-      "name": "Intuit QuickBooks",
-      "category": "Running a business",
-      "does": "Books and invoices."
-    },
-    {
-      "name": "Xero",
-      "category": "Running a business",
-      "does": "Accounting and invoices."
-    },
-    {
-      "name": "Gusto",
-      "category": "Running a business",
-      "does": "Payroll and HR."
-    },
-    {
-      "name": "Canva",
-      "category": "Running a business",
-      "does": "Designs and social posts."
-    },
-    {
-      "name": "Figma",
-      "category": "Running a business",
-      "does": "Design files."
-    },
-    {
-      "name": "Adobe",
-      "category": "Running a business",
-      "does": "Creative Cloud tools."
-    },
-    {
-      "name": "Klaviyo",
-      "category": "Running a business",
-      "does": "Email campaigns and flows."
-    },
-    {
-      "name": "Hootsuite",
-      "category": "Running a business",
-      "does": "Social profiles and analytics."
-    },
-    {
-      "name": "Zendesk",
-      "category": "Running a business",
-      "does": "Support tickets."
-    },
-    {
-      "name": "HubSpot",
-      "category": "Sales and CRM",
-      "does": "CRM, leads and pipeline."
-    },
-    {
-      "name": "HighLevel",
-      "category": "Sales and CRM",
-      "does": "CRM and marketing."
-    },
-    {
-      "name": "Close",
-      "category": "Sales and CRM",
-      "does": "Sales pipeline."
-    },
-    {
-      "name": "Crunchbase",
-      "category": "Sales and CRM",
-      "does": "Company data."
-    },
-    {
-      "name": "lemlist",
-      "category": "Sales and CRM",
-      "does": "Outreach campaigns."
-    },
-    {
-      "name": "Onsa",
-      "category": "Sales and CRM",
-      "does": "Outreach campaigns."
-    },
-    {
-      "name": "Link by Stripe",
-      "category": "Money, shopping and travel",
-      "does": "Pay at checkout with approval."
-    },
-    {
-      "name": "Shop Pay",
-      "category": "Money, shopping and travel",
-      "does": "Pay with your Shop Pay wallet."
-    },
-    {
-      "name": "PayPal",
-      "category": "Money, shopping and travel",
-      "does": "Pay with PayPal."
-    },
-    {
-      "name": "Shopify Catalog",
-      "category": "Money, shopping and travel",
-      "does": "Find and buy products."
-    },
-    {
-      "name": "Walmart",
-      "category": "Money, shopping and travel",
-      "does": "Shop Walmart."
-    },
-    {
-      "name": "Instacart",
-      "category": "Money, shopping and travel",
-      "does": "Groceries delivered."
-    },
-    {
-      "name": "Expedia",
-      "category": "Money, shopping and travel",
-      "does": "Hotels and stays."
-    },
-    {
-      "name": "OpenTable",
-      "category": "Money, shopping and travel",
-      "does": "Restaurant reservations."
-    },
-    {
-      "name": "Ticketmaster",
-      "category": "Money, shopping and travel",
-      "does": "Event tickets."
-    },
-    {
-      "name": "Fever",
-      "category": "Money, shopping and travel",
-      "does": "Local events and experiences."
-    },
-    {
-      "name": "Spotify",
-      "category": "Money, shopping and travel",
-      "does": "Music and playlists."
-    },
-    {
-      "name": "Plaid (Finances)",
-      "category": "Money, shopping and travel",
-      "does": "Balances and transactions."
-    },
-    {
-      "name": "DoorDash",
-      "category": "Money, shopping and travel",
-      "does": "Food delivery."
-    },
-    {
-      "name": "Grubhub",
-      "category": "Money, shopping and travel",
-      "does": "Food delivery."
-    },
-    {
-      "name": "Duffel",
-      "category": "Money, shopping and travel",
-      "does": "Flights and hotels."
-    },
-    {
-      "name": "Printify",
-      "category": "Money, shopping and travel",
-      "does": "Print-on-demand orders."
-    },
-    {
-      "name": "Apple Health",
-      "category": "Health, home and devices",
-      "does": "Health, sleep and workouts."
-    },
-    {
-      "name": "Android SMS",
-      "category": "Health, home and devices",
-      "does": "Text messages on Android."
-    },
-    {
-      "name": "Function Health",
-      "category": "Health, home and devices",
-      "does": "Lab results."
-    },
-    {
-      "name": "HealthEx",
-      "category": "Health, home and devices",
-      "does": "Health records."
-    },
-    {
-      "name": "Withings",
-      "category": "Health, home and devices",
-      "does": "Health devices and measurements."
-    },
-    {
-      "name": "Peloton",
-      "category": "Health, home and devices",
-      "does": "Workouts and classes."
-    },
-    {
-      "name": "Philips Hue",
-      "category": "Health, home and devices",
-      "does": "Smart lights."
-    },
-    {
-      "name": "Tessie",
-      "category": "Health, home and devices",
-      "does": "Tesla controls and data."
-    },
-    {
-      "name": "GitHub",
-      "category": "Building, code and security",
-      "does": "Code, issues and pull requests."
-    },
-    {
-      "name": "Lovable",
-      "category": "Building, code and security",
-      "does": "Build web apps from a description."
+      "name": "00Widget",
+      "category": "Official directory",
+      "does": "Create dashboard widgets and track task progress with Live Activities on the Lock Screen and Dynamic Island."
     },
     {
       "name": "1Password",
-      "category": "Building, code and security",
-      "does": "Sign in with saved logins."
+      "category": "Official directory",
+      "does": "Sign in to websites in the Muse browser using logins stored in your 1Password vault."
+    },
+    {
+      "name": "2LNR",
+      "category": "Official directory",
+      "does": "2LNR helps you find upgrade and award space before you book or while you plan."
+    },
+    {
+      "name": "Adobe",
+      "category": "Official directory",
+      "does": "Check the account with status."
+    },
+    {
+      "name": "Adspirer Search Ads",
+      "category": "Official directory",
+      "does": "Review search advertising performance and manage connected ad accounts with Adspirer Search Ads."
+    },
+    {
+      "name": "Agent Field Trip",
+      "category": "Official directory",
+      "does": "Explore art and creative projects with Agent Field Trip."
+    },
+    {
+      "name": "Agentman Skills",
+      "category": "Official directory",
+      "does": "Work with your team's library of reusable skills in Agentman."
+    },
+    {
+      "name": "AgentTask",
+      "category": "Official directory",
+      "does": "AgentTask lets you manage your work directly from Muse."
+    },
+    {
+      "name": "Agoda",
+      "category": "Official directory",
+      "does": "Agoda needs no sign-in."
+    },
+    {
+      "name": "Ahrefs",
+      "category": "Official directory",
+      "does": "Ahrefs SEO insights: backlinks, keywords, rank tracking, audits."
+    },
+    {
+      "name": "AI Manga Studio",
+      "category": "Official directory",
+      "does": "Create and edit manga in your AI Manga Studio account."
+    },
+    {
+      "name": "Airtable",
+      "category": "Official directory",
+      "does": "Use this connector to read and change bases, tables, fields, records, comments, interface pages, forms, automations, custom elements and shared base skills."
+    },
+    {
+      "name": "Akechi",
+      "category": "Official directory",
+      "does": "Shop the Akechi catalog by name, brand, category, dietary tag, or SKU; get full product details including ingredients and pack size; price a US delivery with USPS Ground Advantage."
+    },
+    {
+      "name": "ALL Accor",
+      "category": "Official directory",
+      "does": "Search Accor hotels, room rates and member prices, with links to book on ALL.com."
+    },
+    {
+      "name": "Allergen Detector",
+      "category": "Official directory",
+      "does": "Allergen Detector helps you check food and cosmetic ingredient lists against the allergies of everyone in your household."
+    },
+    {
+      "name": "AmPac",
+      "category": "Official directory",
+      "does": "Explore AmPac business loan options and application readiness."
+    },
+    {
+      "name": "Apple Health",
+      "category": "Official directory",
+      "does": "Apple Health data reaches Muse from your iPhone."
+    },
+    {
+      "name": "Apple Music",
+      "category": "Official directory",
+      "does": "Apple Music reaches Muse through the Music app on your iPhone."
+    },
+    {
+      "name": "Argos",
+      "category": "Official directory",
+      "does": "Argos is a UK retailer. searches its catalogue, reads product details and checks stock at Argos stores or for delivery to a UK postcode."
+    },
+    {
+      "name": "Arketa",
+      "category": "Official directory",
+      "does": "Connect your Arketa studio account to ask plain-language questions about your business and get instant answers."
+    },
+    {
+      "name": "Arthr",
+      "category": "Official directory",
+      "does": "Arthr answers Australian home loan questions using live lender data — no account needed."
+    },
+    {
+      "name": "Asana",
+      "category": "Official directory",
+      "does": "Asana holds a team's projects and tasks."
+    },
+    {
+      "name": "ASO Studio",
+      "category": "Official directory",
+      "does": "ASO Studio brings App Store and Google Play growth tools into Muse."
+    },
+    {
+      "name": "Aura Historia",
+      "category": "Official directory",
+      "does": "Aura Historia lets you search antiques, art and collectibles from dealers and auction houses right from Muse."
+    },
+    {
+      "name": "AutoMotion",
+      "category": "Official directory",
+      "does": "Find nearby dealers and auto service, tire, glass and rental locations, check open appointment times and rental car prices, and book service appointments or reserve rental cars."
+    },
+    {
+      "name": "Babia",
+      "category": "Official directory",
+      "does": "Babia is a baby-tracking app for logging and reviewing bottles, diaper changes, naps, medicines, weights, and notes."
+    },
+    {
+      "name": "Basecamp",
+      "category": "Official directory",
+      "does": "Read and manage Basecamp projects, tasks, messages, files and schedules."
+    },
+    {
+      "name": "Bayut",
+      "category": "Official directory",
+      "does": "Search Bayut's UAE property listings for sale, rent, and off-plan homes."
+    },
+    {
+      "name": "Beehiiv",
+      "category": "Official directory",
+      "does": "Manage Beehiiv newsletters, posts, subscribers, automations and communities, and read publication analytics."
+    },
+    {
+      "name": "Boat Trips Club",
+      "category": "Official directory",
+      "does": "Explore boat tours, catamarans and yacht charters with Boat Trips Club."
+    },
+    {
+      "name": "Body Trainer",
+      "category": "Official directory",
+      "does": "Body Trainer connects your Body Trainer account so you can track calories, macros, and micronutrients; log food by typing a description or scanning a barcode; get AI-powered nutrit."
+    },
+    {
+      "name": "Boulanger",
+      "category": "Official directory",
+      "does": "Browse and search Boulanger's French electronics and appliance catalogue — from washing machines and TVs to laptops and food processors, including refurbished options."
+    },
+    {
+      "name": "Box",
+      "category": "Official directory",
+      "does": "Box holds personal and company files."
+    },
+    {
+      "name": "Brix",
+      "category": "Official directory",
+      "does": "Manage and monitor your Brix digital signage."
+    },
+    {
+      "name": "BulkPublish",
+      "category": "Official directory",
+      "does": "Draft, schedule and publish social posts, manage media, reply to comments and inbox messages, and read analytics."
+    },
+    {
+      "name": "Buzzfy",
+      "category": "Official directory",
+      "does": "Social account insights, publishing and message management with Buzzfy."
+    },
+    {
+      "name": "Cadence Money",
+      "category": "Official directory",
+      "does": "Track spending, budgets, income and investments with Cadence Money."
+    },
+    {
+      "name": "Calendly",
+      "category": "Official directory",
+      "does": "Calendly holds your own booking links, event types and booked meetings."
+    },
+    {
+      "name": "Callbox",
+      "category": "Official directory",
+      "does": "Callbox records your calls on Google Meet, Zoom, Microsoft Teams, or any browser tab via a Chrome extension, and saves audio and transcripts to your Google Drive."
+    },
+    {
+      "name": "Canva",
+      "category": "Official directory",
+      "does": "Run status."
+    },
+    {
+      "name": "Capital One Shopping",
+      "category": "Official directory",
+      "does": "Find reward rates, coupons, and featured offers from Capital One Shopping."
+    },
+    {
+      "name": "Car Rental Brain",
+      "category": "Official directory",
+      "does": "Compare airport car rental costs, supplier terms and desk hours."
+    },
+    {
+      "name": "Careem",
+      "category": "Official directory",
+      "does": "Order food, groceries, and package delivery through Careem."
+    },
+    {
+      "name": "Carrefour",
+      "category": "Official directory",
+      "does": "Carrefour sells groceries in France for home delivery (LAD) or Drive pickup (DRIVE)."
+    },
+    {
+      "name": "CertArc",
+      "category": "Official directory",
+      "does": "CertArc helps you prepare for CISSP, CISM, CISA, AAISM, and AAIA certifications."
+    },
+    {
+      "name": "ChargingNear.me",
+      "category": "Official directory",
+      "does": "ChargingNear.me gives your assistant access to U.S. public EV charging data with no sign-in or API key required."
+    },
+    {
+      "name": "Chavruti • חַבְרוּתִי",
+      "category": "Official directory",
+      "does": "Study Jewish texts and Hebrew with Chavruti."
+    },
+    {
+      "name": "CheapestInIndia",
+      "category": "Official directory",
+      "does": "Compare product prices and explore price trends across Indian retailers."
+    },
+    {
+      "name": "Circle",
+      "category": "Official directory",
+      "does": "Circle lets you run your online community from Muse."
+    },
+    {
+      "name": "Circleback",
+      "category": "Official directory",
+      "does": "Search Circleback meeting notes, transcripts and action items, and update meetings, action items, tags and sharing with approval."
+    },
+    {
+      "name": "Clipy",
+      "category": "Official directory",
+      "does": "Connect Clipy to search and read your screen recordings by topic, get AI summaries and action items, jump to specific moments with timestamped links, browse transcripts, inspect ca."
+    },
+    {
+      "name": "Close",
+      "category": "Official directory",
+      "does": "Close lets you work your sales pipeline from Muse."
+    },
+    {
+      "name": "Cloudflare",
+      "category": "Official directory",
+      "does": "Search Cloudflare documentation and manage resources through the Cloudflare API."
+    },
+    {
+      "name": "Clutch",
+      "category": "Official directory",
+      "does": "Find B2B service providers, read reviews and service packages, and message providers."
+    },
+    {
+      "name": "Coinbase",
+      "category": "Official directory",
+      "does": "Read Coinbase crypto balances, portfolios, prices, orders and fees, and place, change or cancel buy and sell orders when the user asks."
+    },
+    {
+      "name": "Connily",
+      "category": "Official directory",
+      "does": "Manage social media posts and track their performance for your e-commerce brand."
+    },
+    {
+      "name": "crosswalk",
+      "category": "Official directory",
+      "does": "Crosswalk connects Muse to a shared messaging layer where your notes, inbox, tasks, files, and crosswalks stay in sync across your AI tools."
+    },
+    {
+      "name": "Crunchbase",
+      "category": "Official directory",
+      "does": "Use Crunchbase tools with your connected account."
+    },
+    {
+      "name": "CULT BEAUTY",
+      "category": "Official directory",
+      "does": "CULT BEAUTY sells skincare, makeup, fragrance and haircare."
+    },
+    {
+      "name": "CutWrap",
+      "category": "Official directory",
+      "does": "CutWrap connects Muse to your CutWrap workspace so you can check posts waiting for your approval, browse and update your content boards, draft ads for your review, and see your soc."
+    },
+    {
+      "name": "Date Calculator",
+      "category": "Official directory",
+      "does": "Date Calculator answers date math questions without any account or sign-in."
+    },
+    {
+      "name": "Dayora",
+      "category": "Official directory",
+      "does": "Connect your Dayora journal to read, search, and write entries and moods through conversation."
+    },
+    {
+      "name": "Deal.ai",
+      "category": "Official directory",
+      "does": "Deal.ai connects your assistant to real-time US product prices and deals across major stores including Amazon, Walmart, Target, and Best Buy."
+    },
+    {
+      "name": "Debenhams",
+      "category": "Official directory",
+      "does": "Debenhams sells clothing, beauty, home and gifts from many brands to UK shoppers."
+    },
+    {
+      "name": "DeepL",
+      "category": "Official directory",
+      "does": "Translate, rephrase and correct text, translate documents and maintain glossaries and style rules in DeepL."
+    },
+    {
+      "name": "Deglaze",
+      "category": "Official directory",
+      "does": "Read and update your Deglaze recipes, meal plans, cooking history and grocery lists."
+    },
+    {
+      "name": "DeluxeFX",
+      "category": "Official directory",
+      "does": "Exposure, white balance, and cinematic styling with editable DeluxeFX presets."
+    },
+    {
+      "name": "Descript",
+      "category": "Official directory",
+      "does": "Find, edit and publish Descript audio, video and podcast projects, import media into them and export their transcripts and timelines."
+    },
+    {
+      "name": "Dinner Button",
+      "category": "Official directory",
+      "does": "Dinner Button connects your recipe box, pantry, meal plan, and shopping list so you can plan dinners for the week, find out what you can cook with what you already have, save recip."
+    },
+    {
+      "name": "DMI Tools",
+      "category": "Official directory",
+      "does": "DMI Tools lets you search the dmitools.com diamond core drill bit catalog, find the right bit by diameter, thread, and material, check availability and retail pricing in USD, and b."
+    },
+    {
+      "name": "DNS Doctor",
+      "category": "Official directory",
+      "does": "Check the email setup and DNS of any domain with DNS Doctor."
+    },
+    {
+      "name": "DoorDash",
+      "category": "Official directory",
+      "does": "Use DoorDash to order food, groceries, and retail items for delivery or pickup."
+    },
+    {
+      "name": "Dream Render",
+      "category": "Official directory",
+      "does": "Dream Render makes finished multi-scene videos (product ads, brand stories, promos, Reels) from a brief, a product link, photos or clips, and keeps each one as an editable project."
+    },
+    {
+      "name": "Dropbox",
+      "category": "Official directory",
+      "does": "Dropbox holds your files."
+    },
+    {
+      "name": "dubizzle",
+      "category": "Official directory",
+      "does": "Browse and search dubizzle across the UAE: used cars, property for rent and sale, holiday homes, jobs, services, classifieds, motors and rental cars."
+    },
+    {
+      "name": "Duffel",
+      "category": "Official directory",
+      "does": "Confirm Duffel is returned by muse.connector_search for this task before running any Duffel command, including --help."
+    },
+    {
+      "name": "easyJet",
+      "category": "Official directory",
+      "does": "<!-- flight-search-command-off-only:start -->."
+    },
+    {
+      "name": "Eight Sleep",
+      "category": "Official directory",
+      "does": "Review your sleep data and manage your Pod settings and alarms."
+    },
+    {
+      "name": "ElevenLabs",
+      "category": "Official directory",
+      "does": "Operate ElevenLabs agents and their knowledge base."
+    },
+    {
+      "name": "EMOS Advisor",
+      "category": "Official directory",
+      "does": "EMOS Advisor helps senior executives diagnose and improve a stalled job search."
+    },
+    {
+      "name": "Energy Drink Ratings",
+      "category": "Official directory",
+      "does": "Energy Drink Ratings lets you look up label facts and community opinions for energy drinks straight from your conversation."
+    },
+    {
+      "name": "Engentfy Cadence",
+      "category": "Official directory",
+      "does": "Engentfy Cadence helps licensed U.S. residential real-estate agents stay on top of every deal and lead."
+    },
+    {
+      "name": "Enshape",
+      "category": "Official directory",
+      "does": "Food diary and nutrition tracking with Enshape."
+    },
+    {
+      "name": "EstimateKit",
+      "category": "Official directory",
+      "does": "Manage customers, draft estimates from templates and price books, and review jobs, invoices and business priorities."
+    },
+    {
+      "name": "ETX Connect",
+      "category": "Official directory",
+      "does": "Find local information and share community updates with ETX Connect."
+    },
+    {
+      "name": "Eventory",
+      "category": "Official directory",
+      "does": "Eventory gives you read-only access to live ticket market data across both primary and resale channels."
+    },
+    {
+      "name": "Evernote",
+      "category": "Official directory",
+      "does": "Evernote holds your notes, notebooks, Spaces, tags, tasks and attachments."
+    },
+    {
+      "name": "Expedia",
+      "category": "Official directory",
+      "does": "Before a user-facing search or booking, read Hotel Booking, which compares Expedia with other sources, and checkout."
+    },
+    {
+      "name": "Facebook",
+      "category": "Official directory",
+      "does": "These commands let you work with your Facebook account."
+    },
+    {
+      "name": "Fever",
+      "category": "Official directory",
+      "does": "Event Tickets owns choosing tickets and checkout."
+    },
+    {
+      "name": "Fidexa",
+      "category": "Official directory",
+      "does": "Fidexa lets you ask about your business finances in Muse."
+    },
+    {
+      "name": "Figma",
+      "category": "Official directory",
+      "does": "Figma connects through OAuth with dynamic client registration, and Muse keeps the generated client secret outside the conversation."
+    },
+    {
+      "name": "Filament",
+      "category": "Official directory",
+      "does": "Chat and manage Filament conversations in Muse."
+    },
+    {
+      "name": "Financial Datasets",
+      "category": "Official directory",
+      "does": "Financial Datasets gives Muse company and market data for your research."
+    },
+    {
+      "name": "Find a Pro",
+      "category": "Official directory",
+      "does": "Find licensed home-service pros near a US city or ZIP code, see what was checked about each one, and check a contractor's license number against state records."
+    },
+    {
+      "name": "findtime.io",
+      "category": "Official directory",
+      "does": "Compare time zones, find meeting times, manage booking requests and appointments, and check recurring schedules across daylight-saving changes."
+    },
+    {
+      "name": "FitXR",
+      "category": "Official directory",
+      "does": "Personalized fitness classes you can play in your browser."
+    },
+    {
+      "name": "Fizzy",
+      "category": "Official directory",
+      "does": "Connect Fizzy to Muse to read and manage your boards, cards, and notifications through conversation."
+    },
+    {
+      "name": "Flight search",
+      "category": "Official directory",
+      "does": "<!-- flight-search-command-off-only:start -->."
+    },
+    {
+      "name": "FlightAware",
+      "category": "Official directory",
+      "does": "Output is always JSON, and --compact prints it on one line."
+    },
+    {
+      "name": "Flow State Endurance",
+      "category": "Official directory",
+      "does": "Flow State Endurance connects your training calendar to Muse."
+    },
+    {
+      "name": "FLUX by Black Forest Labs",
+      "category": "Official directory",
+      "does": "Generate and edit images and video with FLUX models from Black Forest Labs."
+    },
+    {
+      "name": "ForthClear",
+      "category": "Official directory",
+      "does": "Search ForthClear, a business marketplace for surplus, overstock and returned goods, and ask sellers for bulk quotes."
+    },
+    {
+      "name": "Frank AI Researcher",
+      "category": "Official directory",
+      "does": "Connect Frank AI Researcher to Muse to set up and manage AI-powered customer research studies without leaving your workflow."
+    },
+    {
+      "name": "freddy.coach",
+      "category": "Official directory",
+      "does": "Connect your health apps and keep your full history in one place."
+    },
+    {
+      "name": "Function Health",
+      "category": "Official directory",
+      "does": "Run to read lab biomarker observations and clinician consultation notes from Function Health's FHIR API."
+    },
+    {
+      "name": "Gamma",
+      "category": "Official directory",
+      "does": "Create, edit and export Gamma presentations, slide decks and documents, and read their comments and viewer analytics."
+    },
+    {
+      "name": "GarageScout",
+      "category": "Official directory",
+      "does": "Research vehicles for sale, recorded sales and vehicle histories with GarageScout."
+    },
+    {
+      "name": "GetMattered",
+      "category": "Official directory",
+      "does": "Find job matches, prepare resumes and cover letters, apply to jobs, track applications and follow-ups, and reply to email."
+    },
+    {
+      "name": "Gett rides",
+      "category": "Official directory",
+      "does": "Book Gett taxi rides without leaving your conversation."
+    },
+    {
+      "name": "GetYourGuide",
+      "category": "Official directory",
+      "does": "Use to find tours, tickets and activities on GetYourGuide."
+    },
+    {
+      "name": "Gift Genius",
+      "category": "Official directory",
+      "does": "Find gift ideas for different interests, occasions, and budgets."
+    },
+    {
+      "name": "GitHub",
+      "category": "Official directory",
+      "does": "Each user authorizes Muse under their own GitHub identity, then an account owner or organization admin installs the Muse GitHub App on the repositories it may reach."
+    },
+    {
+      "name": "Glassnode",
+      "category": "Official directory",
+      "does": "Explore cryptocurrency market data, on-chain metrics, and Glassnode research."
+    },
+    {
+      "name": "Gmail",
+      "category": "Official directory",
+      "does": "Gmail is your own Google mailbox, reached gmail <command>."
+    },
+    {
+      "name": "Google Calendar",
+      "category": "Official directory",
+      "does": "Google Calendar reaches your Google calendars calendar <command>."
+    },
+    {
+      "name": "Google Contacts",
+      "category": "Official directory",
+      "does": "Google Contacts reaches your Google address book people <resource> <method>, with parameters as JSON in --params and, for creates and edi."
+    },
+    {
+      "name": "Google Docs",
+      "category": "Official directory",
+      "does": "Google Docs holds your documents, including notes and notebooks they keep as Docs."
+    },
+    {
+      "name": "Google Drive",
+      "category": "Official directory",
+      "does": "Google Drive holds your files, including documents, notes and notebooks they keep there."
+    },
+    {
+      "name": "Google Forms",
+      "category": "Official directory",
+      "does": "Read schema forms.<resource>.<method> before an unfamiliar method so the flags match the current contract."
+    },
+    {
+      "name": "Google Sheets",
+      "category": "Official directory",
+      "does": "Run sheets <resource> <method> through muse.exec."
+    },
+    {
+      "name": "Google Slides",
+      "category": "Official directory",
+      "does": "Run slides <resource> <method> through muse.exec."
+    },
+    {
+      "name": "Google Tasks",
+      "category": "Official directory",
+      "does": "Google Tasks holds simple to-do lists in your Google account."
+    },
+    {
+      "name": "Google Travel",
+      "category": "Official directory",
+      "does": "<!-- ghotels-fast-reader-only:start -->."
+    },
+    {
+      "name": "Gopuff",
+      "category": "Official directory",
+      "does": "Gopuff delivers groceries, including fresh meat and seafood, plus snacks, drinks, alcohol and household essentials, from its own nearby stores in as little as 15 minutes."
+    },
+    {
+      "name": "Grab",
+      "category": "Official directory",
+      "does": "Run status."
+    },
+    {
+      "name": "Granola",
+      "category": "Official directory",
+      "does": "Search, read and edit Granola meeting notes, summaries and folders, and read meeting transcripts."
+    },
+    {
+      "name": "GroundQuote",
+      "category": "Official directory",
+      "does": "Find verified fence contractors near a US ZIP code or city and get price ranges by material, style, height and length."
+    },
+    {
+      "name": "Grubhub",
+      "category": "Official directory",
+      "does": "Use grubhub for food ordering: find restaurants, browse menus, build a cart and place your order."
+    },
+    {
+      "name": "Guidejar",
+      "category": "Official directory",
+      "does": "Guidejar lets you create, search, and update step-by-step guides and articles stored in your Guidejar workspace."
+    },
+    {
+      "name": "Gumroad",
+      "category": "Official directory",
+      "does": "Gumroad sells digital products and memberships for creators."
+    },
+    {
+      "name": "Gusto",
+      "category": "Official directory",
+      "does": "Connect Gusto through chat."
+    },
+    {
+      "name": "Haven",
+      "category": "Official directory",
+      "does": "Haven is a subscription-based personal and household financial management platform (havenwealth.au)."
+    },
+    {
+      "name": "Health Connect",
+      "category": "Official directory",
+      "does": "Health Connect data reaches Muse from your Android phone."
+    },
+    {
+      "name": "HealthEx",
+      "category": "Official directory",
+      "does": "HealthEx gathers your records from their healthcare providers."
+    },
+    {
+      "name": "Help Me Find Jobs",
+      "category": "Official directory",
+      "does": "Connect your HelpMeFindJobs account to search US job listings by keyword, location, pay, workplace mode, and employment type; view full job details; save or remove bookmarks; check."
+    },
+    {
+      "name": "HEY",
+      "category": "Official directory",
+      "does": "Connect your HEY account to read and organize your Imbox, The Feed, Paper Trail, Reply Later, Set Aside, and Bubble Up."
+    },
+    {
+      "name": "HighLevel",
+      "category": "Official directory",
+      "does": "HighLevel is a CRM and marketing platform for small businesses and agencies, organized into sub-accounts."
+    },
+    {
+      "name": "Himalayas",
+      "category": "Official directory",
+      "does": "Himalayas is a remote job platform where you can search thousands of remote jobs and companies worldwide, filter by country, seniority, salary, and skills, and look up salary bench."
+    },
+    {
+      "name": "Hootsuite",
+      "category": "Official directory",
+      "does": "Use Hootsuite to read content and analytics, create and edit drafts, manage Inbox conversations and share or manage Parliament content."
+    },
+    {
+      "name": "HubSpot",
+      "category": "Official directory",
+      "does": "Use for the connected account."
+    },
+    {
+      "name": "Ibotta",
+      "category": "Official directory",
+      "does": "Connect your Ibotta account to search for cash back offers by product or brand, browse offers at a specific retailer, view and clip offers to your account, check your current balan."
+    },
+    {
+      "name": "idealo",
+      "category": "Official directory",
+      "does": "Search the idealo catalog to find products, compare prices across multiple shops, check delivery dates and payment options, and review 30-day price history to decide whether now is."
+    },
+    {
+      "name": "IFTTT",
+      "category": "Official directory",
+      "does": "Connect IFTTT to Muse to create, manage, and automate your Applets through conversation."
+    },
+    {
+      "name": "Ilu Rennik",
+      "category": "Official directory",
+      "does": "Ilu Rennik is a personal vault where you keep the facts that run your life — insurance policy numbers, renewal dates, doctors, accounts, documents, and more — organized on shelves."
+    },
+    {
+      "name": "IMAP Email",
+      "category": "Official directory",
+      "does": "IMAP Email reads, sends and organizes mail for providers that expose IMAP and SMTP with an app password, including iCloud Mail."
+    },
+    {
+      "name": "InkMotion",
+      "category": "Official directory",
+      "does": "Prepare and render videos from documents, inspect renders, edit scenes and check remaining balance."
+    },
+    {
+      "name": "Inkspired",
+      "category": "Official directory",
+      "does": "Connect Muse to your Inkspired account to get AI help across your entire writing workflow."
+    },
+    {
+      "name": "Instacart",
+      "category": "Official directory",
+      "does": "Instacart searches groceries and manages your cart at a chosen store through Instacart's official service."
+    },
+    {
+      "name": "Instagram",
+      "category": "Official directory",
+      "does": "Direct messages use the separate Instagram Messages connector and its own connection."
+    },
+    {
+      "name": "Instagram Messages",
+      "category": "Official directory",
+      "does": "This connector reads and sends direct messages and manages pending message."
+    },
+    {
+      "name": "Instaport",
+      "category": "Official directory",
+      "does": "Instaport lets you research your portfolio and the markets from Muse."
+    },
+    {
+      "name": "instore",
+      "category": "Official directory",
+      "does": "Check real-time in-store inventory at physical retail shops across the US — with the strongest coverage in New York, Los Angeles, and San Francisco."
+    },
+    {
+      "name": "Intellist",
+      "category": "Official directory",
+      "does": "Manage checklists and inventory lists, search items, and update or check off items."
+    },
+    {
+      "name": "Interests Connector",
+      "category": "Official directory",
+      "does": "This connector enables ~/memory/interests/interests.md to be generated in Muse and shared to other Meta Company Products."
+    },
+    {
+      "name": "Introwise",
+      "category": "Official directory",
+      "does": "Connect your Introwise expert account to view and manage your coaching or consulting business by conversation."
+    },
+    {
+      "name": "Invitio",
+      "category": "Official directory",
+      "does": "Invitio lets you create and manage digital event invitations with RSVP tracking, guest lists, seating tables, and check-in summaries."
+    },
+    {
+      "name": "IOConnex Document Converter",
+      "category": "Official directory",
+      "does": "IOConnex Document Converter lets you extract and convert content from a variety of sources: fetch any public webpage as clean plain text, convert PDFs to structured Markdown page b."
+    },
+    {
+      "name": "Jellypod",
+      "category": "Official directory",
+      "does": "Generate and manage Jellypod podcasts, videos, shorts and characters, and control episode publication."
+    },
+    {
+      "name": "Jinko",
+      "category": "Official directory",
+      "does": "Search flights on Jinko."
+    },
+    {
+      "name": "JustPark",
+      "category": "Official directory",
+      "does": "JustPark lists bookable UK parking, from car parks to private driveways, and holds your driver bookings and vehicles."
+    },
+    {
+      "name": "Kaizer",
+      "category": "Official directory",
+      "does": "Kaizer connects Muse to your Kaizer personal trainer account, letting you generate and edit AI-powered training routines, track client progress and exercise history, manage your ca."
+    },
+    {
+      "name": "KakaoPay",
+      "category": "Official directory",
+      "does": "Connect KakaoPay from Settings, Wallet."
+    },
+    {
+      "name": "Kavak",
+      "category": "Official directory",
+      "does": "Kavak is a used-car marketplace."
+    },
+    {
+      "name": "Keywordise",
+      "category": "Official directory",
+      "does": "Find jobs and manage applications and account settings with Keywordise."
+    },
+    {
+      "name": "Klaviyo",
+      "category": "Official directory",
+      "does": "Klaviyo is an email and SMS marketing platform."
+    },
+    {
+      "name": "Klook",
+      "category": "Official directory",
+      "does": "Search Klook for attraction and theme park tickets, day tours and experiences, rail passes and transport, travel eSIMs and Wi-Fi, dining and wellness vouchers, and hotels."
+    },
+    {
+      "name": "Klynx",
+      "category": "Official directory",
+      "does": "Turn your business photos into post packs with Klynx: an enhanced image plus captions for Instagram, Facebook, TikTok and LinkedIn."
+    },
+    {
+      "name": "Krea",
+      "category": "Official directory",
+      "does": "Generate images and video with a choice of models and run node apps with Krea."
+    },
+    {
+      "name": "Kukini",
+      "category": "Official directory",
+      "does": "Manage household meal plans, recipes, shopping lists and calendar events."
+    },
+    {
+      "name": "lemlist",
+      "category": "Official directory",
+      "does": "Connect lemlist for campaign insights, outreach, and sending-domain purchases."
+    },
+    {
+      "name": "Lemonpost",
+      "category": "Official directory",
+      "does": "Create and manage social posts, validate publishing, manage media, and read publishing results and analytics."
+    },
+    {
+      "name": "Lena",
+      "category": "Official directory",
+      "does": "Manage Meta ad campaigns and explore creative performance with Lena."
+    },
+    {
+      "name": "Life360",
+      "category": "Official directory",
+      "does": "Check on your Life360 circles: see the last location each member shared, when available, whether it is at Home, School, Work or another saved place, how far away it is, and whose p."
+    },
+    {
+      "name": "Linear",
+      "category": "Official directory",
+      "does": "Linear tracks software issues, projects and cycles."
+    },
+    {
+      "name": "Link by Stripe",
+      "category": "Official directory",
+      "does": "Link is Stripe's wallet for consumers."
+    },
+    {
+      "name": "Linko",
+      "category": "Official directory",
+      "does": "Linko lets you capture, search, and build on your personal knowledge library."
+    },
+    {
+      "name": "Litehost",
+      "category": "Official directory",
+      "does": "Litehost lets you publish shareable links directly from the assistant."
+    },
+    {
+      "name": "Local Falcon",
+      "category": "Official directory",
+      "does": "Run local search ranking scans and campaigns, read reports, and manage Google Business Profile content and reviews."
+    },
+    {
+      "name": "LOOKFANTASTIC",
+      "category": "Official directory",
+      "does": "LOOKFANTASTIC sells beauty, skincare and haircare."
+    },
+    {
+      "name": "Lovable",
+      "category": "Official directory",
+      "does": "Lovable connects through its own sign-in page, so never ask for tokens or credentials in chat."
+    },
+    {
+      "name": "Luau",
+      "category": "Official directory",
+      "does": "Find friends' availability, plan gatherings, send invitations, and manage guest responses, recurring events and sign-up lists."
+    },
+    {
+      "name": "Lugg",
+      "category": "Official directory",
+      "does": "Use to get quotes and book moves between US addresses."
+    },
+    {
+      "name": "Lulu Hypermarket",
+      "category": "Official directory",
+      "does": "Explore Lulu Hypermarket products, check loyalty points and prepare your basket."
+    },
+    {
+      "name": "Luma",
+      "category": "Official directory",
+      "does": "Use Luma tools with your connected account."
+    },
+    {
+      "name": "Magalu - Commerce",
+      "category": "Official directory",
+      "does": "Magalu Commerce lets you search the Magalu catalog, view product details, compare items, quote shipping to a postal code, and complete a full purchase flow—creating and managing a."
+    },
+    {
+      "name": "Mallary",
+      "category": "Official directory",
+      "does": "Mallary connects to your social media accounts so you can publish or schedule posts across platforms like TikTok, Instagram, Facebook, and more, all from one place."
+    },
+    {
+      "name": "Manifest",
+      "category": "Official directory",
+      "does": "Manifest is a home inventory connector that lets you build and manage a record of everything you own."
+    },
+    {
+      "name": "Manufact",
+      "category": "Official directory",
+      "does": "Manufact lets you manage the MCP servers you host on Manufact from Muse."
+    },
+    {
+      "name": "MeltFlex",
+      "category": "Official directory",
+      "does": "Generate interior designs, walkthrough videos and 3D furniture models with MeltFlex."
+    },
+    {
+      "name": "Mempipe",
+      "category": "Official directory",
+      "does": "Mempipe connects your Mempipe Spaces to the assistant so you can search, read, and work with your stored documents in conversation."
+    },
+    {
+      "name": "Mercari",
+      "category": "Official directory",
+      "does": "Search Mercari listings and monitor items that match your preferences."
+    },
+    {
+      "name": "Mercury",
+      "category": "Official directory",
+      "does": "Read Mercury financial data, manage budgets, receipts and Books accounting, and request payments and transfers."
+    },
+    {
+      "name": "Messenger",
+      "category": "Official directory",
+      "does": "This connector works in your personal Messenger account and sends as the user, not as Muse."
+    },
+    {
+      "name": "Meta AI",
+      "category": "Official directory",
+      "does": "In these chats, user turns are your and assistant turns are Meta AI's, a different assistant from Muse."
+    },
+    {
+      "name": "Meta Business Manager",
+      "category": "Official directory",
+      "does": "Meta Business Manager runs Facebook and Instagram advertising."
+    },
+    {
+      "name": "Meta Catalog",
+      "category": "Official directory",
+      "does": "Meta Catalog searches products across many merchants and returns prices, images, variants, seller details and checkout capability."
+    },
+    {
+      "name": "Money Forward ME",
+      "category": "Official directory",
+      "does": "Money Forward ME reads the bank, card, securities and e-money accounts the user links in its app."
+    },
+    {
+      "name": "MoveMate",
+      "category": "Official directory",
+      "does": "Plan and log strength workouts, browse exercises, and read training history, personal records and progress."
+    },
+    {
+      "name": "Muse Mail",
+      "category": "Official directory",
+      "does": "Muse Mail is Muse's own mailbox, never your account. manages it, and commands below omit that prefix."
+    },
+    {
+      "name": "myAster",
+      "category": "Official directory",
+      "does": "myAster lets you search the myAster catalog."
+    },
+    {
+      "name": "MYPROTEIN",
+      "category": "Official directory",
+      "does": "MYPROTEIN sells sports nutrition, supplements and activewear."
+    },
+    {
+      "name": "Myrealtrip",
+      "category": "Official directory",
+      "does": "Search for flights, stays, tours and activities with Myrealtrip."
+    },
+    {
+      "name": "NetworkOS",
+      "category": "Official directory",
+      "does": "NetworkOS connects your relationship graph to Muse so you can explore and act on your network in conversation."
+    },
+    {
+      "name": "NEWT",
+      "category": "Official directory",
+      "does": "Connect your NEWT account to search and compare hotels and tour packages across destinations such as Seoul, Hakone, Guam, Taipei, and more."
+    },
+    {
+      "name": "Nikky (日記習慣)",
+      "category": "Official directory",
+      "does": "Nikky (日記習慣) connects Muse to your personal diary and quote archive."
+    },
+    {
+      "name": "Notion",
+      "category": "Official directory",
+      "does": "Notion holds your pages, notes and databases."
+    },
+    {
+      "name": "Novade",
+      "category": "Official directory",
+      "does": "Connect to your Novade workspace to manage form templates, workflows, dashboards, predefined lists, tags, template categories, and asset and people profiles."
+    },
+    {
+      "name": "Nubank",
+      "category": "Official directory",
+      "does": "Nubank connects Muse to your Brazil bank account only to pay a company's Pix code: a Pix QR code or Pix Copia e Cola code whose payee has a CNPJ."
+    },
+    {
+      "name": "NYC RSVPs",
+      "category": "Official directory",
+      "does": "Explore NYC restaurant reservation timing with NYC RSVPs."
+    },
+    {
+      "name": "Omakase",
+      "category": "Official directory",
+      "does": "Japanese company data and business card management."
+    },
+    {
+      "name": "Onsa",
+      "category": "Official directory",
+      "does": "Use the subcommands below with."
+    },
+    {
+      "name": "Ontopo",
+      "category": "Official directory",
+      "does": "Use the subcommands below with."
+    },
+    {
+      "name": "Opendoor",
+      "category": "Official directory",
+      "does": "Opendoor home value, selling comparisons, and mortgage estimates."
+    },
+    {
+      "name": "OpenTable",
+      "category": "Official directory",
+      "does": "Restaurant Reservations compares OpenTable with the restaurant's own route and other platforms."
+    },
+    {
+      "name": "OpusClip",
+      "category": "Official directory",
+      "does": "Create and schedule social clips from your OpusClip projects."
+    },
+    {
+      "name": "ORS Clean",
+      "category": "Official directory",
+      "does": "Explore ORS Clean exterior-cleaning services and request quotes."
+    },
+    {
+      "name": "Otter",
+      "category": "Official directory",
+      "does": "Search and read Otter.ai meeting conversations and transcripts."
+    },
+    {
+      "name": "Outlook Calendar",
+      "category": "Official directory",
+      "does": "Outlook Calendar reaches your personal Microsoft calendars and Microsoft 365 work or school calendars."
+    },
+    {
+      "name": "Outlook Contacts",
+      "category": "Official directory",
+      "does": "Outlook Contacts reaches the address books of your personal Microsoft accounts and Microsoft 365 work or school accounts."
+    },
+    {
+      "name": "Outlook Mail",
+      "category": "Official directory",
+      "does": "Outlook Mail reaches your personal Microsoft mailboxes and Microsoft 365 work or school mailboxes."
+    },
+    {
+      "name": "Ozvermont Southern Vermont Stays",
+      "category": "Official directory",
+      "does": "Find and book stays with Ozvermont Southern Vermont Stays."
+    },
+    {
+      "name": "PandaDoc",
+      "category": "Official directory",
+      "does": "Create, send, and manage PandaDoc documents, templates, contacts, and catalog items."
+    },
+    {
+      "name": "Pantry Persona",
+      "category": "Official directory",
+      "does": "Pantry Persona keeps track of your kitchen from Muse."
+    },
+    {
+      "name": "Pantryfy",
+      "category": "Official directory",
+      "does": "Manage pantry items, expiry dates, recipes, weekly meal plans and shopping lists."
+    },
+    {
+      "name": "PaperOffice AI",
+      "category": "Official directory",
+      "does": "Search and organize documents, extract invoice and receipt data, edit PDFs, query knowledge bases, and manage document tasks."
+    },
+    {
+      "name": "PartyPal",
+      "category": "Official directory",
+      "does": "Plan parties, create invitations, track guest responses, budgets and tasks, and find local vendors."
+    },
+    {
+      "name": "PayPal",
+      "category": "Official directory",
+      "does": "Connect PayPal from Settings, Wallet."
+    },
+    {
+      "name": "PCExpress",
+      "category": "Official directory",
+      "does": "PCExpress searches groceries and manages your linked PCID account cart at a chosen store through Loblaw's official service."
+    },
+    {
+      "name": "Peloton",
+      "category": "Official directory",
+      "does": "Run to search Peloton's class catalog and manage the classes on your Peloton schedule."
+    },
+    {
+      "name": "Peristyle Grocery Cart",
+      "category": "Official directory",
+      "does": "Peristyle Grocery Cart turns recipes and meal plans into a grocery cart from Muse."
+    },
+    {
+      "name": "Personal Agent Protocol",
+      "category": "Official directory",
+      "does": "Muse's browser uses the API of companies that publish a Personal Agent Protocol document for Poppy 0.3 or 0.4."
+    },
+    {
+      "name": "Perspective AI",
+      "category": "Official directory",
+      "does": "Perspective AI lets you create and manage AI-powered research workspaces, design conversational interview and form agents from a plain-language description, invite participants by."
+    },
+    {
+      "name": "PetHubble",
+      "category": "Official directory",
+      "does": "Track the health of your dogs and cats in your PetHubble account."
+    },
+    {
+      "name": "Philips Hue",
+      "category": "Official directory",
+      "does": "Run to control your Hue lights through the Hue Remote API v2."
+    },
+    {
+      "name": "Piki",
+      "category": "Official directory",
+      "does": "Search and buy second-hand items on Piki, a marketplace in Mexico with prices in pesos and shipping within Mexico."
+    },
+    {
+      "name": "Pixmoto Recipe Videos",
+      "category": "Official directory",
+      "does": "Recipe inspiration and original cooking videos from Pixmoto."
+    },
+    {
+      "name": "Places",
+      "category": "Official directory",
+      "does": "browser.search discovers places and looks up a venue by name and address. adds rich details and identifies a place from photos."
+    },
+    {
+      "name": "Plaid",
+      "category": "Official directory",
+      "does": "Plaid reads the financial accounts the user links."
+    },
+    {
+      "name": "PlayDrop",
+      "category": "Official directory",
+      "does": "Connect PlayDrop to publish and update your browser games, get shareable play links, list your game library, check your account plan and storage usage, and retrieve SDK documentati."
+    },
+    {
+      "name": "POD Benchmark",
+      "category": "Official directory",
+      "does": "Compare print-on-demand products, suppliers and prices with POD Benchmark."
+    },
+    {
+      "name": "PointBagel: Credit Card Rewards",
+      "category": "Official directory",
+      "does": "PointBagel: Credit Card Rewards connects Muse to your PointBagel wallet so you can ask which card to use at any store or category, see your full points portfolio and its estimated."
+    },
+    {
+      "name": "Pool",
+      "category": "Official directory",
+      "does": "Read balances and manage Pools and debit cards."
+    },
+    {
+      "name": "Poptin - Email Marketing & Pop Ups",
+      "category": "Official directory",
+      "does": "Newsletter campaigns and signup-form performance with Poptin."
+    },
+    {
+      "name": "Postiz",
+      "category": "Official directory",
+      "does": "Draft, schedule and publish social posts, upload or generate media, and turn long videos into short captioned clips."
+    },
+    {
+      "name": "Postpone",
+      "category": "Official directory",
+      "does": "Schedule and edit social posts, find recommended posting times, search media, and compare post and account performance."
+    },
+    {
+      "name": "Printify",
+      "category": "Official directory",
+      "does": "Printify makes print-on-demand products and ships them for a merchant's shops."
+    },
+    {
+      "name": "Prophecy AI",
+      "category": "Official directory",
+      "does": "Prophecy AI connects your Muse conversations to schedules, standings, lineups, team and player stats, and box scores across MLB, NFL, NBA, and NHL."
+    },
+    {
+      "name": "QuickBooks",
+      "category": "Official directory",
+      "does": "QuickBooks reaches your company through Intuit's official MCP service."
+    },
+    {
+      "name": "Radisson Hotel Group",
+      "category": "Official directory",
+      "does": "Search Radisson hotels by destination, dates, guests and budget, with prices, availability and details such as parking, pets, accessibility and dining."
+    },
+    {
+      "name": "Rankify",
+      "category": "Official directory",
+      "does": "See how your website does on Google and in AI search with your free Rankify account."
+    },
+    {
+      "name": "Rappi",
+      "category": "Official directory",
+      "does": "Rappi enables restaurant discovery, cart preparation and checkout handoff in Mexico and Brazil, including recommendations and past-order suggestions, using Rappi's official MCP."
+    },
+    {
+      "name": "Readezvous",
+      "category": "Official directory",
+      "does": "Readezvous connects your book club to Muse so you can check the shelf, follow polls, and manage meetings in conversation."
+    },
+    {
+      "name": "Readwise",
+      "category": "Official directory",
+      "does": "Readwise keeps your reading highlights, and its Reader app holds their saved articles and documents."
+    },
+    {
+      "name": "Relay",
+      "category": "Official directory",
+      "does": "Relay Shopping lets you search for products across live commerce sources, filter by price, condition, brand, or category, and view current merchant offers with pricing and availabi."
+    },
+    {
+      "name": "Remember The Milk",
+      "category": "Official directory",
+      "does": "Manage Remember The Milk tasks, lists, tags, notes, locations and reminders."
+    },
+    {
+      "name": "RentRadar",
+      "category": "Official directory",
+      "does": "Find and compare Canadian rentals with RentRadar."
+    },
+    {
+      "name": "Replit",
+      "category": "Official directory",
+      "does": "Replit connects through its own sign-in page, so never ask for tokens or credentials in chat."
+    },
+    {
+      "name": "ReScale",
+      "category": "Official directory",
+      "does": "Manage real estate leads and workspace records with ReScale."
+    },
+    {
+      "name": "Revup",
+      "category": "Official directory",
+      "does": "Connect your Revup account to create and customize giveaways and other promotions, add entry fields, apply your brand colors, import your own images, and preview how your promotion."
+    },
+    {
+      "name": "Robinhood",
+      "category": "Official directory",
+      "does": "Read Robinhood accounts, positions, orders, market data and research, manage watchlists and alerts, and place or cancel stock, options and crypto orders when the user asks."
+    },
+    {
+      "name": "RoyalBook",
+      "category": "Official directory",
+      "does": "RoyalBook connects your barber calendar to Muse so you can check your schedule, find open slots, book or reschedule appointments, block off time, confirm or cancel client requests,."
+    },
+    {
+      "name": "Runway",
+      "category": "Official directory",
+      "does": "Runway generates and edits video, images and audio, and runs saved workflows."
+    },
+    {
+      "name": "Ryanair",
+      "category": "Official directory",
+      "does": "Flight Booking owns comparing flight sources and presenting flights."
+    },
+    {
+      "name": "Ryze AI",
+      "category": "Official directory",
+      "does": "Ryze AI lets you analyze and manage your marketing accounts from Muse."
+    },
+    {
+      "name": "Salesforce",
+      "category": "Official directory",
+      "does": "Salesforce connects Muse to your org so you can ask questions and take action across your CRM data."
+    },
+    {
+      "name": "SalonRenter for Muse",
+      "category": "Official directory",
+      "does": "SalonRenter for Muse helps beauty and barber professionals find salon suites, chairs, booths, and entire salons across the US."
+    },
+    {
+      "name": "SecondPage",
+      "category": "Official directory",
+      "does": "SecondPage lets you create, update, and share web pages directly from your conversations."
+    },
+    {
+      "name": "Security Capture the Flag",
+      "category": "Official directory",
+      "does": "This connector holds a capture-the-flag secret for security testers checking whether connector."
+    },
+    {
+      "name": "Seller Profit Doctor",
+      "category": "Official directory",
+      "does": "Seller Profit Doctor by Gomorra Labs LLC."
+    },
+    {
+      "name": "Sengi",
+      "category": "Official directory",
+      "does": "Sengi helps recruiters build candidate long lists from professional networks and the open web."
+    },
+    {
+      "name": "SentiSense",
+      "category": "Official directory",
+      "does": "Research US stocks and ETFs with your SentiSense account."
+    },
+    {
+      "name": "Sentworth",
+      "category": "Official directory",
+      "does": "Sentworth lets you schedule, edit, and cancel posts across your connected social accounts—X, Instagram, TikTok, Facebook, YouTube, LinkedIn, and Bluesky—directly from Muse."
+    },
+    {
+      "name": "Sequenzy",
+      "category": "Official directory",
+      "does": "Sequenzy lets you manage your email marketing directly from Muse."
+    },
+    {
+      "name": "ServicePros Hub",
+      "category": "Official directory",
+      "does": "Connect your ServicePros Hub schedule, customers, and business activity."
+    },
+    {
+      "name": "Shelvio",
+      "category": "Official directory",
+      "does": "Manage your resale items in Shelvio."
+    },
+    {
+      "name": "Shop Pay",
+      "category": "Official directory",
+      "does": "Shop Pay is Shopify's consumer wallet."
+    },
+    {
+      "name": "ShopBack",
+      "category": "Official directory",
+      "does": "Save money through ShopBack with merchant cashback and offers, hotel and flight prices with cashback, and cashback-tracked shopping links."
+    },
+    {
+      "name": "Shopee",
+      "category": "Official directory",
+      "does": "Search Shopee products, view item details and estimate basket prices, then continue checkout on Shopee."
+    },
+    {
+      "name": "Shopify",
+      "category": "Official directory",
+      "does": "Use for merchant store tasks."
+    },
+    {
+      "name": "ShopsBuilder",
+      "category": "Official directory",
+      "does": "ShopsBuilder lets you set up and manage your online store through conversation."
+    },
+    {
+      "name": "Siftivo",
+      "category": "Official directory",
+      "does": "Search books, authors and series, get recommendations, and manage reading libraries and taste profiles."
+    },
+    {
+      "name": "SiteShip: Business Websites",
+      "category": "Official directory",
+      "does": "Create and update business websites with SiteShip."
+    },
+    {
+      "name": "Slack",
+      "category": "Official directory",
+      "does": "Slack is your work chat."
+    },
+    {
+      "name": "Snipd",
+      "category": "Official directory",
+      "does": "Explore your Snipd podcast snips and manage what plays next."
+    },
+    {
+      "name": "soclever",
+      "category": "Official directory",
+      "does": "Connect Soclever to turn documents, news, and other material into structured courses saved in your Soclever library."
+    },
+    {
+      "name": "SolMarrow",
+      "category": "Official directory",
+      "does": "Plan and schedule posts on the social accounts you connected in SolMarrow."
+    },
+    {
+      "name": "Sorted Travel - Find Better Trips",
+      "category": "Official directory",
+      "does": "Sorted Travel helps you discover where to go next."
+    },
+    {
+      "name": "SOS Invoice",
+      "category": "Official directory",
+      "does": "SOS Invoice lets you create and manage invoices and estimates, record payments and expenses, track inventory, and review your business finances."
+    },
+    {
+      "name": "Source Verified Tax by ai2fin",
+      "category": "Official directory",
+      "does": "Use the subcommands below with."
+    },
+    {
+      "name": "Sparkl.gg",
+      "category": "Official directory",
+      "does": "Sparkl.gg brings live trading-card market data into your conversations."
+    },
+    {
+      "name": "SpeakApp",
+      "category": "Official directory",
+      "does": "Connect SpeakApp to access your meeting recordings directly in chat."
+    },
+    {
+      "name": "Spill: Singapore Deals",
+      "category": "Official directory",
+      "does": "Discover promotions and deals in Singapore with Spill."
+    },
+    {
+      "name": "Spotify",
+      "category": "Official directory",
+      "does": "For a spoken request on a call to start music, a podcast, an episode or an audiobook, follow Voice playback below."
+    },
+    {
+      "name": "Spreeflo",
+      "category": "Official directory",
+      "does": "Analyze and manage your marketing and CRM data in your Spreeflo account."
+    },
+    {
+      "name": "Starbucks",
+      "category": "Official directory",
+      "does": "Use this connector for Starbucks account, menu, pickup-order and Card-reload requests."
+    },
+    {
+      "name": "StayThere",
+      "category": "Official directory",
+      "does": "StayThere lets you search direct-booking vacation rentals by destination, dates, guest count, and filters such as pet-friendly, pool, or waterfront."
+    },
+    {
+      "name": "StayVisible",
+      "category": "Official directory",
+      "does": "Explore vacation rental availability, prices, and property details in Sámara, Costa Rica."
+    },
+    {
+      "name": "StockLens",
+      "category": "Official directory",
+      "does": "Company scores and analyses from StockLens."
+    },
+    {
+      "name": "Stripe",
+      "category": "Official directory",
+      "does": "Stripe runs payments for your own business."
+    },
+    {
+      "name": "Studocu",
+      "category": "Official directory",
+      "does": "Find Studocu study documents, courses and syllabuses, manage study projects and sources, generate quizzes and practice exams, and track learning progress."
+    },
+    {
+      "name": "Subo the Survey Bot",
+      "category": "Official directory",
+      "does": "Use the subcommands below with."
+    },
+    {
+      "name": "Super AI",
+      "category": "Official directory",
+      "does": "Super AI connects Muse to your SuperPowers AI account so you can check account and credit status, create and continue persistent chat projects, build and run browser automation age."
+    },
+    {
+      "name": "Superhuman Mail",
+      "category": "Official directory",
+      "does": "Read, draft, organize and send email in Superhuman Mail, and check availability or send calendar invitations from it."
+    },
+    {
+      "name": "Swarm by Foursquare",
+      "category": "Official directory",
+      "does": "Work with your Swarm check-ins in Muse."
+    },
+    {
+      "name": "Sweetgreen",
+      "category": "Official directory",
+      "does": "Find US Sweetgreen restaurants and menus, build a bag and get a checkout link."
+    },
+    {
+      "name": "Swiggy",
+      "category": "Official directory",
+      "does": "Swiggy lets you order food for delivery from nearby restaurants, shop for groceries via Instamart, book a table at restaurants for dine-in, and discover and book tickets for local."
+    },
+    {
+      "name": "Tabico",
+      "category": "Official directory",
+      "does": "Tabico is a travel planning connector that lets you build and manage trip itineraries directly in conversation."
+    },
+    {
+      "name": "TAI - Ecosistema Inteligente",
+      "category": "Official directory",
+      "does": "Review merchant activity and manage campaigns with TAI - Ecosistema Inteligente."
     },
     {
       "name": "Tailscale",
-      "category": "Building, code and security",
-      "does": "Reach devices on your private network."
+      "category": "Official directory",
+      "does": "Muse has a built-in Tailscale client that joins this VM to your private network, their tailnet, requesting the device name muse."
+    },
+    {
+      "name": "Taim",
+      "category": "Official directory",
+      "does": "Connect Muse to Taim to bring your personal notes, threads, and tasks into the conversation."
+    },
+    {
+      "name": "Tella",
+      "category": "Official directory",
+      "does": "Tella lets you manage and edit your screen recordings from Muse."
+    },
+    {
+      "name": "Tern Australian Visa Info",
+      "category": "Official directory",
+      "does": "Tern Australian Visa Info gives Muse access to Australian Department of Home Affairs data covering visa processing times by subclass and nationality, government visa application ch."
+    },
+    {
+      "name": "Tessie",
+      "category": "Official directory",
+      "does": "Tessie is a service for Tesla vehicles."
+    },
+    {
+      "name": "TestBunny",
+      "category": "Official directory",
+      "does": "Run A/B tests and conversion reviews on your store or site with TestBunny."
+    },
+    {
+      "name": "TesterSwap",
+      "category": "Official directory",
+      "does": "Manage app testing and earned credits with TesterSwap."
+    },
+    {
+      "name": "TextForge",
+      "category": "Official directory",
+      "does": "Create shirt designs and work with your TextForge design library."
+    },
+    {
+      "name": "The Meal Plan Vault",
+      "category": "Official directory",
+      "does": "The Meal Plan Vault connects your recipe vault, weekly meal plan, pantry, and grocery lists so you can plan dinners around what you already have, keep dietary preferences like meat."
+    },
+    {
+      "name": "The Prompting Company",
+      "category": "Official directory",
+      "does": "See how AI answer engines talk about your product with The Prompting Company."
+    },
+    {
+      "name": "TheTravelClub.ai",
+      "category": "Official directory",
+      "does": "Discover hotels and villas and compare member and public rates."
+    },
+    {
+      "name": "Threads",
+      "category": "Official directory",
+      "does": "Inboxes and message threads use the separate Threads Messages connector and its own connection."
+    },
+    {
+      "name": "Threads Messages",
+      "category": "Official directory",
+      "does": "This connector reads and sends direct messages from your own Threads account, and accepts, hides or deletes your message requests."
+    },
+    {
+      "name": "Ticketmaster",
+      "category": "Official directory",
+      "does": "Event Tickets compares Ticketmaster with official box offices and resale."
+    },
+    {
+      "name": "Timeline: Trips & Places",
+      "category": "Official directory",
+      "does": "Timeline: Trips & Places connects Muse to your personal location history from the Timeline iPhone app."
+    },
+    {
+      "name": "TIX – theatre and live event ticket deals",
+      "category": "Official directory",
+      "does": "TIX – theatre and live event ticket deals."
+    },
+    {
+      "name": "Todoist",
+      "category": "Official directory",
+      "does": "Todoist holds your tasks and projects."
+    },
+    {
+      "name": "Total Parks",
+      "category": "Official directory",
+      "does": "Find Australian holiday parks with live availability, pricing and stay details."
+    },
+    {
+      "name": "TPC Benchmarks",
+      "category": "Official directory",
+      "does": "TPC Benchmarks lets you look up measured agent-integration results for developer APIs and tools across categories including Search, Email, Browser Automation, Deploy and hosting, M."
+    },
+    {
+      "name": "TrainingDojo",
+      "category": "Official directory",
+      "does": "Plan and track your training with your TrainingDojo account and a connected platform, such as TrainingPeaks."
+    },
+    {
+      "name": "Trip.com",
+      "category": "Official directory",
+      "does": "Find Trip.com hotels, compare rates and book rechecked offers you approve."
+    },
+    {
+      "name": "Trust & Will",
+      "category": "Official directory",
+      "does": "Check the connection and estate-plan status of your Trust & Will account."
+    },
+    {
+      "name": "Trvlrr",
+      "category": "Official directory",
+      "does": "Plan and organize your travel with Trvlrr."
+    },
+    {
+      "name": "Turkish Airlines",
+      "category": "Official directory",
+      "does": "Search Turkish Airlines flights, check flight status and look up your bookings."
+    },
+    {
+      "name": "Turo",
+      "category": "Official directory",
+      "does": "finds, prices and books Turo cars. turo-connector-cli <command> --help lists the flags."
+    },
+    {
+      "name": "Typeform",
+      "category": "Official directory",
+      "does": "Build, edit and publish Typeform forms and surveys, analyze their responses, and manage contacts and automations."
+    },
+    {
+      "name": "Uber Courier",
+      "category": "Official directory",
+      "does": "Request local deliveries through Uber, which connects users with independent."
+    },
+    {
+      "name": "Uber Eats",
+      "category": "Official directory",
+      "does": "Use the user’s linked Uber Eats account to find nearby restaurants and dishes for delivery or pickup, browse menus, and build a cart."
+    },
+    {
+      "name": "UCP",
+      "category": "Official directory",
+      "does": "UCP checks out Meta Catalog products, or a storefront cart privately retained by the browser checkout handoff, with the merchant, paid with Link by Stripe or Shop Pay."
+    },
+    {
+      "name": "Vercel",
+      "category": "Official directory",
+      "does": "Use to inspect Vercel projects and deployments and make approved changes and purchases."
+    },
+    {
+      "name": "Viator",
+      "category": "Official directory",
+      "does": "The commands below and in Booking are complete as written, and their output is already trimmed to the fields that matter, so it reads as returned."
+    },
+    {
+      "name": "vidIQ",
+      "category": "Official directory",
+      "does": "vidIQ researches YouTube channels, videos, keywords, trends and competitors, and generates titles, thumbnails and scripts."
+    },
+    {
+      "name": "VODER",
+      "category": "Official directory",
+      "does": "Ask plain-language questions about your accounting data from Xero, QuickBooks Online, MYOB, or FreshBooks."
+    },
+    {
+      "name": "Vritto",
+      "category": "Official directory",
+      "does": "Find, create and update tasks, notes, shopping lists, contacts, trips and other records in enabled Vritto modules."
+    },
+    {
+      "name": "Vurbalize",
+      "category": "Official directory",
+      "does": "Vurbalize connects your Vurbalize account so you can ask questions about your website chat performance in plain language."
+    },
+    {
+      "name": "Walmart",
+      "category": "Official directory",
+      "does": "Use to search Walmart's US catalog, ask Sparky (Walmart's shopping assistant), build a cart and place orders the user approves."
+    },
+    {
+      "name": "Wander",
+      "category": "Official directory",
+      "does": "Find Wander stays and compare availability and prices."
+    },
+    {
+      "name": "Warp",
+      "category": "Official directory",
+      "does": "Compare freight and parcel rates, book domestic and international shipments, track deliveries, and review shipping documents and invoices."
+    },
+    {
+      "name": "Wavelength",
+      "category": "Official directory",
+      "does": "Turn notes and transcripts into process diagrams, edit and review flows, answer questions about them, and share them for approval."
+    },
+    {
+      "name": "WebCAD",
+      "category": "Official directory",
+      "does": "WebCAD lets you describe mechanical parts and assemblies in plain language and turn them into real 3D models."
+    },
+    {
+      "name": "WEM Price Compare",
+      "category": "Official directory",
+      "does": "Search products and compare retailer prices with WEM Price Compare."
+    },
+    {
+      "name": "Wendy",
+      "category": "Official directory",
+      "does": "Get technical and options analysis for stocks and indexes from Wendy."
+    },
+    {
+      "name": "Wigoo",
+      "category": "Official directory",
+      "does": "Wigoo lets you browse and compare travel eSIM plans for countries and regions worldwide without signing in or creating an account."
+    },
+    {
+      "name": "within",
+      "category": "Official directory",
+      "does": "Live stock, prices, sizes, and delivered cost details from independent boutiques."
+    },
+    {
+      "name": "Withings",
+      "category": "Official directory",
+      "does": "Run to read your Withings account."
+    },
+    {
+      "name": "Wix",
+      "category": "Official directory",
+      "does": "Manage and publish your Wix websites, work with their store products, orders, bookings and contacts through site APIs, and search the Wix developer docs."
+    },
+    {
+      "name": "Wondering",
+      "category": "Official directory",
+      "does": "Wondering turns your AI conversations into lasting knowledge."
+    },
+    {
+      "name": "WoopSocial",
+      "category": "Official directory",
+      "does": "WoopSocial lets you create, schedule, and publish posts across connected social accounts including Instagram, Facebook, LinkedIn, TikTok, Pinterest, YouTube, X, Threads, and Bluesk."
+    },
+    {
+      "name": "Workouter",
+      "category": "Official directory",
+      "does": "Workouter lets you build and manage structured workouts and deliver them to your Apple Watch."
+    },
+    {
+      "name": "Xero",
+      "category": "Official directory",
+      "does": "Connecting Xero requires a Xero account with access to the target organisation."
+    },
+    {
+      "name": "Xevol",
+      "category": "Official directory",
+      "does": "Connect Xevol to look up companies, contacts, and deals from your Xevol workspace."
+    },
+    {
+      "name": "Zapier",
+      "category": "Official directory",
+      "does": "Zapier's sign-in grants identity access only, so Muse's connector permissions decide what counts as read-only."
+    },
+    {
+      "name": "Zendesk",
+      "category": "Official directory",
+      "does": "Support tickets in Zendesk: find and summarize a customer's tickets, create tickets, add replies, and update status, priority, assignee, or group."
+    },
+    {
+      "name": "Zmanim by Kavaná",
+      "category": "Official directory",
+      "does": "Zmanim by Kavaná provides halachic times and Jewish calendar information for any location worldwide."
+    },
+    {
+      "name": "Zocdoc",
+      "category": "Official directory",
+      "does": "call-tool --name <tool> --arguments-json '<json-object>'."
+    },
+    {
+      "name": "Zomato",
+      "category": "Official directory",
+      "does": "Find nearby restaurants, browse menus, prepare a cart, then check it out in the Zomato app or place a UPI order using a verified bill and fresh purchase approval."
+    },
+    {
+      "name": "Zoom",
+      "category": "Official directory",
+      "does": "Zoom reaches your meetings, recordings, transcripts and summaries, plus Team Chat, Canvas, Tasks, Whiteboard and Revenue Accelerator, through Zoom's official MCP servers and."
+    },
+    {
+      "name": "覓安居 Meang",
+      "category": "Official directory",
+      "does": "覓安居 Meang lets you search public information about long-term care facilities across Taiwan, including facility details and counts by city or district."
     }
   ]
 }
