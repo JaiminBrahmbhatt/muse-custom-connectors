@@ -26,3 +26,7 @@ A recipe that needs code, like Seerr, lives in its own folder under `recipes/<id
 ## Review bar
 
 A recipe is rejected if its prompt asks a user to paste a credential in chat, hides a write inside a read, disables approval prompts, or cannot say what data the connector can reach.
+
+## Website design system
+
+Reuse the shared pieces instead of adding one-off styles: design tokens live in `:root` in `site/site.css` (tile size/radius/logo fill, pill shape), connector logos render through the single `Tile` component in `site/page.mjs` for both Community and Official lists, and tags/actions use the shared `.pill` classes. New UI should compose these so tabs and lists cannot drift apart visually.
