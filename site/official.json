@@ -18,7 +18,7 @@
       "name": "1Password",
       "category": "Official directory",
       "does": "Sign in to websites in the Muse browser using logins stored in your 1Password vault.",
-      "logo": "https://cdn.simpleicons.org/1password"
+      "logo": "logos/official/1password.svg"
     },
     {
       "name": "2LNR",
@@ -73,7 +73,7 @@
       "name": "Airtable",
       "category": "Official directory",
       "does": "Read and change bases, tables, records, comments, forms and automations.",
-      "logo": "https://cdn.simpleicons.org/airtable"
+      "logo": "logos/official/airtable.svg"
     },
     {
       "name": "Akechi",
@@ -106,13 +106,13 @@
       "name": "Apple Music",
       "category": "Official directory",
       "does": "Apple Music reaches Muse through the Music app on your iPhone.",
-      "logo": "https://cdn.simpleicons.org/applemusic"
+      "logo": "logos/official/applemusic.svg"
     },
     {
       "name": "Argos",
       "category": "Official directory",
       "does": "Search the UK retailer’s catalogue and check stock in stores or for delivery.",
-      "logo": "https://cdn.simpleicons.org/argos"
+      "logo": "logos/official/argos.svg"
     },
     {
       "name": "Arketa",
@@ -128,7 +128,7 @@
       "name": "Asana",
       "category": "Official directory",
       "does": "Asana holds a team's projects and tasks.",
-      "logo": "https://cdn.simpleicons.org/asana"
+      "logo": "logos/official/asana.svg"
     },
     {
       "name": "ASO Studio",
@@ -154,7 +154,7 @@
       "name": "Basecamp",
       "category": "Official directory",
       "does": "Read and manage Basecamp projects, tasks, messages, files and schedules.",
-      "logo": "https://cdn.simpleicons.org/basecamp"
+      "logo": "logos/official/basecamp.svg"
     },
     {
       "name": "Bayut",
@@ -183,13 +183,13 @@
       "name": "Boulanger",
       "category": "Official directory",
       "does": "Browse and search the French electronics and appliance store, including refurbished items.",
-      "logo": "https://cdn.simpleicons.org/boulanger"
+      "logo": "logos/official/boulanger.svg"
     },
     {
       "name": "Box",
       "category": "Official directory",
       "does": "Box holds personal and company files.",
-      "logo": "https://cdn.simpleicons.org/box"
+      "logo": "logos/official/box.svg"
     },
     {
       "name": "Brix",
@@ -217,7 +217,7 @@
       "name": "Calendly",
       "category": "Official directory",
       "does": "Calendly holds your own booking links, event types and booked meetings.",
-      "logo": "https://cdn.simpleicons.org/calendly"
+      "logo": "logos/official/calendly.svg"
     },
     {
       "name": "Callbox",
@@ -253,7 +253,7 @@
       "name": "Carrefour",
       "category": "Official directory",
       "does": "Carrefour sells groceries in France for home delivery (LAD) or Drive pickup (DRIVE).",
-      "logo": "https://cdn.simpleicons.org/carrefour"
+      "logo": "logos/official/carrefour.svg"
     },
     {
       "name": "CertArc",
@@ -281,7 +281,7 @@
       "name": "Circle",
       "category": "Official directory",
       "does": "Circle lets you run your online community from Muse.",
-      "logo": "https://cdn.simpleicons.org/circle"
+      "logo": null
     },
     {
       "name": "Circleback",
@@ -305,7 +305,7 @@
       "name": "Cloudflare",
       "category": "Official directory",
       "does": "Search Cloudflare documentation and manage resources through the Cloudflare API.",
-      "logo": "https://cdn.simpleicons.org/cloudflare"
+      "logo": "logos/official/cloudflare.svg"
     },
     {
       "name": "Clutch",
@@ -317,7 +317,7 @@
       "name": "Coinbase",
       "category": "Official directory",
       "does": "Check crypto balances, prices and orders, and place or cancel orders when you ask.",
-      "logo": "https://cdn.simpleicons.org/coinbase"
+      "logo": "logos/official/coinbase.svg"
     },
     {
       "name": "Connily",
@@ -334,7 +334,7 @@
       "name": "Crunchbase",
       "category": "Official directory",
       "does": "Use your Crunchbase account from Muse.",
-      "logo": "https://cdn.simpleicons.org/crunchbase"
+      "logo": "logos/official/crunchbase.svg"
     },
     {
       "name": "CULT BEAUTY",
@@ -371,7 +371,7 @@
       "name": "DeepL",
       "category": "Official directory",
       "does": "Translate, rephrase and correct text, translate documents and maintain glossaries and style rules in DeepL.",
-      "logo": "https://cdn.simpleicons.org/deepl"
+      "logo": "logos/official/deepl.svg"
     },
     {
       "name": "Deglaze",
@@ -393,7 +393,8 @@
       "name": "DHL Express",
       "category": "Official directory",
       "does": "Track DHL parcels and check delivery status.",
-      "logo": "https://cdn.simpleicons.org/dhl"
+      "logo": "logos/official/dhl.svg",
+      "tile": "#0c1440"
     },
     {
       "name": "Dinner Button",
@@ -415,7 +416,7 @@
       "name": "DoorDash",
       "category": "Official directory",
       "does": "Use DoorDash to order food, groceries, and retail items for delivery or pickup.",
-      "logo": "https://cdn.simpleicons.org/doordash"
+      "logo": "logos/official/doordash.svg"
     },
     {
       "name": "Dream Render",
@@ -427,7 +428,7 @@
       "name": "Dropbox",
       "category": "Official directory",
       "does": "Use the files in your Dropbox.",
-      "logo": "https://cdn.simpleicons.org/dropbox"
+      "logo": "logos/official/dropbox.svg"
     },
     {
       "name": "dubizzle",
@@ -445,19 +446,19 @@
       "name": "easyJet",
       "category": "Official directory",
       "does": "Search easyJet flights and fares.",
-      "logo": "https://cdn.simpleicons.org/easyjet"
+      "logo": "logos/official/easyjet.svg"
     },
     {
       "name": "Eight Sleep",
       "category": "Official directory",
       "does": "Review your sleep data and manage your Pod settings and alarms.",
-      "logo": "https://cdn.simpleicons.org/eightsleep"
+      "logo": "logos/official/eightsleep.svg"
     },
     {
       "name": "ElevenLabs",
       "category": "Official directory",
       "does": "Operate ElevenLabs agents and their knowledge base.",
-      "logo": "https://cdn.simpleicons.org/elevenlabs"
+      "logo": "logos/official/elevenlabs.svg"
     },
     {
       "name": "EMOS Advisor",
@@ -500,25 +501,25 @@
       "name": "Evernote",
       "category": "Official directory",
       "does": "Evernote holds your notes, notebooks, Spaces, tags, tasks and attachments.",
-      "logo": "https://cdn.simpleicons.org/evernote"
+      "logo": "logos/official/evernote.svg"
     },
     {
       "name": "Expedia",
       "category": "Official directory",
       "does": "Before a user-facing search or booking, read Hotel Booking, which compares Expedia with other sources, and checkout.",
-      "logo": "https://cdn.simpleicons.org/expedia"
+      "logo": "logos/official/expedia.svg"
     },
     {
       "name": "Facebook",
       "category": "Official directory",
       "does": "Work with your Facebook account.",
-      "logo": "https://cdn.simpleicons.org/facebook"
+      "logo": "logos/official/facebook.svg"
     },
     {
       "name": "Fandango",
       "category": "Official directory",
       "does": "Check local theater showtimes and buy movie tickets.",
-      "logo": "https://cdn.simpleicons.org/fandango"
+      "logo": "logos/official/fandango.svg"
     },
     {
       "name": "Fever",
@@ -535,13 +536,13 @@
       "name": "Figma",
       "category": "Official directory",
       "does": "Figma connects through OAuth with dynamic client registration, and Muse keeps the generated client secret outside the conversation.",
-      "logo": "https://cdn.simpleicons.org/figma"
+      "logo": "logos/official/figma.svg"
     },
     {
       "name": "Filament",
       "category": "Official directory",
       "does": "Chat and manage Filament conversations in Muse.",
-      "logo": "https://cdn.simpleicons.org/filament"
+      "logo": null
     },
     {
       "name": "Financial Datasets",
@@ -578,7 +579,7 @@
       "name": "FlightAware",
       "category": "Official directory",
       "does": "Live flight status, schedules, positions and airport activity.",
-      "logo": "https://cdn.simpleicons.org/flightaware"
+      "logo": "logos/official/flightaware.svg"
     },
     {
       "name": "Flow State Endurance",
@@ -646,7 +647,7 @@
       "name": "GitHub",
       "category": "Official directory",
       "does": "Work with the GitHub repositories you allow.",
-      "logo": "https://cdn.simpleicons.org/github"
+      "logo": "logos/official/github.svg"
     },
     {
       "name": "Glassnode",
@@ -657,13 +658,13 @@
       "name": "Gmail",
       "category": "Official directory",
       "does": "Search, read, draft and send email from your Gmail account.",
-      "logo": "https://cdn.simpleicons.org/gmail"
+      "logo": "logos/official/gmail.svg"
     },
     {
       "name": "Google Calendar",
       "category": "Official directory",
       "does": "Read your calendars and schedule, change or cancel events.",
-      "logo": "https://cdn.simpleicons.org/googlecalendar"
+      "logo": "logos/official/googlecalendar.svg"
     },
     {
       "name": "Google Contacts",
@@ -674,37 +675,37 @@
       "name": "Google Docs",
       "category": "Official directory",
       "does": "Use your Google Docs, including notes and notebooks you keep there.",
-      "logo": "https://cdn.simpleicons.org/googledocs"
+      "logo": "logos/official/googledocs.svg"
     },
     {
       "name": "Google Drive",
       "category": "Official directory",
       "does": "Use your files in Google Drive, including documents, notes and notebooks.",
-      "logo": "https://cdn.simpleicons.org/googledrive"
+      "logo": "logos/official/googledrive.svg"
     },
     {
       "name": "Google Forms",
       "category": "Official directory",
       "does": "Read and manage your Google Forms and responses.",
-      "logo": "https://cdn.simpleicons.org/googleforms"
+      "logo": "logos/official/googleforms.svg"
     },
     {
       "name": "Google Sheets",
       "category": "Official directory",
       "does": "Read and edit your Google Sheets spreadsheets.",
-      "logo": "https://cdn.simpleicons.org/googlesheets"
+      "logo": "logos/official/googlesheets.svg"
     },
     {
       "name": "Google Slides",
       "category": "Official directory",
       "does": "Read and edit your Google Slides presentations.",
-      "logo": "https://cdn.simpleicons.org/googleslides"
+      "logo": "logos/official/googleslides.svg"
     },
     {
       "name": "Google Tasks",
       "category": "Official directory",
       "does": "Google Tasks holds simple to-do lists in your Google account.",
-      "logo": "https://cdn.simpleicons.org/googletasks"
+      "logo": "logos/official/googletasks.svg"
     },
     {
       "name": "Google Travel",
@@ -720,7 +721,7 @@
       "name": "Grab",
       "category": "Official directory",
       "does": "Use your Grab account from Muse.",
-      "logo": "https://cdn.simpleicons.org/grab"
+      "logo": "logos/official/grab.svg"
     },
     {
       "name": "Granola",
@@ -749,13 +750,13 @@
       "name": "Gumroad",
       "category": "Official directory",
       "does": "Gumroad sells digital products and memberships for creators.",
-      "logo": "https://cdn.simpleicons.org/gumroad"
+      "logo": "logos/official/gumroad.svg"
     },
     {
       "name": "Gusto",
       "category": "Official directory",
       "does": "Use your Gusto account from Muse.",
-      "logo": "https://cdn.simpleicons.org/gusto"
+      "logo": "logos/official/gusto.svg"
     },
     {
       "name": "Haven",
@@ -783,7 +784,7 @@
       "name": "HEY",
       "category": "Official directory",
       "does": "Connect your HEY account to read and organize your Imbox, The Feed, Paper Trail, Reply Later, Set Aside, and Bubble Up.",
-      "logo": "https://cdn.simpleicons.org/hey"
+      "logo": "logos/official/hey.svg"
     },
     {
       "name": "HighLevel",
@@ -800,13 +801,13 @@
       "name": "Hootsuite",
       "category": "Official directory",
       "does": "Use Hootsuite to read content and analytics, create and edit drafts, manage Inbox conversations and share or manage Parliament content.",
-      "logo": "https://cdn.simpleicons.org/hootsuite"
+      "logo": "logos/official/hootsuite.svg"
     },
     {
       "name": "HubSpot",
       "category": "Official directory",
       "does": "Use your HubSpot account from Muse.",
-      "logo": "https://cdn.simpleicons.org/hubspot"
+      "logo": "logos/official/hubspot.svg"
     },
     {
       "name": "Ibotta",
@@ -823,7 +824,7 @@
       "name": "IFTTT",
       "category": "Official directory",
       "does": "Connect IFTTT to Muse to create, manage, and automate your Applets through conversation.",
-      "logo": "https://cdn.simpleicons.org/ifttt"
+      "logo": "logos/official/ifttt.svg"
     },
     {
       "name": "Ilu Rennik",
@@ -849,13 +850,13 @@
       "name": "Instacart",
       "category": "Official directory",
       "does": "Instacart searches groceries and manages your cart at a chosen store through Instacart's official service.",
-      "logo": "https://cdn.simpleicons.org/instacart"
+      "logo": "logos/official/instacart.svg"
     },
     {
       "name": "Instagram",
       "category": "Official directory",
       "does": "Direct messages use the separate Instagram Messages connector and its own connection.",
-      "logo": "https://cdn.simpleicons.org/instagram"
+      "logo": "logos/official/instagram.svg"
     },
     {
       "name": "Instagram Messages",
@@ -951,7 +952,7 @@
       "name": "Klook",
       "category": "Official directory",
       "does": "Search attraction tickets, tours, rail passes, travel eSIMs, dining and hotels.",
-      "logo": "https://cdn.simpleicons.org/klook"
+      "logo": "logos/official/klook.svg"
     },
     {
       "name": "Klynx",
@@ -994,7 +995,7 @@
       "name": "Linear",
       "category": "Official directory",
       "does": "Linear tracks software issues, projects and cycles.",
-      "logo": "https://cdn.simpleicons.org/linear"
+      "logo": "logos/official/linear.svg"
     },
     {
       "name": "Link by Stripe",
@@ -1032,7 +1033,7 @@
       "name": "Luau",
       "category": "Official directory",
       "does": "Find friends' availability, plan gatherings, send invitations, and manage guest responses, recurring events and sign-up lists.",
-      "logo": "https://cdn.simpleicons.org/luau"
+      "logo": null
     },
     {
       "name": "Lugg",
@@ -1097,13 +1098,13 @@
       "name": "Messenger",
       "category": "Official directory",
       "does": "Use your personal Messenger account. Messages are sent as you.",
-      "logo": "https://cdn.simpleicons.org/messenger"
+      "logo": "logos/official/messenger.svg"
     },
     {
       "name": "Meta AI",
       "category": "Official directory",
       "does": "In these chats, user turns are your and assistant turns are Meta AI's, a different assistant from Muse.",
-      "logo": "https://cdn.simpleicons.org/metaai"
+      "logo": "logos/official/metaai.svg"
     },
     {
       "name": "Meta Business Manager",
@@ -1173,7 +1174,7 @@
       "name": "Notion",
       "category": "Official directory",
       "does": "Notion holds your pages, notes and databases.",
-      "logo": "https://cdn.simpleicons.org/notion"
+      "logo": "logos/official/notion.svg"
     },
     {
       "name": "Novade",
@@ -1184,7 +1185,7 @@
       "name": "Nubank",
       "category": "Official directory",
       "does": "Nubank connects Muse to your Brazil bank account only to pay a company's Pix code: a Pix QR code or Pix Copia e Cola code whose payee has a CNPJ.",
-      "logo": "https://cdn.simpleicons.org/nubank"
+      "logo": "logos/official/nubank.svg"
     },
     {
       "name": "NYC RSVPs",
@@ -1287,7 +1288,7 @@
       "name": "PayPal",
       "category": "Official directory",
       "does": "Connect PayPal from Settings, Wallet.",
-      "logo": "https://cdn.simpleicons.org/paypal"
+      "logo": "logos/official/paypal.svg"
     },
     {
       "name": "PCExpress",
@@ -1299,7 +1300,7 @@
       "name": "Peloton",
       "category": "Official directory",
       "does": "Search Peloton classes and manage your class schedule.",
-      "logo": "https://cdn.simpleicons.org/peloton"
+      "logo": "logos/official/peloton.svg"
     },
     {
       "name": "Peristyle Grocery Cart",
@@ -1327,7 +1328,7 @@
       "name": "Philips Hue",
       "category": "Official directory",
       "does": "Control your Hue lights.",
-      "logo": "https://cdn.simpleicons.org/philipshue"
+      "logo": "logos/official/philipshue.svg"
     },
     {
       "name": "Piki",
@@ -1381,7 +1382,7 @@
       "name": "Postiz",
       "category": "Official directory",
       "does": "Draft, schedule and publish social posts, upload or generate media, and turn long videos into short captioned clips.",
-      "logo": "https://cdn.simpleicons.org/postiz"
+      "logo": "logos/official/postiz.svg"
     },
     {
       "name": "Postpone",
@@ -1403,7 +1404,7 @@
       "name": "QuickBooks",
       "category": "Official directory",
       "does": "QuickBooks reaches your company through Intuit's official MCP service.",
-      "logo": "https://cdn.simpleicons.org/quickbooks"
+      "logo": "logos/official/quickbooks.svg"
     },
     {
       "name": "Radisson Hotel Group",
@@ -1436,7 +1437,7 @@
       "name": "Relay",
       "category": "Official directory",
       "does": "Search products across live stores and compare current offers.",
-      "logo": "https://cdn.simpleicons.org/relay"
+      "logo": null
     },
     {
       "name": "Remember The Milk",
@@ -1452,7 +1453,7 @@
       "name": "Replit",
       "category": "Official directory",
       "does": "Replit connects through its own sign-in page, so never ask for tokens or credentials in chat.",
-      "logo": "https://cdn.simpleicons.org/replit"
+      "logo": "logos/official/replit.svg"
     },
     {
       "name": "ReScale",
@@ -1469,7 +1470,8 @@
       "name": "Robinhood",
       "category": "Official directory",
       "does": "Check accounts, positions and market data, and place or cancel orders when you ask.",
-      "logo": "https://cdn.simpleicons.org/robinhood"
+      "logo": "logos/official/robinhood.svg",
+      "tile": "#0c1440"
     },
     {
       "name": "RoyalBook",
@@ -1485,7 +1487,7 @@
       "name": "Ryanair",
       "category": "Official directory",
       "does": "Flight Booking owns comparing flight sources and presenting flights.",
-      "logo": "https://cdn.simpleicons.org/ryanair"
+      "logo": "logos/official/ryanair.svg"
     },
     {
       "name": "Ryze AI",
@@ -1553,7 +1555,7 @@
       "name": "Shop by Razorpay",
       "category": "Official directory",
       "does": "Search products across Indian online stores and manage carts and coupons.",
-      "logo": "https://cdn.simpleicons.org/razorpay"
+      "logo": "logos/official/razorpay.svg"
     },
     {
       "name": "Shop Pay",
@@ -1570,13 +1572,13 @@
       "name": "Shopee",
       "category": "Official directory",
       "does": "Search Shopee products, view item details and estimate basket prices, then continue checkout on Shopee.",
-      "logo": "https://cdn.simpleicons.org/shopee"
+      "logo": "logos/official/shopee.svg"
     },
     {
       "name": "Shopify",
       "category": "Official directory",
       "does": "Manage your Shopify store.",
-      "logo": "https://cdn.simpleicons.org/shopify"
+      "logo": "logos/official/shopify.svg"
     },
     {
       "name": "ShopsBuilder",
@@ -1652,7 +1654,7 @@
       "name": "Spotify",
       "category": "Official directory",
       "does": "For a spoken request on a call to start music, a podcast, an episode or an audiobook, follow Voice playback below.",
-      "logo": "https://cdn.simpleicons.org/spotify"
+      "logo": "logos/official/spotify.svg"
     },
     {
       "name": "Spreeflo",
@@ -1664,7 +1666,7 @@
       "name": "Starbucks",
       "category": "Official directory",
       "does": "See your account and menu, order for pickup and reload your card.",
-      "logo": "https://cdn.simpleicons.org/starbucks"
+      "logo": "logos/official/starbucks.svg"
     },
     {
       "name": "StayThere",
@@ -1687,7 +1689,7 @@
       "name": "Stripe",
       "category": "Official directory",
       "does": "Stripe runs payments for your own business.",
-      "logo": "https://cdn.simpleicons.org/stripe"
+      "logo": "logos/official/stripe.svg"
     },
     {
       "name": "Studocu",
@@ -1724,7 +1726,7 @@
       "name": "Swiggy",
       "category": "Official directory",
       "does": "Order food and groceries, and book restaurants for dining in.",
-      "logo": "https://cdn.simpleicons.org/swiggy"
+      "logo": "logos/official/swiggy.svg"
     },
     {
       "name": "Tabico",
@@ -1740,7 +1742,7 @@
       "name": "Tailscale",
       "category": "Official directory",
       "does": "Let Muse join your private Tailscale network.",
-      "logo": "https://cdn.simpleicons.org/tailscale"
+      "logo": "logos/official/tailscale.svg"
     },
     {
       "name": "Taim",
@@ -1798,7 +1800,7 @@
       "name": "Threads",
       "category": "Official directory",
       "does": "Inboxes and message threads use the separate Threads Messages connector and its own connection.",
-      "logo": "https://cdn.simpleicons.org/threads"
+      "logo": "logos/official/threads.svg"
     },
     {
       "name": "Threads Messages",
@@ -1809,7 +1811,7 @@
       "name": "Ticketmaster",
       "category": "Official directory",
       "does": "Event Tickets compares Ticketmaster with official box offices and resale.",
-      "logo": "https://cdn.simpleicons.org/ticketmaster"
+      "logo": "logos/official/ticketmaster.svg"
     },
     {
       "name": "Timeline: Trips & Places",
@@ -1825,7 +1827,7 @@
       "name": "Todoist",
       "category": "Official directory",
       "does": "Todoist holds your tasks and projects.",
-      "logo": "https://cdn.simpleicons.org/todoist"
+      "logo": "logos/official/todoist.svg"
     },
     {
       "name": "Total Parks",
@@ -1846,7 +1848,7 @@
       "name": "Trip.com",
       "category": "Official directory",
       "does": "Find Trip.com hotels, compare rates and book rechecked offers you approve.",
-      "logo": "https://cdn.simpleicons.org/tripdotcom"
+      "logo": "logos/official/tripdotcom.svg"
     },
     {
       "name": "Trust & Will",
@@ -1862,7 +1864,7 @@
       "name": "Turkish Airlines",
       "category": "Official directory",
       "does": "Search Turkish Airlines flights, check flight status and look up your bookings.",
-      "logo": "https://cdn.simpleicons.org/turkishairlines"
+      "logo": "logos/official/turkishairlines.svg"
     },
     {
       "name": "Turo",
@@ -1873,7 +1875,7 @@
       "name": "Typeform",
       "category": "Official directory",
       "does": "Build, edit and publish Typeform forms and surveys, analyze their responses, and manage contacts and automations.",
-      "logo": "https://cdn.simpleicons.org/typeform"
+      "logo": "logos/official/typeform.svg"
     },
     {
       "name": "Uber Courier",
@@ -1884,7 +1886,7 @@
       "name": "Uber Eats",
       "category": "Official directory",
       "does": "Find nearby restaurants and dishes, browse menus and build a cart.",
-      "logo": "https://cdn.simpleicons.org/ubereats"
+      "logo": "logos/official/ubereats.svg"
     },
     {
       "name": "UCP",
@@ -1895,7 +1897,7 @@
       "name": "Vercel",
       "category": "Official directory",
       "does": "Use to inspect Vercel projects and deployments and make approved changes and purchases.",
-      "logo": "https://cdn.simpleicons.org/vercel"
+      "logo": "logos/official/vercel.svg"
     },
     {
       "name": "Viator",
@@ -1941,7 +1943,7 @@
       "name": "Warp",
       "category": "Official directory",
       "does": "Compare freight and parcel rates, book domestic and international shipments, track deliveries, and review shipping documents and invoices.",
-      "logo": "https://cdn.simpleicons.org/warp"
+      "logo": null
     },
     {
       "name": "Wavelength",
@@ -1967,13 +1969,13 @@
       "name": "WhatsApp",
       "category": "Official directory",
       "does": "Read, search and send WhatsApp messages from your own account.",
-      "logo": "https://cdn.simpleicons.org/whatsapp"
+      "logo": "logos/official/whatsapp.svg"
     },
     {
       "name": "WhatsApp Business",
       "category": "Official directory",
       "does": "Read, search and send messages from your WhatsApp Business account.",
-      "logo": "https://cdn.simpleicons.org/whatsapp"
+      "logo": "logos/official/whatsapp.svg"
     },
     {
       "name": "Wigoo",
@@ -1994,7 +1996,7 @@
       "name": "Wix",
       "category": "Official directory",
       "does": "Manage and publish your Wix websites, work with their store products, orders, bookings and contacts through site APIs, and search the Wix developer docs.",
-      "logo": "https://cdn.simpleicons.org/wix"
+      "logo": "logos/official/wix.svg"
     },
     {
       "name": "Wondering",
@@ -2017,7 +2019,7 @@
       "name": "Xero",
       "category": "Official directory",
       "does": "Connecting Xero requires a Xero account with access to the target organisation.",
-      "logo": "https://cdn.simpleicons.org/xero"
+      "logo": "logos/official/xero.svg"
     },
     {
       "name": "Xevol",
@@ -2028,13 +2030,13 @@
       "name": "Zapier",
       "category": "Official directory",
       "does": "Zapier's sign-in grants identity access only, so Muse's connector permissions decide what counts as read-only.",
-      "logo": "https://cdn.simpleicons.org/zapier"
+      "logo": "logos/official/zapier.svg"
     },
     {
       "name": "Zendesk",
       "category": "Official directory",
       "does": "Support tickets in Zendesk: find and summarize a customer's tickets, create tickets, add replies, and update status, priority, assignee, or group.",
-      "logo": "https://cdn.simpleicons.org/zendesk"
+      "logo": "logos/official/zendesk.svg"
     },
     {
       "name": "Zmanim by Kavaná",
@@ -2051,13 +2053,13 @@
       "name": "Zomato",
       "category": "Official directory",
       "does": "Find nearby restaurants, browse menus, prepare a cart, then check it out in the Zomato app or place a UPI order using a verified bill and fresh purchase approval.",
-      "logo": "https://cdn.simpleicons.org/zomato"
+      "logo": "logos/official/zomato.svg"
     },
     {
       "name": "Zoom",
       "category": "Official directory",
       "does": "Use your meetings, recordings, transcripts and summaries, plus Team Chat and Tasks.",
-      "logo": "https://cdn.simpleicons.org/zoom"
+      "logo": "logos/official/zoom.svg"
     },
     {
       "name": "覓安居 Meang",

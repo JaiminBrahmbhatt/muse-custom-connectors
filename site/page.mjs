@@ -115,7 +115,7 @@ export const Page = ({connectors, official, themes, repo}) => h(React.Fragment, 
           'Apps Muse already supports. ', h('span', {className: 'official-how'}, 'Tap Connect to open Muse and start connecting.'), ' You can also find them in Muse under Settings, then Connectors. Availability varies by country and account.'),
         h('ul', {className: 'list official-list'}, official.connectors.map((c, i) =>
           h('li', {key: c.name, className: i < 24 ? undefined : 'more', 'data-text': `${c.name} ${c.does}`.toLowerCase()},
-            h(Tile, {c: {logo: c.logo, size: '80%', tile: c.logo ? '#fff' : ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'][[...c.name].reduce((n, ch) => n + ch.codePointAt(0), 0) % 4], title: c.name}, px: 56}),
+            h(Tile, {c: {logo: c.logo, size: '80%', tile: c.tile ? c.tile : c.logo ? '#fff' : ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'][[...c.name].reduce((n, ch) => n + ch.codePointAt(0), 0) % 4], title: c.name}, px: 56}),
             h('span', null, h('span', {className: 'official-name'}, c.name), h('span', {className: 'official-does'}, c.does)),
             h('a', {className: 'pill pill-action', href: `https://muse.ai/?prompt=${encodeURIComponent(`Connect my ${c.name} account`)}`, target: '_blank', rel: 'noopener'}, 'Connect')))),
         h('p', {className: 'all'}, h('button', {type: 'button', className: 'pill pill-action'}, `Show all ${official.connectors.length} apps`))),
