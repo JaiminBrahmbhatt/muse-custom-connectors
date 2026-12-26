@@ -120,9 +120,22 @@ const css = '@layer reset,astryx-base,astryx-theme;' + [...base, muse, siteCss].
 
 fs.rmSync(path.join(DOCS, 'themes'), {recursive: true, force: true});
 fs.mkdirSync(path.join(DOCS, 'themes'), {recursive: true});
+// A theme can use an Astryx default that the Muse page itself never needed, so give it the ones it would be missing.
+const defaults = {};
+postcss.parse(read(pkg('core'), 'dist/astryx.css')).walkRules(/(^|,)\s*:root/, rule => rule.walkDecls(/^--/, d => { defaults[d.prop] ??= d.value; }));
+const addDefaults = (theme, slug) => {
+  const has = new Set([...`${theme}${css}`.matchAll(/(--[\w-]+)\s*:/g)].map(m => m[1])), extra = {};
+  for (let more = String(theme); more;) {
+    const missing = [...more.matchAll(/var\(\s*(--[\w-]+)/g)].map(m => m[1]).filter(v => !has.has(v) && defaults[v]);
+    missing.forEach(v => { extra[v] = defaults[v]; has.add(v); });
+    more = missing.map(v => defaults[v]).join(' ');
+  }
+  if (Object.keys(extra).length) theme.append(postcss.parse(`@layer astryx-theme{[data-astryx-theme="${slug}"]{${Object.entries(extra).map(([k, v]) => `${k}:${v}`).join(';')}}}`));
+};
 for (const {slug} of themes.slice(1)) {
   const theme = purge(themeCss(slug));
   tidy([theme], [...base, siteCss]);
+  addDefaults(theme, slug);
   const body = squeeze(theme);
   // Ship only the Latin files of the fonts the page uses. Figtree is already on the site.
   const dir = pkg(`theme-${slug}`), fonts = [];
