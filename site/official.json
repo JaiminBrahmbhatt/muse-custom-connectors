@@ -441,13 +441,13 @@
     {
       "name": "Duffel",
       "category": "Official directory",
-      "does": "Confirm Duffel is returned by muse.connector_search for this task before running any Duffel command, including --help.",
+      "does": "Search and book flights and hotels, and recheck fares on booked trips.",
       "logo": "https://icon.horse/icon/duffel.com"
     },
     {
       "name": "easyJet",
       "category": "Official directory",
-      "does": "<!-- flight-search-command-off-only:start -->.",
+      "does": "Search easyJet flights and fares.",
       "logo": "https://cdn.simpleicons.org/easyjet"
     },
     {
@@ -576,12 +576,12 @@
     {
       "name": "Flight search",
       "category": "Official directory",
-      "does": "<!-- flight-search-command-off-only:start -->."
+      "does": "Search flights across airlines and compare fares."
     },
     {
       "name": "FlightAware",
       "category": "Official directory",
-      "does": "Output is always JSON, and --compact prints it on one line.",
+      "does": "Live flight status, schedules, positions and airport activity.",
       "logo": "https://cdn.simpleicons.org/flightaware"
     },
     {
@@ -660,19 +660,19 @@
     {
       "name": "Gmail",
       "category": "Official directory",
-      "does": "Gmail is your own Google mailbox, reached gmail <command>.",
+      "does": "Search, read, draft and send email from your Gmail account.",
       "logo": "https://cdn.simpleicons.org/gmail"
     },
     {
       "name": "Google Calendar",
       "category": "Official directory",
-      "does": "Google Calendar reaches your Google calendars calendar <command>.",
+      "does": "Read your calendars and schedule, change or cancel events.",
       "logo": "https://cdn.simpleicons.org/googlecalendar"
     },
     {
       "name": "Google Contacts",
       "category": "Official directory",
-      "does": "Google Contacts reaches your Google address book people <resource> <method>, with parameters as JSON in --params and, for creates and edi."
+      "does": "Search and manage your Google Contacts."
     },
     {
       "name": "Google Docs",
@@ -689,19 +689,19 @@
     {
       "name": "Google Forms",
       "category": "Official directory",
-      "does": "Read schema forms.<resource>.<method> before an unfamiliar method so the flags match the current contract.",
+      "does": "Read and manage your Google Forms and responses.",
       "logo": "https://cdn.simpleicons.org/googleforms"
     },
     {
       "name": "Google Sheets",
       "category": "Official directory",
-      "does": "Run sheets <resource> <method> through muse.exec.",
+      "does": "Read and edit your Google Sheets spreadsheets.",
       "logo": "https://cdn.simpleicons.org/googlesheets"
     },
     {
       "name": "Google Slides",
       "category": "Official directory",
-      "does": "Run slides <resource> <method> through muse.exec.",
+      "does": "Read and edit your Google Slides presentations.",
       "logo": "https://cdn.simpleicons.org/googleslides"
     },
     {
@@ -713,7 +713,7 @@
     {
       "name": "Google Travel",
       "category": "Official directory",
-      "does": "<!-- ghotels-fast-reader-only:start -->."
+      "does": "Search hotels and travel options on Google Travel."
     },
     {
       "name": "Gopuff",
@@ -770,8 +770,7 @@
     {
       "name": "Health Connect",
       "category": "Official directory",
-      "does": "Health Connect data reaches Muse from your Android phone.",
-      "logo": "https://icon.horse/icon/healthconnect.com"
+      "does": "Health Connect data reaches Muse from your Android phone."
     },
     {
       "name": "HealthEx",
@@ -887,7 +886,7 @@
     {
       "name": "Interests Connector",
       "category": "Official directory",
-      "does": "This connector enables ~/memory/interests/interests.md to be generated in Muse and shared to other Meta Company Products."
+      "does": "Keep a summary of your interests and shopping preferences, shared with Meta products to personalize content and ads."
     },
     {
       "name": "Introwise",
@@ -1885,7 +1884,7 @@
     {
       "name": "Turo",
       "category": "Official directory",
-      "does": "finds, prices and books Turo cars. turo-connector-cli <command> --help lists the flags."
+      "does": "Find, price and book Turo cars."
     },
     {
       "name": "Typeform",
@@ -2063,7 +2062,7 @@
     {
       "name": "Zocdoc",
       "category": "Official directory",
-      "does": "call-tool --name <tool> --arguments-json '<json-object>'.",
+      "does": "Find doctors and book appointments on Zocdoc.",
       "logo": "https://icon.horse/icon/zocdoc.com"
     },
     {
