@@ -4,7 +4,7 @@ Run open models on Cloudflare's GPUs with 10,000 free Neurons a day on every acc
 
 - Category: Hosted API
 - Transport: REST API at https://api.cloudflare.com/client/v4/accounts/<account-id>/ai/v1 (OpenAI-compatible)
-- Auth: Scoped API token as Authorization: Bearer <redacted>, collected through the secure flow
+- Auth: Scoped API token as a Bearer token in the Authorization header, collected through the secure flow
 - Maturity: Community recipe, unverified
 - Risk: Use a token scoped to Workers AI only, never a global API key. On Workers Paid, usage past the free daily Neurons is billed, and some frontier models need a paid plan. Muse also has an official Cloudflare connector for managing your account; this recipe is inference only.
 - Source: https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility/

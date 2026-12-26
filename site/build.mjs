@@ -12,10 +12,11 @@ import {Page} from './page.mjs';
 
 const SITE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.dirname(SITE), DOCS = path.join(ROOT, 'docs');
 const REPO = 'https://github.com/JaiminBrahmbhatt/muse-custom-connectors';
+const HOME = 'https://muse-custom-connectors.vercel.app'; // an entry whose source is this site has no source to check
 const read = (...p) => fs.readFileSync(path.join(...p), 'utf8');
 const pkg = name => path.join(SITE, 'node_modules/@astryxdesign', name);
 const TINTS = ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'];
-const THEMES = [['muse', 'Muse'], ['neutral', 'Neutral'], ['stone', 'Stone'], ['matcha', 'Matcha'], ['butter', 'Butter'], ['chocolate', 'Chocolate'], ['y2k', 'Y2K'], ['gothic', 'Gothic']];
+const THEMES = [['muse', 'Muse'], ['neutral', 'Neutral'], ['stone', 'Stone'], ['matcha', 'Matcha'], ['butter', 'Butter'], ['chocolate', 'Chocolate'], ['y2k', 'Y2K'], ['gothic', 'Gothic', 'dark']];
 
 /* ---- Connectors ---- */
 
@@ -32,7 +33,7 @@ const connectors = Object.fromEntries(JSON.parse(read(ROOT, 'catalog.json')).con
     scope: {'read-only': 'Read-only', 'read-write': 'Read + write', 'you-decide': 'You decide the scope'}[x.scope] ?? '',
     logo: x.logo ? `logos/${x.logo}` : '', size: x.size ?? '100%',
     tile: x.tile ?? (x.logo ? '#fff' : TINTS[[...e.id].reduce((n, ch) => n + ch.codePointAt(0), 0) % TINTS.length]),
-    prompt: fullPrompt(e), source: e.source.startsWith('http') ? e.source : '',
+    prompt: fullPrompt(e), source: e.source.startsWith('http') && !e.source.startsWith(HOME) ? e.source : '',
     text: `${e.name} ${x.name ?? ''} ${e.summary} ${x.does ?? ''}`.toLowerCase(),
   }];
 }).sort(([, a], [, b]) => a.title.toLowerCase() < b.title.toLowerCase() ? -1 : 1));
@@ -120,9 +121,22 @@ const css = '@layer reset,astryx-base,astryx-theme;' + [...base, muse, siteCss].
 
 fs.rmSync(path.join(DOCS, 'themes'), {recursive: true, force: true});
 fs.mkdirSync(path.join(DOCS, 'themes'), {recursive: true});
+// A theme can use an Astryx default that the Muse page itself never needed, so give it the ones it would be missing.
+const defaults = {};
+postcss.parse(read(pkg('core'), 'dist/astryx.css')).walkRules(/(^|,)\s*:root/, rule => rule.walkDecls(/^--/, d => { defaults[d.prop] ??= d.value; }));
+const addDefaults = (theme, slug) => {
+  const has = new Set([...`${theme}${css}`.matchAll(/(--[\w-]+)\s*:/g)].map(m => m[1])), extra = {};
+  for (let more = String(theme); more;) {
+    const missing = [...more.matchAll(/var\(\s*(--[\w-]+)/g)].map(m => m[1]).filter(v => !has.has(v) && defaults[v]);
+    missing.forEach(v => { extra[v] = defaults[v]; has.add(v); });
+    more = missing.map(v => defaults[v]).join(' ');
+  }
+  if (Object.keys(extra).length) theme.append(postcss.parse(`@layer astryx-theme{[data-astryx-theme="${slug}"]{${Object.entries(extra).map(([k, v]) => `${k}:${v}`).join(';')}}}`));
+};
 for (const {slug} of themes.slice(1)) {
   const theme = purge(themeCss(slug));
   tidy([theme], [...base, siteCss]);
+  addDefaults(theme, slug);
   const body = squeeze(theme);
   // Ship only the Latin files of the fonts the page uses. Figtree is already on the site.
   const dir = pkg(`theme-${slug}`), fonts = [];
