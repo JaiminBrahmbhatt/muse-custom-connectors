@@ -12,6 +12,7 @@ import {Page} from './page.mjs';
 
 const SITE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.dirname(SITE), DOCS = path.join(ROOT, 'docs');
 const REPO = 'https://github.com/JaiminBrahmbhatt/muse-custom-connectors';
+const HOME = 'https://muse-custom-connectors.vercel.app'; // an entry whose source is this site has no source to check
 const read = (...p) => fs.readFileSync(path.join(...p), 'utf8');
 const pkg = name => path.join(SITE, 'node_modules/@astryxdesign', name);
 const TINTS = ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'];
@@ -32,7 +33,7 @@ const connectors = Object.fromEntries(JSON.parse(read(ROOT, 'catalog.json')).con
     scope: {'read-only': 'Read-only', 'read-write': 'Read + write', 'you-decide': 'You decide the scope'}[x.scope] ?? '',
     logo: x.logo ? `logos/${x.logo}` : '', size: x.size ?? '100%',
     tile: x.tile ?? (x.logo ? '#fff' : TINTS[[...e.id].reduce((n, ch) => n + ch.codePointAt(0), 0) % TINTS.length]),
-    prompt: fullPrompt(e), source: e.source.startsWith('http') ? e.source : '',
+    prompt: fullPrompt(e), source: e.source.startsWith('http') && !e.source.startsWith(HOME) ? e.source : '',
     text: `${e.name} ${x.name ?? ''} ${e.summary} ${x.does ?? ''}`.toLowerCase(),
   }];
 }).sort(([, a], [, b]) => a.title.toLowerCase() < b.title.toLowerCase() ? -1 : 1));
