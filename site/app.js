@@ -136,11 +136,18 @@
   };
   const choose = t => {
     tab = t.dataset.tab;
-    tabs.forEach(o => o.setAttribute('aria-selected', o === t));
+    tabs.forEach(o => { o.setAttribute('aria-selected', o === t); o.tabIndex = o === t ? 0 : -1; });
     $$('[data-panel]').forEach(panel => { panel.hidden = panel.dataset.panel !== tab; });
     filter();
   };
-  tabs.forEach(t => t.addEventListener('click', () => choose(t)));
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => choose(t));
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      const next = tabs[(i + 1) % tabs.length];
+      e.preventDefault(); choose(next); next.focus();
+    });
+  });
   elsewhere.firstElementChild.addEventListener('click', () => { const t = tabs.find(o => o.dataset.tab !== tab); choose(t); t.focus(); });
   input.addEventListener('input', filter);
   input.addEventListener('keydown', e => {
