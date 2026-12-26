@@ -13,6 +13,8 @@
   const open = $('[data-act=open]'), copy = $('[data-act=copy]'), share = $('[data-act=share]'), fail = $('.fail'), title = $('#sheet-title');
   const source = $('.source'), swap = $('.swap'), prompt = $('.prompt');
   const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
+  const blocked = what => { fail.textContent = `Your browser blocked copying. ${what}`; fail.hidden = false; };
+  const PROMPT_HELP = 'Select the prompt above and copy it.';
   // Confirm on the button without changing its width, so the buttons never move under a finger.
   const done = button => { button.style.width = `${button.offsetWidth}px`; button.style.flex = 'none'; button.style.minWidth = 0; label(button, 'Copied'); };
   const undone = (button, text) => { button.removeAttribute('style'); label(button, text); };
@@ -85,7 +87,7 @@
     try { ok = document.execCommand('copy'); } catch {}
     document.removeEventListener('copy', put);
     chosen.removeAllRanges();
-    if (!ok) navigator.clipboard?.writeText(text).catch(() => { fail.hidden = false; });
+    if (!ok) navigator.clipboard?.writeText(text).catch(() => { blocked(PROMPT_HELP); });
   };
   open.addEventListener('click', () => { if (phone && current.prompt) copyNow(current.prompt, $('.text')); });
   // Official apps: phones open the Muse app, and iPhones copy the message too because the app starts with an empty chat.
@@ -96,7 +98,7 @@
   if (apple) $('.official-how').textContent = 'Tap Connect to copy a short message and open Muse, then paste it into the chat.';
   copy.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(current.prompt); done(copy); }
-    catch { fail.hidden = false; }
+    catch { blocked(PROMPT_HELP); }
   });
   // Share the direct link to this connector. Phones get the share sheet; elsewhere the link is copied.
   share.addEventListener('click', async () => {
@@ -106,7 +108,7 @@
       catch (e) { if (e.name === 'AbortError') return; }
     }
     try { await navigator.clipboard.writeText(url); done(share); }
-    catch { fail.hidden = false; }
+    catch { blocked('Copy the link from your browser’s address bar instead.'); }
   });
 
   $('.search').hidden = false;
