@@ -64,18 +64,24 @@
     e.preventDefault(); show(id(a));
   });
   // Copy before the app takes over. This way finishes at once; the newer way can be cut off by the switch, so it is the backup.
-  const copyNow = text => {
+  const copyNow = (text, from) => {
     const put = e => { e.preventDefault(); e.clipboardData.setData('text/plain', text); };
     const chosen = getSelection();
     let ok = false;
-    chosen.selectAllChildren($('.text'));
+    chosen.selectAllChildren(from);
     document.addEventListener('copy', put);
     try { ok = document.execCommand('copy'); } catch {}
     document.removeEventListener('copy', put);
     chosen.removeAllRanges();
     if (!ok) navigator.clipboard?.writeText(text).catch(() => { fail.hidden = false; });
   };
-  open.addEventListener('click', () => { if (phone && current.prompt) copyNow(current.prompt); });
+  open.addEventListener('click', () => { if (phone && current.prompt) copyNow(current.prompt, $('.text')); });
+  // Official apps: phones open the Muse app, and iPhones copy the message too because the app starts with an empty chat.
+  if (phone) $$('.official-list a').forEach(a => {
+    a.href = a.href.replace('muse.ai/?', 'muse.ai/chat?'); a.removeAttribute('target');
+    if (apple) a.addEventListener('click', () => copyNow(new URL(a.href).searchParams.get('prompt'), a.closest('li')));
+  });
+  if (apple) $('.official-how').textContent = 'Tap Connect to copy a short message and open Muse, then paste it into the chat.';
   copy.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(current.prompt); label(copy, 'Prompt copied'); }
     catch { fail.hidden = false; }
