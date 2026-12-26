@@ -125,7 +125,10 @@
   input.addEventListener('input', filter);
   input.addEventListener('keydown', e => {
     const first = lists[tab].find(r => !r.hidden)?.querySelector('a');
-    if (e.key === 'Enter' && input.value.trim() && first) { input.blur(); show(id(first)); }
+    if (e.key === 'Enter' && input.value.trim() && first) {
+      // Community opens the first match. Official links leave the site, so only move to the first one.
+      if (tab === 'official') first.focus(); else { input.blur(); show(id(first)); }
+    }
   });
 
   // Theme and light/dark choices, remembered on this device. early.js applies them on the next visit.
