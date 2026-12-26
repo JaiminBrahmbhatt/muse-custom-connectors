@@ -5,5 +5,6 @@ try {
     root.dataset.astryxTheme = theme;
     document.write('<link rel="stylesheet" data-look="' + theme + '" href="themes/' + theme + '.css">');
   }
-  if (mode === 'light' || mode === 'dark') root.dataset.theme = mode;
+  if (theme === 'gothic') root.dataset.theme = 'dark';
+  else if (mode === 'light' || mode === 'dark') root.dataset.theme = mode;
 } catch {}
