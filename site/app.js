@@ -152,9 +152,13 @@
   const load = key => { try { return localStorage.getItem(key) || ''; } catch { return ''; } };
   // Astryx draws pressed and unpressed buttons with different classes, so borrow both sets from the page.
   const press = buttons => {
-    const on = buttons.find(b => b.getAttribute('aria-pressed') === 'true').className;
-    const off = buttons.find(b => b.getAttribute('aria-pressed') === 'false').className;
-    return chosen => buttons.forEach(b => { b.className = b === chosen ? on : off; b.setAttribute('aria-pressed', b === chosen); });
+    const parts = b => [b, ...b.querySelectorAll('*')];
+    const look = pressed => parts(buttons.find(b => b.getAttribute('aria-pressed') === pressed)).map(n => n.className);
+    const on = look('true'), off = look('false');
+    return chosen => buttons.forEach(b => {
+      parts(b).forEach((n, i) => { n.className = (b === chosen ? on : off)[i]; });
+      b.setAttribute('aria-pressed', b === chosen);
+    });
   };
   const pressLook = press(looks), pressMode = press(modes);
   let mode = load('mode');
