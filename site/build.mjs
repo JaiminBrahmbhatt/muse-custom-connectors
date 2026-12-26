@@ -29,6 +29,7 @@ const connectors = Object.fromEntries(JSON.parse(read(ROOT, 'catalog.json')).con
   const x = extras[e.id] ?? {};
   return [e.id, {
     title: x.name ?? e.name, does: x.does ?? e.summary, need: x.need ?? e.auth, note: x.note ?? e.risk,
+    scope: {'read-only': 'Read-only', 'read-write': 'Read + write', 'you-decide': 'You decide the scope'}[x.scope] ?? '',
     logo: x.logo ? `logos/${x.logo}` : '', size: x.size ?? '100%',
     tile: x.tile ?? (x.logo ? '#fff' : TINTS[[...e.id].reduce((n, ch) => n + ch.codePointAt(0), 0) % TINTS.length]),
     prompt: fullPrompt(e), source: e.source.startsWith('http') ? e.source : '',
