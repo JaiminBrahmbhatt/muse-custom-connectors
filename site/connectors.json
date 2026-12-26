@@ -285,5 +285,13 @@
     "note": "Read-only first. Newer models are untested.",
     "logo": "tapo.svg",
     "size": "80%"
+  },
+  "rss-reader": {
+    "name": "RSS Reader",
+    "does": "Follow websites in a swipeable reader app, with a morning digest.",
+    "need": "Just the websites you want to follow. No account or key.",
+    "note": "Some sites have no feed. Muse says so instead of guessing.",
+    "logo": "rss-reader.svg",
+    "size": "80%"
   }
 }

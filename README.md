@@ -54,6 +54,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Pi Muse Connector](recipes/pi-muse-connector.md) | Community package | Provider key | Community, link only, high risk |
 | [Polar](recipes/polar.md) | Hosted API | Organization token as Bearer header | Community recipe, unverified |
 | [Resend](recipes/resend.md) | Hosted API | API key as Bearer header | Community recipe, unverified |
+| [RSS Reader](recipes/rss-reader.md) | Community package | None, public feeds | Community recipe, unverified |
 | [Seerr](recipes/seerr/README.md) | Self-hosted | API key + limited user header | Verified |
 | [Splitwise](recipes/splitwise.md) | Community package | API key as Bearer token | Community package, code reviewed |
 | [Tapo (TP-Link)](recipes/tapo.md) | Self-hosted | TP-Link account, local network | Community recipe, unverified |

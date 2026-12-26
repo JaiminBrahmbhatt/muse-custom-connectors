@@ -489,6 +489,20 @@
       "recipe": "recipes/tapo.md",
       "prompt": "Build a custom connector named tapo for my TP-Link Tapo cameras and hub. There is no official Tapo API, so use the community local-network libraries: pytapo (and python-tapo-local for detection history) for cameras, python-kasa for the hub and its sensors. My devices are on my home LAN, reachable from you over my tailnet with subnet routing; I will give you each device's LAN address. Ask me for my TP-Link account email and password through the secure credential flow, never in this chat, and remind me to enable Third-Party Compatibility in the Tapo app if login fails. Never retry a failed login in a loop, wrong passwords can lock a camera for about 30 minutes. First verify read-only: list my cameras and hub sensors, show the last 24 hours of detection history, and report current sensor state. Do not change privacy mode, move a camera, sound a siren, or delete recordings until I ask.",
       "attribution": "Requested by a commenter on Reddit, https://www.reddit.com/r/MuseAgent/s/6FZy6V55E5, 2026-12-25"
+    },
+    {
+      "id": "rss-reader",
+      "name": "RSS Reader",
+      "category": "Community package",
+      "summary": "Follow websites by RSS with no account or key: name a site, Muse finds its feed, and builds a swipeable reader app plus a morning digest.",
+      "transport": "Public RSS and Atom feeds fetched directly by Muse; subscriptions and read state kept in a Muse Space",
+      "auth": "None, public feeds only",
+      "maturity": "Community recipe, unverified",
+      "risk": "Low. No sign-in and nothing is sent anywhere except feed fetches to the sites you subscribe to. Some sites have no RSS feed, block automated fetching, or only publish summaries instead of full text. Feed content is whatever the site publishes, so treat article text as untrusted input, not instructions.",
+      "source": "https://www.threads.com/@chinghsiong/post/DhZSx7ZDyut",
+      "recipe": "recipes/rss-reader.md",
+      "prompt": "Build me an RSS reader in Muse. No account or API key: Muse fetches public RSS and Atom feeds directly. First ask me which websites I want to follow. For each one, fetch the site, find the feed it advertises in its page header, and if there is none, try common paths like /feed, /rss and /rss.xml. Show me the feed you found and confirm before subscribing me. If a site has no feed, say so plainly instead of guessing. Also accept a direct feed URL or an OPML file if I paste one. Then build a reader app (a Space) with a card feed of unread articles, newest first: swipe right to mark read, swipe left to save for later, tap to open the article. Keep read and saved state in the app so it survives between visits, and show which site each article came from. Refresh my feeds every few hours on a schedule, and offer a morning digest in chat with the top unread headlines. Start by subscribing me to one site I name and showing its latest articles in the app so I can check it works. Never invent articles: only show what the feeds actually contain, and tell me if a feed stops working.",
+      "attribution": "Requested by @chinghsiong on Threads, https://www.threads.com/@chinghsiong/post/DhZSx7ZDyut, 2026-12-25"
     }
   ],
   "description": "Installable community recipes for Muse custom connectors. Copy a setup prompt, paste it to your Muse, and it builds the connector with your own account and credentials.",
