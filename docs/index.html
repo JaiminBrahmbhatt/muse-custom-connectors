@@ -65,7 +65,7 @@ fail.hidden = true;
 source.hidden = !c.prompt || !c.source; source.firstElementChild.href = c.source || '#';
 if (!dialog.open) dialog.showModal();
 dialog.querySelectorAll('*').forEach(n => { if (n.scrollTop) n.scrollTop = 0; });
-title.focus();
+title.focus({preventScroll: true});
 };
 const show = name => { pushed = true; location.hash = name; };
 addEventListener('hashchange', sync);
