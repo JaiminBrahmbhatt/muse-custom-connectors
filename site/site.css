@@ -154,3 +154,6 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .map path, dialog[open] { animation: none; } }
 
 .scope { display: inline-block; padding: 1px 9px; border: 1px solid var(--line); border-radius: 99px; font-size: 12.5px; font-weight: 600; white-space: nowrap; vertical-align: 1px; }
+
+.official-tile { background: #fff; }
+.official-tile img { width: 34px; height: 34px; object-fit: contain; border-radius: 8px; }
