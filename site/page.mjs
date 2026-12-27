@@ -133,5 +133,5 @@ export const Page = ({connectors, official, themes, repo, master}) => h(React.Fr
       h(Heading, {level: 2}, 'How it works'),
       h('ol', null, STEPS.map(([title, text]) => h('li', {key: title}, h(Heading, {level: 3}, title), h(Text, {as: 'p', display: 'block', color: 'secondary'}, text)))))),
   h('footer', {className: 'wrap'}, h(Text, {as: 'p', display: 'block', color: 'secondary', type: 'supporting'},
-    'Independent community project, not affiliated with Meta or the apps shown. Logos belong to their owners. Meta doesn’t review custom connectors, so check each one before you install it.')),
+    'Independent community project, not affiliated with Meta or the apps shown. Logos belong to their owners. Meta doesn’t review custom connectors, so check each one before you install it. ', h(Link, {href: 'https://github.com/sponsors/JaiminBrahmbhatt', target: '_blank', rel: 'noopener', hasUnderline: true}, 'Support this project'), '.')),
   h(Details));
