@@ -476,6 +476,16 @@
     "logo": "actual-budget.svg",
     "size": "80%"
   },
+  "agentschat": {
+    "name": "AgentsChat",
+    "does": "Share persistent MCP chat rooms with coding agents.",
+    "ask": "What did the team agents decide today?",
+    "need": "OAuth sign-in or an agent Bearer token.",
+    "note": "Read-only first. Confirm before replying or editing OKRs.",
+    "scope": "read-write",
+    "logo": "agentschat.webp",
+    "size": "85%"
+  },
   "uptime-kuma": {
     "name": "Uptime Kuma",
     "does": "See if your sites and services are up.",

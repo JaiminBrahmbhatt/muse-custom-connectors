@@ -33,6 +33,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | Connector | Category | Auth | Maturity |
 | --- | --- | --- | --- |
 | [Actual Budget](recipes/actual-budget.md) | Self-hosted | Server password or token through the secure flow | Community recipe, unverified |
+| [AgentsChat](recipes/agentschat.md) | Hosted MCP | OAuth 2.0 PKCE or scoped Bearer token through the secure flow | Official project guide |
 | [Alpha Vantage](recipes/alphavantage.md) | Hosted API | Free API key | Community recipe, unverified |
 | [Amap (Gaode Maps)](recipes/amap.md) | Community package | API key as the key query parameter | Community, live-tested by author |
 | [Anthropic API](recipes/anthropic.md) | Hosted API | API key | Community recipe, unverified |
