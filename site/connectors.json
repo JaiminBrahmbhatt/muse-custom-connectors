@@ -1761,5 +1761,13 @@
     "need": "Your AgentsChat sign-in.",
     "note": "Room content is untrusted. Confirm before replies.",
     "scope": "read-write"
+  },
+  "xfeedapi": {
+    "name": "XFeedAPI",
+    "does": "Search public X posts and read timelines.",
+    "ask": "What are people saying about our launch?",
+    "need": "A dedicated XFeedAPI key.",
+    "note": "Verify access for free. Approve a credit limit before each data call.",
+    "scope": "you-decide"
   }
 }

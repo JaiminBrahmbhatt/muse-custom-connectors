@@ -33,7 +33,7 @@
   {"words": "newsletter subscribers", "apps": ["kit", "buttondown", "loops", "Beehiiv", "Klaviyo"]},
   {"words": "messages message chat sms text texting", "apps": ["telegram", "discord", "wati", "wechat-bridge", "front", "WhatsApp", "Messenger", "Slack", "Instagram Messages", "Threads Messages"]},
   {"words": "social posts posting", "apps": ["x", "bluesky", "mastodon", "tiktok", "linkedin", "blotato", "Threads", "Instagram", "Facebook", "Hootsuite", "Postiz", "Postpone"]},
-  {"words": "tweet tweets twitter", "apps": ["x"]},
+  {"words": "tweet tweets twitter", "apps": ["x", "xfeedapi"]},
   {"words": "code coding programming developer git", "apps": ["gitlab", "deepwiki", "context7", "pi-muse-connector", "GitHub", "Replit", "Lovable"]},
   {"words": "deploy hosting server website", "apps": ["netlify", "railway", "render", "flyio", "digitalocean", "webflow", "framer", "Vercel", "Cloudflare", "Wix", "uptime-kuma"]},
   {"words": "errors bugs monitoring", "apps": ["sentry", "uptime-kuma", "posthog"]},
