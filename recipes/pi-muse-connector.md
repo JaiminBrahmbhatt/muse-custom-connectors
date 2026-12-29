@@ -5,7 +5,7 @@ Self-hosted REST API that lets Muse delegate coding tasks to the Pi terminal age
 - Category: Community package
 - Transport: REST plus OpenAPI, public HTTPS required
 - Auth: Provider key in container env or per-call header
-- Maturity: Community, link only
+- Maturity: Community, link only, high risk
 - Risk: High. Code execution behind a public tunnel, weak sandbox and auth per its own README, and no license file. Review the repo yourself before installing; this catalog does not copy its setup prompt.
 - Source: https://github.com/racstan/pi-muse-connector
 
