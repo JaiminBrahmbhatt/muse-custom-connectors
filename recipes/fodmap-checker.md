@@ -17,7 +17,7 @@ Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter c
 ```text
 Create a custom connector named fodmap-checker. Fetch the open low-FODMAP food database from https://raw.githubusercontent.com/ts-sz/fodmap-data/refs/heads/main/fodmap.json fresh when I ask about a food, and answer from that data: rating, safe portion if listed, which FODMAP groups are the issue, and a low-FODMAP swap. If a food is not in the database, say so plainly instead of guessing. Remind me when it matters that this is a community dataset, not the Monash University app, and not medical advice; for elimination or reintroduction decisions I should check Monash or my dietitian. Verify setup by checking garlic, onion and firm tofu and showing me the three answers. You may also scan a recipe or shopping list I paste and flag likely high-FODMAP ingredients with swaps.
 
-Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
+Guide me through this one step at a time, in plain words. If something fails, tell me why and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

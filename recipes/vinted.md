@@ -17,7 +17,7 @@ Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter c
 ```text
 Create a custom connector named vinted that watches Vinted for deals. Ask me which items, brands, sizes, condition and maximum price to watch, and which Vinted country site I use. Check public search results at a human pace a few times a day and alert me with title, price, size, condition, seller rating and link when a new listing matches. Verify first by showing me five current matches for one search I name. Never log in as me, never auto-buy, message sellers or make offers, and never scrape in bulk: Vinted has no official API and automation can get an account banned. I do the buying myself.
 
-Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
+Guide me through this one step at a time, in plain words. If something fails, tell me why and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

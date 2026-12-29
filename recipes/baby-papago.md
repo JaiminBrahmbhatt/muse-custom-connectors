@@ -17,7 +17,7 @@ Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter c
 ```text
 Create a custom connector named baby-papago for the remote MCP server at https://baby-papago.hanigogoph.workers.dev/mcp over streamable HTTP (public, no sign-in or API key). After connecting, list its tools and test it once by finding a nursing room or parent-child toilet near Taipei Main Station, showing the facility, floor and distance.
 
-Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
+Guide me through this one step at a time, in plain words. If something fails, tell me why and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety
