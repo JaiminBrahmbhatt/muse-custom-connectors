@@ -162,6 +162,7 @@ dialog .astryx-layout-content { overflow-y: auto; }
 .try-asking article div:not(.astryx-chat-message-bubble) { align-items: flex-start; }
 .try-asking .astryx-chat-message-bubble { background: var(--color-accent); color: var(--color-on-accent); font-size: 17px; line-height: 1.4; }
 dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px; margin: 0 0 22px; }
+.setup dl > :is(:first-child, :last-child) { grid-column: 1 / -1; }
 dl dt { color: var(--ink); font-size: 17px; font-weight: 650; }
 dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 .prompt h3 { font-size: 17px; }
