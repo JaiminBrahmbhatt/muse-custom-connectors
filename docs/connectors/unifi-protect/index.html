@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UniFi Protect connector for Muse</title>
-<meta name="description" content="UniFi cameras, events and snapshots. Connect UniFi Protect to Muse with one setup prompt. You will need: Local account credentials.">
+<meta name="description" content="UniFi cameras, events and snapshots. Connect UniFi Protect to Muse with one setup prompt. You will need: Local account credentials. Replace &lt;my-host&gt; in the…">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://muse-custom-connectors.vercel.app/connectors/unifi-protect/">
 <meta property="og:title" content="UniFi Protect connector for Muse">
-<meta property="og:description" content="UniFi cameras, events and snapshots. Connect UniFi Protect to Muse with one setup prompt. You will need: Local account credentials.">
+<meta property="og:description" content="UniFi cameras, events and snapshots. Connect UniFi Protect to Muse with one setup prompt. You will need: Local account credentials. Replace &lt;my-host&gt; in the…">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://muse-custom-connectors.vercel.app/connectors/unifi-protect/">
 <meta property="og:site_name" content="Muse Custom Connectors">
 <meta property="og:image" content="https://muse-custom-connectors.vercel.app/logos/unifi-protect.svg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"UniFi Protect connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/unifi-protect/","description":"UniFi cameras, events and snapshots. Connect UniFi Protect to Muse with one setup prompt. You will need: Local account credentials."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"UniFi Protect connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/unifi-protect/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"UniFi Protect connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/unifi-protect/","description":"UniFi cameras, events and snapshots. Connect UniFi Protect to Muse with one setup prompt. You will need: Local account credentials. Replace \u003cmy-host> in the…"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"UniFi Protect connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/unifi-protect/"}]}]}</script>
 <style>:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f8fc;color:#12233a}
 @media(prefers-color-scheme:dark){body{background:#0e1622;color:#e8f0fa}a{color:#8fc1ff}.card,pre{background:#16233a!important;border-color:#2a3d5c!important}.muted{color:#a9bcd4!important}.btn.primary{background:#2f6fed;color:#fff}}
 main{max-width:760px;margin:0 auto;padding:20px 18px 56px}a{color:#175cd3}nav.crumbs{font-size:14px;margin-bottom:22px}.muted{color:#4c6178}
@@ -38,7 +38,7 @@ pre{background:#fff;border:1px solid #d8e4f2;border-radius:16px;padding:16px;whi
 <div class="actions"><a class="btn primary" href="https://muse.ai/chat?prompt=Create%20a%20custom%20connector%20named%20unifi-protect%20for%20UniFi%20Protect.%20Source%3A%20https%3A%2F%2Fhelp.ui.com%2Fhc%2Fen-us%2Farticles%2F360058113854.%20It%20should%20let%20you%20use%20UniFi%20cameras%2C%20events%20and%20snapshots.%20Connect%20to%20https%3A%2F%2F%3Cmy-host%3E%2Fproxy%2Fprotect%2Fapi%20using%20local%20account%20credentials%2C%20entered%20only%20through%20Muse's%20secure%20flow%2C%20never%20pasted%20in%20chat%2C%20and%20sent%20only%20to%20that%20service.%20Verify%20read-only%20first%20with%20a%20harmless%20call%20(account%2Fprofile%2Flist%20or%20a%20small%20search%20I%20name)%20and%20show%20me%20the%20result.%20After%20that%2C%20ask%20before%20any%20write%2C%20send%2C%20post%2C%20purchase%2C%20booking%2C%20delete%20or%20settings%20change%2C%20and%20confirm%20exact%20details%20first.%20If%20the%20API%20or%20terms%20have%20changed%2C%20say%20so%20plainly%20instead%20of%20guessing." target="_blank" rel="noopener">Open in Muse</a><button class="btn" id="copy" type="button">Copy setup prompt</button></div>
 <h2>What you need</h2>
 <div class="card"><dl>
-<dt>You’ll need</dt><dd>Local account credentials.</dd>
+<dt>You’ll need</dt><dd>Local account credentials. Replace &lt;my-host&gt; in the prompt with your own server address, for example unifi-protect.alex.ts.net (example), the address you use to reach it, usually its Tailscale name. It is not a username or password; enter any key or password only in Muse's secure form, never in chat.</dd>
 <dt>Permissions</dt><dd>Read-only</dd>
 <dt>Good to know</dt><dd>Read-only.</dd>
 <dt>Maturity</dt><dd>Community recipe, unverified</dd>

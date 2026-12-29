@@ -38,7 +38,7 @@ pre{background:#fff;border:1px solid #d8e4f2;border-radius:16px;padding:16px;whi
 <div class="actions"><a class="btn primary" href="https://muse.ai/chat?prompt=Build%20a%20custom%20connector%20named%20obs-studio%20for%20my%20OBS%20Studio.%20I%20have%20enabled%20the%20WebSocket%20server%20in%20OBS%20under%20Tools%2C%20WebSocket%20Server%20Settings%2C%20with%20authentication%20on%2C%20and%20my%20computer%20is%20reachable%20on%20my%20tailnet%20at%20%3Cmy-host%3E%20on%20port%204455.%20It%20speaks%20the%20obs-websocket%20v5%20protocol.%20Ask%20me%20for%20the%20server%20password%20through%20the%20secure%20credential%20flow%2C%20never%20in%20this%20chat.%20First%20verify%20read-only%20by%20listing%20my%20scenes%20and%20the%20current%20program%20scene.%20Do%20not%20switch%20scenes%2C%20change%20sources%2C%20or%20start%20or%20stop%20streaming%20or%20recording%20until%20I%20ask." target="_blank" rel="noopener">Open in Muse</a><button class="btn" id="copy" type="button">Copy setup prompt</button></div>
 <h2>What you need</h2>
 <div class="card"><dl>
-<dt>You’ll need</dt><dd>OBS with its WebSocket server on, and its password.</dd>
+<dt>You’ll need</dt><dd>OBS with its WebSocket server on, and its password. Replace &lt;my-host&gt; in the prompt with your own server address, for example alex-pc.alex.ts.net (example), the address you use to reach it, usually its Tailscale name. It is not a username or password; enter any key or password only in Muse's secure form, never in chat.</dd>
 <dt>Permissions</dt><dd>Read + write</dd>
 <dt>Good to know</dt><dd>It can go live. Nothing streams until you say so.</dd>
 <dt>Maturity</dt><dd>Community recipe, unverified</dd>

@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vaultwarden connector for Muse</title>
-<meta name="description" content="Look up logins in your own password vault. Connect Vaultwarden to Muse with one setup prompt. You will need: Vaultwarden reachable over your tailnet.">
+<meta name="description" content="Look up logins in your own password vault. Connect Vaultwarden to Muse with one setup prompt. You will need: Vaultwarden reachable over your tailnet.…">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://muse-custom-connectors.vercel.app/connectors/vaultwarden/">
 <meta property="og:title" content="Vaultwarden connector for Muse">
-<meta property="og:description" content="Look up logins in your own password vault. Connect Vaultwarden to Muse with one setup prompt. You will need: Vaultwarden reachable over your tailnet.">
+<meta property="og:description" content="Look up logins in your own password vault. Connect Vaultwarden to Muse with one setup prompt. You will need: Vaultwarden reachable over your tailnet.…">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://muse-custom-connectors.vercel.app/connectors/vaultwarden/">
 <meta property="og:site_name" content="Muse Custom Connectors">
 <meta property="og:image" content="https://muse-custom-connectors.vercel.app/apple-touch-icon.png">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Vaultwarden connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/vaultwarden/","description":"Look up logins in your own password vault. Connect Vaultwarden to Muse with one setup prompt. You will need: Vaultwarden reachable over your tailnet."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"Vaultwarden connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/vaultwarden/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Vaultwarden connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/vaultwarden/","description":"Look up logins in your own password vault. Connect Vaultwarden to Muse with one setup prompt. You will need: Vaultwarden reachable over your tailnet.…"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"Vaultwarden connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/vaultwarden/"}]}]}</script>
 <style>:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f8fc;color:#12233a}
 @media(prefers-color-scheme:dark){body{background:#0e1622;color:#e8f0fa}a{color:#8fc1ff}.card,pre{background:#16233a!important;border-color:#2a3d5c!important}.muted{color:#a9bcd4!important}.btn.primary{background:#2f6fed;color:#fff}}
 main{max-width:760px;margin:0 auto;padding:20px 18px 56px}a{color:#175cd3}nav.crumbs{font-size:14px;margin-bottom:22px}.muted{color:#4c6178}
@@ -38,7 +38,7 @@ pre{background:#fff;border:1px solid #d8e4f2;border-radius:16px;padding:16px;whi
 <div class="actions"><a class="btn primary" href="https://muse.ai/chat?prompt=Create%20a%20custom%20connector%20named%20vaultwarden%20for%20my%20Vaultwarden%20server%20at%20https%3A%2F%2F%3Cmy-host%3E%20over%20my%20tailnet.%20Ask%20for%20my%20vault%20credentials%20through%20Muse's%20secure%20flow%2C%20never%20in%20chat%2C%20and%20keep%20everything%20tailnet-only.%20Verify%20read-only%20first%3A%20count%20my%20items%20and%20list%20folder%20names%20without%20showing%20secrets.%20Then%20look%20up%20a%20login%20only%20when%20I%20name%20the%20site%2C%20show%20the%20username%2C%20and%20reveal%20the%20password%20only%20if%20I%20explicitly%20ask%20in%20that%20moment.%20Never%20create%2C%20edit%2C%20share%20or%20delete%20vault%20items%2C%20and%20never%20export%20the%20vault." target="_blank" rel="noopener">Open in Muse</a><button class="btn" id="copy" type="button">Copy setup prompt</button></div>
 <h2>What you need</h2>
 <div class="card"><dl>
-<dt>You’ll need</dt><dd>Vaultwarden reachable over your tailnet.</dd>
+<dt>You’ll need</dt><dd>Vaultwarden reachable over your tailnet. Replace &lt;my-host&gt; in the prompt with your own server address, for example vaultwarden.alex.ts.net (example), the address you use to reach it, usually its Tailscale name. It is not a username or password; enter any key or password only in Muse's secure form, never in chat.</dd>
 <dt>Permissions</dt><dd>Read-only</dd>
 <dt>Good to know</dt><dd>Read-only. Passwords shown only when you ask.</dd>
 <dt>Maturity</dt><dd>Community recipe, unverified</dd>

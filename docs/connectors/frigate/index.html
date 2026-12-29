@@ -38,7 +38,7 @@ pre{background:#fff;border:1px solid #d8e4f2;border-radius:16px;padding:16px;whi
 <div class="actions"><a class="btn primary" href="https://muse.ai/chat?prompt=Create%20a%20custom%20connector%20named%20frigate%20for%20my%20Frigate%20server%20at%20https%3A%2F%2F%3Cmy-host%3E%20over%20my%20tailnet.%20Ask%20for%20my%20Frigate%20credentials%20through%20Muse's%20secure%20flow%2C%20never%20in%20chat%2C%20and%20keep%20it%20tailnet-only.%20Verify%20read-only%20first%3A%20list%20cameras%20and%20show%20the%20latest%20events%20with%20labels%20and%20times.%20Then%20answer%20questions%20like%20who%20was%20at%20the%20door%20and%20fetch%20event%20snapshots%20when%20I%20ask.%20No%20config%20changes%2C%20no%20deleting%20recordings%20or%20events%2C%20and%20treat%20footage%20as%20private." target="_blank" rel="noopener">Open in Muse</a><button class="btn" id="copy" type="button">Copy setup prompt</button></div>
 <h2>What you need</h2>
 <div class="card"><dl>
-<dt>You’ll need</dt><dd>Frigate running at home, reachable over your tailnet.</dd>
+<dt>You’ll need</dt><dd>Frigate running at home, reachable over your tailnet. Replace &lt;my-host&gt; in the prompt with your own server address, for example frigate.alex.ts.net (example), the address you use to reach it, usually its Tailscale name. It is not a username or password; enter any key or password only in Muse's secure form, never in chat.</dd>
 <dt>Permissions</dt><dd>Read-only</dd>
 <dt>Good to know</dt><dd>Read-only first. Footage stays on your server.</dd>
 <dt>Maturity</dt><dd>Community recipe, unverified</dd>

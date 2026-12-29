@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Garmin connector for Muse</title>
-<meta name="description" content="Ask about your sleep, heart rate and training. Connect Garmin to Muse with one setup prompt. You will need: Your own copy running on a free Cloudflare…">
+<meta name="description" content="Ask about your sleep, heart rate and training. Connect Garmin to Muse with one setup prompt. You will need: Deploy your own copy first (free Cloudflare…">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://muse-custom-connectors.vercel.app/connectors/garmin/">
 <meta property="og:title" content="Garmin connector for Muse">
-<meta property="og:description" content="Ask about your sleep, heart rate and training. Connect Garmin to Muse with one setup prompt. You will need: Your own copy running on a free Cloudflare…">
+<meta property="og:description" content="Ask about your sleep, heart rate and training. Connect Garmin to Muse with one setup prompt. You will need: Deploy your own copy first (free Cloudflare…">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://muse-custom-connectors.vercel.app/connectors/garmin/">
 <meta property="og:site_name" content="Muse Custom Connectors">
 <meta property="og:image" content="https://muse-custom-connectors.vercel.app/logos/garmin.svg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Garmin connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/garmin/","description":"Ask about your sleep, heart rate and training. Connect Garmin to Muse with one setup prompt. You will need: Your own copy running on a free Cloudflare…"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"Garmin connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/garmin/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Garmin connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/garmin/","description":"Ask about your sleep, heart rate and training. Connect Garmin to Muse with one setup prompt. You will need: Deploy your own copy first (free Cloudflare…"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"Garmin connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/garmin/"}]}]}</script>
 <style>:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f8fc;color:#12233a}
 @media(prefers-color-scheme:dark){body{background:#0e1622;color:#e8f0fa}a{color:#8fc1ff}.card,pre{background:#16233a!important;border-color:#2a3d5c!important}.muted{color:#a9bcd4!important}.btn.primary{background:#2f6fed;color:#fff}}
 main{max-width:760px;margin:0 auto;padding:20px 18px 56px}a{color:#175cd3}nav.crumbs{font-size:14px;margin-bottom:22px}.muted{color:#4c6178}
@@ -38,9 +38,9 @@ pre{background:#fff;border:1px solid #d8e4f2;border-radius:16px;padding:16px;whi
 <div class="actions"><a class="btn primary" href="https://muse.ai/chat?prompt=Install%20garmin-mcp-app%20as%20a%20custom%20connector%20named%20garmin.%20I%20have%20already%20deployed%20my%20own%20copy%20from%20https%3A%2F%2Fgithub.com%2Fchenhunghan%2Fgarmin-mcp-app%20and%20my%20Worker%20is%20https%3A%2F%2Fgarmin-mcp-app.%3Cyou%3E.workers.dev.%20The%20MCP%20endpoint%20is%20that%20address%20plus%20%2Fmcp%2C%20over%20streamable%20HTTP%2C%20with%20OAuth%20sign-in%20and%20dynamic%20client%20registration.%20Setup%20notes%20from%20the%20author%3A%20https%3A%2F%2Fraw.githubusercontent.com%2Fchenhunghan%2Fgarmin-mcp-app%2Fmain%2Fdocs%2Fmuse.md.%20Send%20me%20the%20secure%20sign-in%20link%3B%20never%20ask%20for%20my%20Garmin%20password%20or%20passphrase%20in%20this%20chat.%20Then%20show%20me%20today's%20briefing.%20Do%20not%20create%20or%20change%20workouts%20until%20I%20ask." target="_blank" rel="noopener">Open in Muse</a><button class="btn" id="copy" type="button">Copy setup prompt</button></div>
 <h2>What you need</h2>
 <div class="card"><dl>
-<dt>You’ll need</dt><dd>Your own copy running on a free Cloudflare account.</dd>
+<dt>You’ll need</dt><dd>Deploy your own copy first (free Cloudflare account, from the garmin-mcp-app repo) and invent an OWNER_PASSPHRASE when asked. Cloudflare then gives you a URL like https://garmin-mcp-app.alex.workers.dev (example). Replace &lt;you&gt; in the prompt with your own subdomain, the part where 'alex' is. Find yours in Cloudflare dashboard, Workers &amp; Pages, garmin-mcp-app. &lt;you&gt; is not your Garmin username or password.</dd>
 <dt>Permissions</dt><dd>Read-only</dd>
-<dt>Good to know</dt><dd>Unofficial, not made by Garmin. Your data stays in your own account.</dd>
+<dt>Good to know</dt><dd>Unofficial, not made by Garmin. Your data stays in your own account. Enter your passphrase and Garmin login only on the secure page Muse sends, never in chat.</dd>
 <dt>Maturity</dt><dd>Official project guide</dd>
 </dl></div>
 <h2>Setup prompt</h2>
