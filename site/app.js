@@ -1,5 +1,4 @@
 (() => {
-  const data = JSON.parse(document.getElementById('data').textContent);
   // A logo that fails to load becomes a full letter tile, same as connectors without one.
   document.addEventListener('error', e => {
     const img = e.target;
@@ -9,12 +8,8 @@
     tile.textContent = img.dataset.letter;
   }, true);
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-  const dialog = $('dialog'), input = $('.search input');
-  const open = $('[data-act=open]'), copy = $('[data-act=copy]'), share = $('[data-act=share]'), fail = $('.fail'), title = $('#sheet-title');
-  const source = $('.source'), swap = $('.swap'), prompt = $('.sheet .text');
+  const input = $('.search input');
   const label = (button, text) => { button.querySelector('span[dir]').textContent = text; };
-  const blocked = what => { fail.textContent = `Your browser blocked copying. ${what}`; fail.hidden = false; };
-  const PROMPT_HELP = 'Select the setup prompt below and copy it.';
   // Confirm on the button without changing its width, so the buttons never move under a finger.
   const done = button => { button.style.width = `${button.offsetWidth}px`; button.style.flex = 'none'; button.style.minWidth = 0; label(button, 'Copied'); };
   const undone = (button, text) => { button.removeAttribute('style'); label(button, text); };
@@ -22,105 +17,30 @@
   // The Android app fills in the prompt from the link. The iPhone app ignores it, so there people paste.
   const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
   const phone = apple || /Android/.test(navigator.userAgent);
-  const paste = $('.paste');
 
-  // The list. A wide screen shows the chosen app beside it; a narrow one opens the app over the page.
-  const wide = matchMedia('(min-width: 861px)'), still = matchMedia('(prefers-reduced-motion: reduce)');
+  // The list. Every row is a plain link to that connector's full page.
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
   const list = $('.list'), rows = [...list.children], byId = new Map(rows.map(r => [r.dataset.id, r]));
   const parts = row => row.querySelectorAll('a > span'), nameOf = row => row.querySelector('.name').textContent, lineOf = row => parts(row)[1].textContent;
-  const info = id => {
-    const row = byId.get(id);
-    if (!row) return null;
-    if (Object.hasOwn(data, id)) return {...data[id], id};
-    return {id, official: true, title: nameOf(row), does: lineOf(row), ask: '', prompt: `Connect my ${nameOf(row)} account`};
-  };
-  const pathOf = id => `/connectors/${encodeURIComponent(id)}/`;
-  const fromPath = () => { const m = location.pathname.match(/^\/connectors\/([^/]+)\/?$/); try { return m ? info(decodeURIComponent(m[1])) : null; } catch { return null; } };
-  // Old links used /#immich. Move them to the path form, once, without adding a history entry.
-  if (location.hash.length > 1) { try { const old = info(decodeURIComponent(location.hash.slice(1))); if (old) history.replaceState(null, '', pathOf(old.id)); } catch {} }
-  const over = () => dialog.matches(':modal');
-  let current, pushed = false;
-
-  const fill = c => {
-    current = c;
-    title.textContent = c.title;
-    dialog.querySelectorAll('[data-f]').forEach(n => { n.textContent = c[n.dataset.f] ?? ''; });
-    const from = byId.get(c.id).querySelector('.tile'), tile = $('.sheet .tile');
-    tile.style.background = from.style.background; tile.replaceChildren(...[...from.childNodes].map(n => n.cloneNode(true)));
-    tile.querySelector('img')?.removeAttribute('loading');
-    $('.try-asking').hidden = !c.ask;
-    $('.sheet .official').hidden = $('.ready').hidden = !c.official; $('.setup').hidden = c.official;
-    label(open, !c.prompt ? 'Read the source' : apple ? 'Copy and open Muse' : c.official ? 'Connect in Muse' : 'Open in Muse');
-    open.href = c.prompt ? `https://muse.ai/${phone ? 'chat' : ''}?prompt=${encodeURIComponent(c.prompt)}` : c.source;
-    if (phone && c.prompt) open.removeAttribute('target'); else open.target = '_blank';
-    const what = c.official ? 'a short message' : 'the prompt';
-    paste.textContent = apple ? `This copies ${what} and opens Muse. Then paste it into the chat.` : `${c.official ? 'Connect' : 'Open'} in Muse also copies ${what}. If the chat is empty, paste it in.`;
-    paste.hidden = !phone || !c.prompt;
-    undone(copy, 'Copy prompt'); undone(share, 'Share');
-    copy.hidden = c.official || !c.prompt; $('.prompt').hidden = !c.prompt;
-    swap.hidden = !/<[^>]+>/.test(c.prompt);
-    fail.hidden = true;
-    source.hidden = !c.prompt || !c.source; source.firstElementChild.href = c.source || '#';
-    const full = $('.fullpage'); full.hidden = false; full.firstElementChild.href = pathOf(c.id);
-    rows.forEach(r => { const on = r.dataset.id === c.id; r.classList.toggle('chosen', on); const a = r.querySelector('a'); if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-    dialog.querySelectorAll('*').forEach(n => { if (n.scrollTop) n.scrollTop = 0; });
-  };
-  // Bring the chosen row into view, for a link that points at one app.
-  const reveal = id => {
-    const row = byId.get(id).getBoundingClientRect();
-    if (row.top < $('.search').offsetHeight || row.bottom > $('footer').getBoundingClientRect().top) scrollTo({top: scrollY + row.top - innerHeight * .4, behavior: 'instant'});
-  };
-
-  // The address holds the open connector, so each one can be linked to. On a narrow screen Back closes it.
-  const sync = () => {
-    const c = fromPath();
-    if (wide.matches) {
-      if (over()) dialog.close();
-      dialog.open = true; dialog.setAttribute('role', 'region');
-      fill(c ?? current ?? info(rows.find(r => Object.hasOwn(data, r.dataset.id)).dataset.id));
-      if (c) reveal(c.id);
-      return;
-    }
-    dialog.removeAttribute('role');
-    if (!over()) dialog.open = false;
-    if (!c) { pushed = false; if (over()) dialog.close(); return; }
-    fill(c);
-    if (!over()) dialog.showModal();
-    title.focus({preventScroll: true});
-  };
-  let place = null;
-  const show = (id, how = {}) => {
-    if (!wide.matches) { pushed = true; place = scrollY; history.pushState(null, '', pathOf(id)); sync(); return; }
-    const from = byId.get(id).querySelector('.tile').getBoundingClientRect();
-    history.replaceState(null, '', pathOf(id));
-    fill(info(id));
-    if (how.keyboard) title.focus({preventScroll: true});
-    // The logo travels from the list to its place beside it.
-    const tile = $('.sheet .tile'), to = tile.getBoundingClientRect();
-    if (!still.matches && !how.keyboard) tile.animate([{transform: `translate(${from.x - to.x}px, ${from.y - to.y}px) scale(${from.width / to.width})`, transformOrigin: '0 0'}, {transform: 'none', transformOrigin: '0 0'}], {duration: 410, easing: 'cubic-bezier(.24, 1, .4, 1)'});
-  };
-
-  // Back closes the sheet on a narrow screen; return to where the visitor was.
-  addEventListener('popstate', () => {
-    sync();
-    if (!over() && place !== null) {
-      const top = place; place = null;
-      const stay = () => scrollTo({top, behavior: 'instant'});
-      stay(); requestAnimationFrame(stay);
-    }
-  });
-  wide.addEventListener('change', sync);
-  dialog.addEventListener('close', () => {
-    if (wide.matches || !fromPath()) return;
-    if (pushed) history.back(); else history.replaceState(null, '', '/');
-  });
-  $('.close button').addEventListener('click', () => dialog.close());
-  // The whole row opens its connector, not just the words in it.
-  list.addEventListener('click', e => {
-    const row = e.target.closest('li');
-    if (!row || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    e.preventDefault(); show(row.dataset.id, {keyboard: e.detail === 0});
-  });
+  // Old links used /#immich. Send them to the full page, without adding a history entry.
+  if (location.hash.length > 1) {
+    try { const old = decodeURIComponent(location.hash.slice(1)); if (byId.has(old)) { location.replace(`/connectors/${encodeURIComponent(old)}/`); return; } } catch {}
+  }
+  // Browsing state (search, expanded list, scroll) survives a trip to a connector page and back,
+  // but a fresh visit starts clean. Back/forward navigation and the page's back link both count as returning.
+  const returning = performance.getEntriesByType('navigation')[0]?.type === 'back_forward'
+    || (() => { try { const f = sessionStorage.getItem('mcc-return'); sessionStorage.removeItem('mcc-return'); return !!f; } catch { return false; } })();
+  let saved = null;
+  try {
+    if (returning) saved = JSON.parse(sessionStorage.getItem('mcc-browse') || 'null');
+    else sessionStorage.removeItem('mcc-browse');
+  } catch {}
+  const saveState = () => { try { sessionStorage.setItem('mcc-browse', JSON.stringify({q: input.value, expanded, y: scrollY})); } catch {} };
+  if (saved) { input.value = saved.q || ''; expanded = !!saved.expanded; }
+  let ticking = false;
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; saveState(); }); } }, {passive: true});
+  addEventListener('pagehide', saveState);
+  list.addEventListener('click', saveState);
   list.addEventListener('keydown', e => {
     const step = {ArrowDown: 'nextElementSibling', ArrowUp: 'previousElementSibling'}[e.key];
     if (!step) return;
@@ -128,34 +48,6 @@
     while (row && !row.offsetHeight) row = row[step];
     e.preventDefault(); row?.querySelector('a').focus();
   });
-  // Copy before the app takes over. This way finishes at once; the newer way can be cut off by the switch, so it is the backup.
-  const copyNow = (text, from) => {
-    const put = e => { e.preventDefault(); e.clipboardData.setData('text/plain', text); };
-    const chosen = getSelection();
-    let ok = false;
-    chosen.selectAllChildren(from);
-    document.addEventListener('copy', put);
-    try { ok = document.execCommand('copy'); } catch {}
-    document.removeEventListener('copy', put);
-    chosen.removeAllRanges();
-    if (!ok) navigator.clipboard?.writeText(text).catch(() => { blocked(PROMPT_HELP); });
-  };
-  open.addEventListener('click', () => { if (phone && current.prompt) copyNow(current.prompt, title); });
-  copy.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(current.prompt); done(copy); }
-    catch { blocked(PROMPT_HELP); }
-  });
-  // Share the direct link to this connector. Phones get the share sheet; elsewhere the link is copied.
-  share.addEventListener('click', async () => {
-    const url = `${location.origin}/connectors/${encodeURIComponent(current.id)}/`;
-    if (navigator.share) {
-      try { await navigator.share({title: `${current.title} for Muse`, text: current.does, url}); return; }
-      catch (e) { if (e.name === 'AbortError') return; }
-    }
-    try { await navigator.clipboard.writeText(url); done(share); }
-    catch { blocked('Copy the link from your browser’s address bar instead.'); }
-  });
-
   // The master prompt asks Muse to pick connectors. It is too long for a link, so it is copied, then the page offers to open Muse.
   const master = $('[data-act=master]'), masterNote = $('.master-note'), masterText = $('.master .text');
   if (phone) { const a = masterNote.querySelector('a'); a.href = 'https://muse.ai/chat'; a.removeAttribute('target'); }
@@ -222,9 +114,8 @@
 
   $('.search').hidden = false;
   const none = $('.none'), found = $('.found'), tries = $('.tries');
-  let expanded = false, hits = rows, last = '';
   const filter = () => {
-    const text = input.value.trim(), r = search(text), split = $('.split');
+    const text = input.value.trim(), r = search(text), split = $('.browse');
     hits = r.hits;
     const shown = new Set(hits);
     rows.forEach(row => { row.hidden = !shown.has(row); });
@@ -235,14 +126,13 @@
     mark(hits, r.words);
     if (text !== last && split.getBoundingClientRect().top < 0) scrollTo({top: scrollY + split.getBoundingClientRect().top, behavior: 'instant'});
     last = text;
-    if (!wide.matches || !current) return;
-    if (text && hits.length && !shown.has(byId.get(current.id))) fill(info(hits[0].dataset.id));
+    saveState();
   };
-  $('.all button').addEventListener('click', () => { expanded = true; filter(); rows[30].querySelector('a').focus({preventScroll: true}); });
+  $('.all button').addEventListener('click', () => { expanded = true; filter(); saveState(); rows[30].querySelector('a').focus({preventScroll: true}); });
   input.addEventListener('input', filter);
   input.addEventListener('keydown', e => {
     if (e.key === 'ArrowDown' && hits.length) { e.preventDefault(); hits[0].querySelector('a').focus(); }
-    if (e.key === 'Enter' && input.value.trim() && hits.length) { if (!wide.matches) input.blur(); show(hits[0].dataset.id); }
+    if (e.key === 'Enter' && input.value.trim() && hits.length) { saveState(); location.href = hits[0].querySelector('a').href; }
   });
   tries.addEventListener('click', e => { if (e.target.tagName === 'BUTTON') { input.value = e.target.textContent; filter(); } });
   found.querySelector('button').addEventListener('click', () => { input.value = ''; filter(); input.focus({preventScroll: true}); });
@@ -338,15 +228,15 @@
   });
   const watch = () => {
     paintPause();
-    const on = !paused && seen && !still.matches && !document.hidden && !over();
+    const on = !paused && seen && !still.matches && !document.hidden;
     if (on !== playing) { if (on) play(now); else settle(now); }
   };
   examples.forEach((b, i) => b.addEventListener('click', () => { if (still.matches) return settle(i); paused = false; paintPause(); play(i); }));
   pauses.forEach(b => b.addEventListener('click', () => { paused = !paused; watch(); }));
   document.addEventListener('visibilitychange', watch);
   still.addEventListener('change', watch);
-  dialog.addEventListener('close', watch); dialog.addEventListener('toggle', watch);
   new IntersectionObserver(([e]) => { seen = e.isIntersecting; watch(); }).observe(hero);
 
-  filter(); paint(); sync(); watch();
+  filter(); paint(); watch();
+  if (saved?.y) { const y = saved.y; scrollTo({top: y, behavior: 'instant'}); requestAnimationFrame(() => scrollTo({top: y, behavior: 'instant'})); }
 })();
