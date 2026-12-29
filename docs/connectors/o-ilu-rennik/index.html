@@ -18,7 +18,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Ilu Rennik connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/o-ilu-rennik/","description":"Keep the facts that run your life in one vault: policies, renewals, doctors and documents. Ilu Rennik is an official Muse connector. Connect it in Muse…"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"Ilu Rennik connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/o-ilu-rennik/"}]}]}</script>
 <style>:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f8fc;color:#12233a}
 @media(prefers-color-scheme:dark){body{background:#0e1622;color:#e8f0fa}a{color:#8fc1ff}.card,pre{background:#16233a!important;border-color:#2a3d5c!important}.muted{color:#a9bcd4!important}.btn.primary{background:#2f6fed;color:#fff}}
-main{max-width:760px;margin:0 auto;padding:20px 18px 56px}a{color:#175cd3}nav.crumbs{font-size:14px;margin-bottom:22px}.muted{color:#4c6178}
+main{max-width:760px;margin:0 auto;padding:20px 18px 56px}a{color:#175cd3}.back{display:inline-flex;align-items:center;min-height:44px;font-weight:650;text-decoration:none;margin-bottom:14px}.back:hover{text-decoration:underline}.muted{color:#4c6178}
 .head{display:flex;gap:16px;align-items:center}.tile{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:28px;font-weight:700;flex:none;overflow:hidden}
 .tile img{width:80%;height:80%;object-fit:contain}h1{font-size:30px;line-height:1.2;margin:0}h2{font-size:20px;margin:30px 0 10px}
 .pill{display:inline-block;border:1px solid #b9cbe0;border-radius:999px;padding:2px 10px;font-size:13px;margin:4px 6px 0 0}
@@ -30,12 +30,12 @@ pre{background:#fff;border:1px solid #d8e4f2;border-radius:16px;padding:16px;whi
 </head>
 <body>
 <main>
-<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Muse Custom Connectors</a> › <a href="../../#connectors">Connectors</a> › Ilu Rennik</nav>
+<a class="back" id="back" href="../../">← All connectors</a>
 <div class="head"><span class="tile" style="background:#dfe8ff">I</span>
 <div><h1>Ilu Rennik connector for Muse</h1><span class="pill">Official</span></div></div>
 <p>Keep the facts that run your life in one vault: policies, renewals, doctors and documents.</p>
 
-<div class="actions"><a class="btn primary" href="https://muse.ai/chat?prompt=Connect%20my%20Ilu%20Rennik%20account" target="_blank" rel="noopener">Connect in Muse</a></div>
+<div class="actions"><a class="btn primary" href="https://muse.ai/chat?prompt=Connect%20my%20Ilu%20Rennik%20account" target="_blank" rel="noopener">Connect in Muse</a><button class="btn" id="share" type="button">Share</button></div>
 <h2>How to connect Ilu Rennik</h2>
 <div class="card"><dl>
 <dt>Where</dt><dd>Muse already supports Ilu Rennik, so there is no setup prompt to send. Connect it in Muse under Settings, then Connectors, and search for Ilu Rennik.</dd>
@@ -51,6 +51,6 @@ pre{background:#fff;border:1px solid #d8e4f2;border-radius:16px;padding:16px;whi
 <ul class="related"><li><a href="../o-imap-email/">IMAP Email connector for Muse</a>: IMAP Email reads, sends and organizes mail for providers that expose IMAP and SMTP with an app password, including iCloud Mail.</li><li><a href="../o-inkmotion/">InkMotion connector for Muse</a>: Prepare and render videos from documents, inspect renders, edit scenes and check remaining balance.</li><li><a href="../o-inkspired/">Inkspired connector for Muse</a>: Connect Muse to your Inkspired account to get AI help across your entire writing workflow.</li><li><a href="../o-instacart/">Instacart connector for Muse</a>: Instacart searches groceries and manages your cart at a chosen store through Instacart's official service.</li><li><a href="../o-instagram/">Instagram connector for Muse</a>: Work with your Instagram account. Direct messages use a separate connector.</li><li><a href="../o-instagram-messages/">Instagram Messages connector for Muse</a>: Read and send Instagram direct messages, and manage message requests.</li></ul>
 <footer class="muted">Part of <a href="../../">Muse Custom Connectors</a>, a community catalog. Not affiliated with Meta or Ilu Rennik. Availability varies by country and account.</footer>
 </main>
-<script>document.getElementById('copy')?.addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='Copied'}catch{e.target.textContent='Select the prompt and copy it'}})</script>
+<script>document.getElementById('back').addEventListener('click',()=>{try{sessionStorage.setItem('mcc-return','1')}catch{}});document.getElementById('copy')?.addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='Copied'}catch{e.target.textContent='Select the prompt and copy it'}});document.getElementById('share').addEventListener('click',async e=>{const url=location.href;if(navigator.share){try{await navigator.share({title:document.title,url});return}catch(err){if(err.name==='AbortError')return}}try{await navigator.clipboard.writeText(url);e.target.textContent='Link copied'}catch{e.target.textContent='Copy the link from the address bar'}})</script>
 </body>
 </html>

@@ -166,7 +166,6 @@ for (const {slug} of themes.slice(1)) {
 
 /* ---- Write ---- */
 
-const data = JSON.stringify(Object.fromEntries(Object.entries(connectors).map(([id, {title, ask, does, need, note, scope, prompt, source}]) => [id, {title, ask, does, need, note, scope, prompt, source}]))).replaceAll('<', '\\u003c');
 const js = s => s.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).join('\n');
 // Structured data and crawl files, so search engines can index the catalog.
 const jsonld = JSON.stringify({'@context': 'https://schema.org', '@graph': [
@@ -175,7 +174,7 @@ const jsonld = JSON.stringify({'@context': 'https://schema.org', '@graph': [
   {'@type': 'ItemList', name: 'Muse custom connectors', numberOfItems: all.length,
     itemListElement: all.map(([id, c], i) => ({'@type': 'ListItem', position: i + 1, name: `${c.title} connector for Muse`, url: `${HOME}/connectors/${id}/`}))},
 ]}).replaceAll('<', '\\u003c');
-const page = Object.entries({css, app, data, jsonld, early: js(read(SITE, 'early.js')), js: js(appJs)})
+const page = Object.entries({css, app, jsonld, early: js(read(SITE, 'early.js')), js: js(appJs)})
   .reduce((html, [key, value]) => html.replace(`{{${key}}}`, () => value), read(SITE, 'shell.html'));
 fs.writeFileSync(path.join(DOCS, 'index.html'), page);
 fs.writeFileSync(path.join(DOCS, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${HOME}/sitemap.xml\n# llms.txt: ${HOME}/llms.txt\n`);
@@ -258,7 +257,7 @@ const linkify = s => esc(s).replace(/https?:\/\/[^\s,]+/g, u => `<a href="${u}" 
 const clip = (s, n) => s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, '')}…`;
 const pageCss = `:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f8fc;color:#12233a}
 @media(prefers-color-scheme:dark){body{background:#0e1622;color:#e8f0fa}a{color:#8fc1ff}.card,pre{background:#16233a!important;border-color:#2a3d5c!important}.muted{color:#a9bcd4!important}.btn.primary{background:#2f6fed;color:#fff}}
-main{max-width:760px;margin:0 auto;padding:20px 18px 56px}a{color:#175cd3}nav.crumbs{font-size:14px;margin-bottom:22px}.muted{color:#4c6178}
+main{max-width:760px;margin:0 auto;padding:20px 18px 56px}a{color:#175cd3}.back{display:inline-flex;align-items:center;min-height:44px;font-weight:650;text-decoration:none;margin-bottom:14px}.back:hover{text-decoration:underline}.muted{color:#4c6178}
 .head{display:flex;gap:16px;align-items:center}.tile{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-size:28px;font-weight:700;flex:none;overflow:hidden}
 .tile img{width:80%;height:80%;object-fit:contain}h1{font-size:30px;line-height:1.2;margin:0}h2{font-size:20px;margin:30px 0 10px}
 .pill{display:inline-block;border:1px solid #b9cbe0;border-radius:999px;padding:2px 10px;font-size:13px;margin:4px 6px 0 0}
@@ -306,12 +305,12 @@ for (const [id, c] of entries) {
 </head>
 <body>
 <main>
-<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Muse Custom Connectors</a> › <a href="../../#connectors">Connectors</a> › ${esc(c.title)}</nav>
+<a class="back" id="back" href="../../">← All connectors</a>
 <div class="head"><span class="tile" style="background:${esc(c.tile)}">${c.logo ? `<img src="../../${esc(c.logo)}" alt="">` : esc(c.title[0])}</span>
 <div><h1>${esc(c.title)} connector for Muse</h1>${c.official ? '<span class="pill">Official</span>' : `<span class="pill">${esc(c.category)}</span>`}${c.scope ? `<span class="pill">${esc(c.scope)}</span>` : ''}</div></div>
 <p>${esc(c.official ? c.does : c.summary)}</p>
 ${c.ask ? `<p class="muted">Then you can ask Muse: “${esc(c.ask)}”</p>` : ''}
-<div class="actions">${open ? `<a class="btn primary" href="${esc(open)}" target="_blank" rel="noopener">${c.official ? 'Connect in Muse' : c.prompt ? 'Open in Muse' : 'Read the source'}</a>` : ''}${c.prompt ? '<button class="btn" id="copy" type="button">Copy setup prompt</button>' : ''}</div>
+<div class="actions">${open ? `<a class="btn primary" href="${esc(open)}" target="_blank" rel="noopener">${c.official ? 'Connect in Muse' : c.prompt ? 'Open in Muse' : 'Read the source'}</a>` : ''}${c.prompt ? '<button class="btn" id="copy" type="button">Copy setup prompt</button>' : ''}<button class="btn" id="share" type="button">Share</button></div>
 ${c.official ? `<h2>How to connect ${esc(c.title)}</h2>
 <div class="card"><dl>
 <dt>Where</dt><dd>Muse already supports ${esc(c.title)}, so there is no setup prompt to send. Connect it in Muse under Settings, then Connectors, and search for ${esc(c.title)}.</dd>
@@ -336,7 +335,7 @@ ${c.attribution ? `<p class="muted">Found via: ${linkify(c.attribution)}</p>` : 
 <ul class="related">${related.map(([oid, o]) => `<li><a href="../${oid}/">${esc(o.title)} connector for Muse</a>: ${esc(o.does)}</li>`).join('')}</ul>
 <footer class="muted">Part of <a href="../../">Muse Custom Connectors</a>, a community catalog. Not affiliated with Meta or ${esc(c.title)}. ${c.official ? 'Availability varies by country and account.' : 'Meta doesn’t review custom connectors, so check each one before installing.'}</footer>
 </main>
-<script>document.getElementById('copy')?.addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='Copied'}catch{e.target.textContent='Select the prompt and copy it'}})</script>
+<script>document.getElementById('back').addEventListener('click',()=>{try{sessionStorage.setItem('mcc-return','1')}catch{}});document.getElementById('copy')?.addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='Copied'}catch{e.target.textContent='Select the prompt and copy it'}});document.getElementById('share').addEventListener('click',async e=>{const url=location.href;if(navigator.share){try{await navigator.share({title:document.title,url});return}catch(err){if(err.name==='AbortError')return}}try{await navigator.clipboard.writeText(url);e.target.textContent='Link copied'}catch{e.target.textContent='Copy the link from the address bar'}})</script>
 </body>
 </html>
 `;
