@@ -48,7 +48,7 @@ const connectors = Object.fromEntries(json(DOCS, 'catalog.json').connectors.map(
   }];
 }));
 const official = Object.fromEntries(officialList.connectors.map(c => [`o-${c.name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '')}`, {
-  title: c.name, does: c.does, official: true, category: c.category, keys: 'official', logo: c.logo, size: '80%',
+  title: c.name, does: c.does, official: true, category: c.category, keys: 'official', logo: c.logo && !c.logo.startsWith('http') ? `/${c.logo}` : c.logo, size: '80%',
   tile: c.tile ?? (c.logo ? '#fff' : tint(c.name)),
 }]));
 // Everyday words that should find an app, such as "fitness" for Garmin. A name that is no longer listed is skipped.
@@ -68,6 +68,7 @@ const near = {};
 }
 // One list, A to Z. Symbols at the start of a name don't count.
 const order = c => c.title.normalize('NFD').replace(/^[^\p{L}\p{N}]+/u, '').toLowerCase();
+for (const c of [...Object.values(connectors), ...Object.values(official)]) if (c.logo && !c.logo.startsWith('http') && !fs.existsSync(path.join(SITE, 'static', c.logo))) throw new Error(`${c.title}: ${c.logo} does not exist.`);
 const sorted = apps => Object.entries(apps).sort(([, a], [, b]) => order(a) < order(b) ? -1 : 1);
 const all = sorted({...connectors, ...official});
 if (all.length !== Object.keys(connectors).length + officialList.connectors.length) throw new Error('Two apps share the same address.');
