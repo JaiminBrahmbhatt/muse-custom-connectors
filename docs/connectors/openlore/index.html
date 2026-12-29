@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OpenLore connector for Muse</title>
-<meta name="description" content="Search your team’s knowledge base. Connect OpenLore to Muse with one setup prompt. You will need: Your server address and a read-only token.">
+<meta name="description" content="Search your team’s knowledge base. Connect OpenLore to Muse with one setup prompt. You will need: Your server address and a read-only token. Replace…">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://muse-custom-connectors.vercel.app/connectors/openlore/">
 <meta property="og:title" content="OpenLore connector for Muse">
-<meta property="og:description" content="Search your team’s knowledge base. Connect OpenLore to Muse with one setup prompt. You will need: Your server address and a read-only token.">
+<meta property="og:description" content="Search your team’s knowledge base. Connect OpenLore to Muse with one setup prompt. You will need: Your server address and a read-only token. Replace…">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://muse-custom-connectors.vercel.app/connectors/openlore/">
 <meta property="og:site_name" content="Muse Custom Connectors">
 <meta property="og:image" content="https://muse-custom-connectors.vercel.app/logos/openlore.svg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"OpenLore connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/openlore/","description":"Search your team’s knowledge base. Connect OpenLore to Muse with one setup prompt. You will need: Your server address and a read-only token."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"OpenLore connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/openlore/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"OpenLore connector for Muse","url":"https://muse-custom-connectors.vercel.app/connectors/openlore/","description":"Search your team’s knowledge base. Connect OpenLore to Muse with one setup prompt. You will need: Your server address and a read-only token. Replace…"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Muse Custom Connectors","item":"https://muse-custom-connectors.vercel.app/"},{"@type":"ListItem","position":2,"name":"OpenLore connector for Muse","item":"https://muse-custom-connectors.vercel.app/connectors/openlore/"}]}]}</script>
 <style>:root{color-scheme:light dark}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f8fc;color:#12233a}
 @media(prefers-color-scheme:dark){body{background:#0e1622;color:#e8f0fa}a{color:#8fc1ff}.card,pre{background:#16233a!important;border-color:#2a3d5c!important}.muted{color:#a9bcd4!important}.btn.primary{background:#2f6fed;color:#fff}}
 main{max-width:760px;margin:0 auto;padding:20px 18px 56px}a{color:#175cd3}nav.crumbs{font-size:14px;margin-bottom:22px}.muted{color:#4c6178}
@@ -38,7 +38,7 @@ pre{background:#fff;border:1px solid #d8e4f2;border-radius:16px;padding:16px;whi
 <div class="actions"><a class="btn primary" href="https://muse.ai/chat?prompt=Build%20a%20custom%20connector%20to%20OpenLore%2C%20our%20team's%20knowledge%20server.%20It%20is%20a%20remote%20MCP%20server%20over%20Streamable%20HTTP%20at%20https%3A%2F%2F%3Cmy-host%3E%2Fmcp.%20Every%20request%20needs%20an%20Authorization%3A%20Bearer%20token%20header%3B%20ask%20me%20for%20the%20token%20through%20the%20secure%20credential%20flow%2C%20not%20in%20this%20chat.%20The%20server%20exposes%20two%20tools%2C%20shell%20and%20list_commands%3B%20shell%20runs%20a%20read-only%20command%20against%20a%20virtual%20filesystem%20of%20Markdown.%20Connect%20to%20it%2C%20call%20list_commands%2C%20then%20run%20tree%20and%20a%20grep%20through%20shell%2C%20show%20me%20the%20output%2C%20and%20save%20the%20integration%20as%20a%20reusable%20skill%20called%20openlore." target="_blank" rel="noopener">Open in Muse</a><button class="btn" id="copy" type="button">Copy setup prompt</button></div>
 <h2>What you need</h2>
 <div class="card"><dl>
-<dt>You’ll need</dt><dd>Your server address and a read-only token.</dd>
+<dt>You’ll need</dt><dd>Your server address and a read-only token. Replace &lt;my-host&gt; in the prompt with your own server address, for example openlore.alex.ts.net (example), the address you use to reach it, usually its Tailscale name. It is not a username or password; enter any key or password only in Muse's secure form, never in chat.</dd>
 <dt>Permissions</dt><dd>You decide the scope</dd>
 <dt>Good to know</dt><dd>Your server will be on the public internet, so require sign-in.</dd>
 <dt>Maturity</dt><dd>Official project guide</dd>
