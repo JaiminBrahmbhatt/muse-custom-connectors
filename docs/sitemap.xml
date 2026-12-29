@@ -1,186 +1,561 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://muse-custom-connectors.vercel.app/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/seerr/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/composio/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/wati/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/openlore/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/muse-china-shopping/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/macro102/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/home-assistant/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/immich/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/paperless-ngx/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/jellyfin/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/n8n/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/pi-muse-connector/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/amap/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/arcade/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/blotato/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/context7/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/deepwiki/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/garmin/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/google-maps/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/parallel/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/splitwise/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/ticktick/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/youtube/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/magnify/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/blender/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/obs-studio/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/baby-papago/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/desktop-commander-remote/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/openrouter/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/polar/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/resend/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/gemini/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/groq/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/nvidia-nim/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/cloudflare-workers-ai/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/tapo/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/rss-reader/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/obsidian/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/photoprism/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/fodmap-checker/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/ravelry/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/themealdb/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/size-fit/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/govee/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/frigate/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/nextcloud/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/mealie/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-00widget/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-1password/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-2lnr/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/actual-budget/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/uptime-kuma/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/audiobookshelf/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/navidrome/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/vaultwarden/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/open-meteo/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/open-food-facts/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/open-library/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/wikidata/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/frankfurter/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/rest-countries/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/vinted/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/musetap/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/roblox/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-adobe/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-adspirer-search-ads/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-agent-field-trip/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-agentman-skills/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/agentschat/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-agenttask/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-agoda/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ahrefs/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ai-manga-studio/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-airtable/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-akechi/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-all-accor/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-allergen-detector/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/alphavantage/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/amap/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ampac/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/anthropic/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/apollo/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-apple-health/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-apple-music/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/aqara/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/arcade/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-argos/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-arketa/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-arthr/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-asana/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/ashby/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-aso-studio/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/atlassian/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/attio/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/audiobookshelf/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-aura-historia/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-automotion/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-babia/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/baby-papago/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-basecamp/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-bayut/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/beatoven/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-beehiiv/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/blender/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/blotato/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/bluesky/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-boat-trips-club/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-body-trainer/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-boulanger/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-box/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/brave-search/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-brix/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-bulkpublish/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/burner/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/buttondown/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-buzzfy/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/buzzsprout/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-cadence-money/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/calcom/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-calendly/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-callbox/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-canva/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-capital-one-shopping/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-car-rental-brain/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-careem/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-carrefour/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/cartesia/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-certarc/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-chargingnear-me/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-chavruti-ח-ב-רו-ת-י/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-cheapestinindia/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/muse-china-shopping/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-circle/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-circleback/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/clerk/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/clickup/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-clipy/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-close/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-cloudflare/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/cloudflare-workers-ai/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/cloudinary/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-clutch/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/coda/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/cohere/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-coinbase/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/composio/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-connily/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/context7/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-crosswalk/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-crunchbase/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-cult-beauty/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-cutwrap/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-date-calculator/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-dayora/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-deal-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-debenhams/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/deepgram/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-deepl/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/deepseek/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/deepwiki/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-deglaze/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-deluxefx/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-descript/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/desktop-commander-remote/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/devto/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-dhl-express/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/digitalocean/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-dinner-button/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/discord/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-distill-markets/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-dmi-tools/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-dns-doctor/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/docusign/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-doordash/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/dowser/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-dream-render/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-dropbox/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/dub/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-dubizzle/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-duffel/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-easyjet/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/ecovacs/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-eight-sleep/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/elai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-elevenlabs/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-emos-advisor/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-energy-drink-ratings/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-engentfy-cadence/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-enshape/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-estimatekit/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/etsy/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-etx-connect/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-eventory/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-evernote/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/exa/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-expedia/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-facebook/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/fal-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-fandango/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-fever/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-fidexa/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-figma/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-filament/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-financial-datasets/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-find-a-pro/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-findtime-io/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/firecrawl/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-fitxr/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-fizzy/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-flight-search/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-flightaware/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-flow-state-endurance/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-flux-by-black-forest-labs/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/flyio/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/fodmap-checker/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-forthclear/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/framer/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-frank-ai-researcher/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/frankfurter/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-freddy-coach/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/themealdb/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/frigate/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/front/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-function-health/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gamma/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-garagescout/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/garmin/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/gemini/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-getmattered/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gett-rides/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-getyourguide/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gift-genius/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-github/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/gitlab/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-glassnode/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gmail/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-calendar/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-contacts/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-docs/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-drive/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-forms/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/google-maps/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/google-nest/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/google-pollen/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-sheets/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-slides/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-tasks/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-google-travel/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gopuff/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/govee/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-grab/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-granola/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/groq/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-groundquote/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-grubhub/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-guidejar/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gumroad/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gusto/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-haven/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-health-connect/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-healthex/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-help-me-find-jobs/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-hey/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/heygen/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-highlevel/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-himalayas/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/home-assistant/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/homey/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-hootsuite/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/hubitat/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-hubspot/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/huggingface/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/hume-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ibotta/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-idealo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/ideogram/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ifttt/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ilu-rennik/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-imap-email/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/immich/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-inkmotion/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-inkspired/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-instacart/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-instagram/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-instagram-messages/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-instaport/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-instore/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-intellist/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-interests-connector/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-introwise/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-invitio/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ioconnex-document-converter/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-irl/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/jellyfin/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-jellypod/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-jinko/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-justpark/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-kaizer/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-kakaopay/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-kavak/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-keywordise/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/kit/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-klaviyo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/kling/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-klook/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-klynx/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-krea/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-kukini/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/langfuse/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lemlist/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/lemon-squeezy/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lemonpost/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lena/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/letta/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-life360/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-linear/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-link-by-stripe/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/linkedin/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-linko/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-litehost/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/lob/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-local-falcon/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lookfantastic/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/loops/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lovable/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-luau/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lugg/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lulu-hypermarket/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-luma/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/macro102/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-magalu-commerce/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/magnify/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-mallary/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-manifest/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-manufact/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/mastodon/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/mealie/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-meltflex/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/mem0/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-mempipe/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-mercari/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-mercury/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-messenger/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-meta-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-meta-business-manager/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-meta-catalog/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/mistral/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-moltbook/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/monday/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-money-forward-me/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/moonraker/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-movemate/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/muse-local-gateway/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-muse-mail/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/musetap/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-myaster/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-myprotein/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-myrealtrip/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/n8n/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/navidrome/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/neon/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/netlify/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-networkos/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/newsapi/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-newt/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/nextcloud/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-nikky-日記習慣/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-notion/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-novade/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-nubank/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/nvidia-nim/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-nyc-rsvps/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/obs-studio/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/obsidian/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/octoprint/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-omakase/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/onedrive/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-onsa/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ontopo/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/open-food-facts/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/open-library/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/open-meteo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/openai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-opendoor/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/openlore/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/openrouter/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-opentable/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/openweathermap/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-opusclip/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ors-clean/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-otter/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/oura/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-outlook-calendar/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-outlook-contacts/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-outlook-mail/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ozvermont-southern-vermont-stays/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/paddle/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pandadoc/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pantry-persona/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pantryfy/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/paperless-ngx/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-paperoffice-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/parallel/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-partypal/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/patreon/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-paypal/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pcexpress/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-peloton/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-peristyle-grocery-cart/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/perplexity/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-personal-agent-protocol/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-perspective-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pethubble/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/pexels/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-philips-hue/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/photoprism/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/pi-muse-connector/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-piki/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/pipedrive/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pixmoto-recipe-videos/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-places/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-plaid/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/plain/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-playdrop/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/plex/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pod-benchmark/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/podbean/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pointbagel-credit-card-rewards/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/polar/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/polymarket/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-pool/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-poptin-email-marketing-pop-ups/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/posthog/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-postiz/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/postmark/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-postpone/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/printful/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-printify/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-prophecy-ai/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/prusa-connect/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-quickbooks/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/rachio/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-radisson-hotel-group/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/railway/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/ramp/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-rankify/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-rappi/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/ravelry/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-readezvous/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-readwise/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-relay/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-remember-the-milk/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/remove-bg/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/render/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-rentradar/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/replicate/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-replit/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-rescale/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/resend/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/rest-countries/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/restream/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-revup/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-robinhood/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/roblox/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-royalbook/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/rss-reader/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-runway/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ryanair/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ryze-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/s3-blob-store/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-salesforce/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-salonrenter-for-muse/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-secondpage/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-security-capture-the-flag/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/seerr/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-seller-profit-doctor/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/sendgrid/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sengi/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sentisense/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/sentry/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sentworth/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sequenzy/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-servicepros-hub/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-shelvio/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/shippo/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-shop-by-razorpay/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-shop-pay/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-shopback/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-shopee/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-shopify/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-shopsbuilder/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-siftivo/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-siteship-business-websites/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/size-fit/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-slack/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/smartcar/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/smartthings/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-snipd/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-soclever/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-solmarrow/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sorted-travel-find-better-trips/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sos-invoice/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-source-verified-tax-by-ai2fin/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sparkl-gg/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-speakapp/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-spill-singapore-deals/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/splitwise/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-spotify/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-spreeflo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/square/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-starbucks/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-staythere/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-stayvisible/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-stocklens/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-stripe/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-studocu/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-subo-the-survey-bot/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/supabase/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-super-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-superhuman-mail/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-swarm-by-foursquare/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sweetgreen/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-swiggy/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/switchbot/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-tabico/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-tai-ecosistema-inteligente/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-tailscale/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-taim/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/tally/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/tapo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/tavily/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/telegram/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-tella/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-tern-australian-visa-info/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/tesla-fleet-api/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/tesla-powerwall/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-tessie/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-testbunny/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-testerswap/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-textforge/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-the-meal-plan-vault/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-the-prompting-company/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-thetravelclub-ai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-threads/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-threads-messages/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ticketmaster/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/ticktick/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/tiktok/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-timeline-trips-places/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-tix-theatre-and-live-event-ticket-deals/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-todoist/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-total-parks/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-tpc-benchmarks/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-trainingdojo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/transistor/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/triggerdev/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-trip-com/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-trust-will/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-trvlrr/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-turkish-airlines/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-turo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/tuya/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/twitch/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-typeform/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-uber-courier/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/uber-direct/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-uber-eats/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ucp/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/unifi-protect/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/unsplash/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/upstash/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/uptime-kuma/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/vapi/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/vaultwarden/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/veed/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-vercel/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-viator/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-vidiq/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/vinted/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-voder/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-vritto/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-vurbalize/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-walmart/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-wander/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-warp/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/wati/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-wavelength/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-webcad/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/webflow/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/wechat-bridge/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-wem-price-compare/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-wendy/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-whatsapp/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-whatsapp-business/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-wigoo/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/wikidata/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/wise/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-within/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-withings/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-wix/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-wondering/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-woopsocial/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-workouter/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/x/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/xai/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-xero/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-xevol/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/ynab/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/youtube/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-zapier/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-zendesk/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/zep/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/dowser/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/linkedin/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/atlassian/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/plex/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/wechat-bridge/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/s3-blob-store/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/burner/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/muse-local-gateway/</loc></url>
-  <url><loc>https://muse-custom-connectors.vercel.app/connectors/agentschat/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-zmanim-by-kavaná/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-zocdoc/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-zomato/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-zoom/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-覓安居-meang/</loc></url>
 </urlset>
