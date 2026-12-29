@@ -122,7 +122,10 @@
 
     // Bring the chosen row into view, for a link that points at one app.
     const reveal = id => {
-      const row = byId.get(id).getBoundingClientRect();
+      // Rows out of view have a guessed height. Give the ones around this row their real one first, so nothing moves afterwards.
+      const target = byId.get(id), at = rows.indexOf(target);
+      rows.slice(Math.max(0, at - 20), at + 20).forEach(r => { r.style.contentVisibility = 'visible'; });
+      const row = target.getBoundingClientRect();
       if (row.top < $('.search').offsetHeight || row.bottom > $('footer').getBoundingClientRect().top) scrollTo({top: scrollY + Math.max(row.top - innerHeight * .4, $('.split').getBoundingClientRect().top), behavior: 'instant'});
     };
 

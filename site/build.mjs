@@ -321,6 +321,7 @@ for (const [id, c] of all) {
 <script type="application/ld+json">${ld}</script>
 ${head}
 <link rel="stylesheet" href="/site.css">
+<link rel="preload" href="/" as="fetch" media="(min-width: 861px)" crossorigin>
 <script>${early}</script>
 </head>
 <body>

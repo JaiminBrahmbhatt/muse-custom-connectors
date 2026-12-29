@@ -107,7 +107,9 @@ $('meta[name=theme-color]').content = getComputedStyle(document.body).background
 return;
 }
 const reveal = id => {
-const row = byId.get(id).getBoundingClientRect();
+const target = byId.get(id), at = rows.indexOf(target);
+rows.slice(Math.max(0, at - 20), at + 20).forEach(r => { r.style.contentVisibility = 'visible'; });
+const row = target.getBoundingClientRect();
 if (row.top < $('.search').offsetHeight || row.bottom > $('footer').getBoundingClientRect().top) scrollTo({top: scrollY + Math.max(row.top - innerHeight * .4, $('.split').getBoundingClientRect().top), behavior: 'instant'});
 };
 const sync = () => {
