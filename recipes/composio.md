@@ -11,10 +11,12 @@ One hosted MCP connection to Composio's app catalog, with Composio handling per-
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a Custom Connector for the Composio remote MCP server and connect to it: Name: Composio; Transport: remote streamable HTTP; URL: https://connect.composio.dev/mcp; Auth: API key sent in the x-consumer-api-key header. Use exactly this URL, do not swap in a backend.composio.dev host. Open the secure credentials store so I can enter the API key there, not in this chat. Then list its tools to confirm the connection works.
+
+Help me finish this setup one step at a time, in plain words. If I don't have the key, token or login for Composio Connect yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

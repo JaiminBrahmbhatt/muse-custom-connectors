@@ -142,7 +142,7 @@ const Details = ({c, near = []}) => {
               item('Good to know', h('span', f('note')))),
             h('section', {className: 'prompt', hidden: c && !c.prompt, 'aria-labelledby': 'prompt-title'},
               h(Heading, {level: 3, id: 'prompt-title'}, 'Setup prompt'),
-              h(Text, {as: 'p', display: 'block', color: 'secondary', className: 'swap'}, h('span', {hidden: c && !/<[^>]+>/.test(c.prompt)}, 'Swap the parts in <brackets> for your own details. '), 'Enter keys only in the secure form Muse shows, never in a chat.'),
+              h(Text, {as: 'p', display: 'block', color: 'secondary', className: 'swap'}, h('span', {hidden: c && !/<[^>]+>/.test(c.prompt)}, 'You don’t need to edit it. Muse asks you for any part in <brackets>. '), 'Enter keys only in the secure form Muse shows, never in a chat.'),
               h('div', {className: 'text', tabIndex: 0, ...f('prompt')})),
             h('p', {className: 'source'}, h(Link, {href: c?.source || '#', hidden: c && !(c.prompt && c.source), target: '_blank', rel: 'noopener', hasUnderline: true}, 'Check the source'),
               h('span', {className: 'credit', hidden: !c?.credit}, c?.creditUrl ? h('a', {href: c.creditUrl, target: '_blank', rel: 'noopener'}, c.credit) : c?.credit)),

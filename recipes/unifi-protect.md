@@ -12,10 +12,12 @@ Use UniFi cameras, events and snapshots from Muse.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named unifi-protect for UniFi Protect. Source: https://help.ui.com/hc/en-us/articles/360058113854. It should let you use UniFi cameras, events and snapshots. Connect to https://<my-host>/proxy/protect/api using local account credentials, entered only through Muse's secure flow, never pasted in chat, and sent only to that service. Verify read-only first with a harmless call (account/profile/list or a small search I name) and show me the result. After that, ask before any write, send, post, purchase, booking, delete or settings change, and confirm exact details first. If the API or terms have changed, say so plainly instead of guessing.
+
+Help me finish this setup one step at a time, in plain words. If <my-host> is still in this message, I haven't filled it in: it is my UniFi console’s address on my home network. Ask me for it before you build anything, and help me if I'm not sure. You run in the cloud, so you can't reach an address that only works at home. If you can't connect, help me set up Tailscale on that device or on another computer in my home. If I'd rather use a Cloudflare Tunnel, keep the app's own login on. Never leave it open to the internet without a login. If I don't have the key, token or login for UniFi Protect yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

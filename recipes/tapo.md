@@ -12,10 +12,12 @@ Check Tapo camera detection history, snapshots and hub sensor state over your ho
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Build a custom connector named tapo for my TP-Link Tapo cameras and hub. There is no official Tapo API, so use the community local-network libraries: pytapo (and python-tapo-local for detection history) for cameras, python-kasa for the hub and its sensors. My devices are on my home LAN, reachable from you over my tailnet with subnet routing; I will give you each device's LAN address. Ask me for my TP-Link account email and password through the secure credential flow, never in this chat, and remind me to enable Third-Party Compatibility in the Tapo app if login fails. Never retry a failed login in a loop, wrong passwords can lock a camera for about 30 minutes. First verify read-only: list my cameras and hub sensors, show the last 24 hours of detection history, and report current sensor state. Do not change privacy mode, move a camera, sound a siren, or delete recordings until I ask.
+
+Help me finish this setup one step at a time, in plain words. If I don't have the key, token or login for Tapo yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

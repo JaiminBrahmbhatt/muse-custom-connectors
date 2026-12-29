@@ -31,7 +31,7 @@ const credit = text => {
   return !words || words.startsWith('Added ') ? {} : {credit: words, creditUrl: url};
 };
 const extras = JSON.parse(read(SITE, 'connectors.json'));
-const connectors = Object.fromEntries(JSON.parse(read(ROOT, 'catalog.json')).connectors.map(e => {
+const connectors = Object.fromEntries(JSON.parse(read(DOCS, 'catalog.json')).connectors.map(e => {
   const x = extras[e.id] ?? {};
   return [e.id, {
     title: x.name ?? e.name, does: x.does ?? e.summary, ask: x.ask ?? '', need: x.need ?? e.auth, note: x.note ?? e.risk,
@@ -211,7 +211,7 @@ const intro = [
   '',
   'Muse is Meta\'s personal AI agent. Official connectors are built in under Settings, then Connectors. Custom connectors are different: your Muse builds one in chat for a service with an API or MCP server, and keeps the credential in its secure store. There is no official catalog of those recipes; this site is that catalog.',
   '',
-  'How setup works: copy a connector\'s setup prompt (or open it in Muse), fill in any `<bracketed>` values, and enter credentials only in Muse\'s secure form, never in chat. Start read-only, verify with a harmless call, and confirm before any write, send, purchase, or delete.',
+  'How setup works: copy a connector\'s setup prompt (or open it in Muse), let Muse ask you for any `<bracketed>` part, and enter credentials only in Muse\'s secure form, never in chat. Start read-only, verify with a harmless call, and confirm before any write, send, purchase, or delete.',
   '',
   'Not sure where to start? The homepage has a master prompt: paste it into Muse and it fetches catalog.json and official.json, then suggests the 10 connectors that fit you best based on what it knows about you. It connects nothing until you pick.',
   '',

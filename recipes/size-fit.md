@@ -12,10 +12,12 @@ Remember your clothing and shoe sizes per brand and convert AU, US, UK and EU si
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named size-fit that remembers my clothing and shoe sizes. Ask me for: shoe size and width, tops, bottoms, dress size if relevant, height, and any brands whose fit I already know (for example, size 10 in one brand, 12 in another), plus whether I prefer snug, regular or relaxed fit. Store that profile and use it whenever I shop: convert between AU, US, UK and EU sizes, compare against the brand's own size chart when you can fetch it, and tell me which size to order and how confident you are. When I report that something fit well or badly, update the profile. Verify setup by showing me my saved profile and converting my shoe size across AU, US, UK and EU. Never share my measurements outside our chat.
+
+Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

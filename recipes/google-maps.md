@@ -12,10 +12,12 @@ Search places, compute routes and check weather with Google Maps data.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named google-maps for Google's Maps Grounding Lite remote MCP server at https://mapstools.googleapis.com/mcp over streamable HTTP. Auth is an API key sent in the X-Goog-Api-Key header; ask me for the key through the secure credential flow, not in this chat. After connecting, list its tools and find three cafes near <a place>, with links.
+
+Help me finish this setup one step at a time, in plain words. If <a place> is still in this message, I haven't filled it in: it is any place I want to search near. Ask me for it before you build anything, and help me if I'm not sure. If I don't have the key, token or login for Google Maps yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

@@ -4,7 +4,7 @@
 
 Muse is Meta's personal AI agent. Official connectors are built in under Settings, then Connectors. Custom connectors are different: your Muse builds one in chat for a service with an API or MCP server, and keeps the credential in its secure store. There is no official catalog of those recipes; this site is that catalog.
 
-How setup works: copy a connector's setup prompt (or open it in Muse), fill in any `<bracketed>` values, and enter credentials only in Muse's secure form, never in chat. Start read-only, verify with a harmless call, and confirm before any write, send, purchase, or delete.
+How setup works: copy a connector's setup prompt (or open it in Muse), let Muse ask you for any `<bracketed>` part, and enter credentials only in Muse's secure form, never in chat. Start read-only, verify with a harmless call, and confirm before any write, send, purchase, or delete.
 
 Not sure where to start? The homepage has a master prompt: paste it into Muse and it fetches catalog.json and official.json, then suggests the 10 connectors that fit you best based on what it knows about you. It connects nothing until you pick.
 

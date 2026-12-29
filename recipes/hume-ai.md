@@ -12,10 +12,12 @@ Measure emotional expression in voice, face and text, and ask plain-language que
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named hume-ai for Hume AI. Source: https://dev.hume.ai/docs. It should let you use empathic voice and emotion measurement. Connect to https://api.hume.ai/v0 using API key, entered only through Muse's secure flow, never pasted in chat, and sent only to that service. Verify read-only first with a harmless call (account/profile/list or a small search I name) and show me the result. After that, ask before any write, send, post, purchase, booking, delete or settings change, and confirm exact details first. If the API or terms have changed, say so plainly instead of guessing. Hume shut down its EVI speech-to-speech and Octave text-to-speech APIs on Nov 13, 2026: do not promise voice generation or voice agents. Use Expression Measurement and Audio Decisions only.
+
+Help me finish this setup one step at a time, in plain words. If I don't have the key, token or login for Hume AI yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

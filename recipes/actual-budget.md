@@ -12,10 +12,12 @@ Ask about spending, categories and budgets from your local-first Actual Budget.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named actual-budget for my Actual Budget server at https://<my-host> over my tailnet. Ask for my server password through Muse's secure flow, never in chat. Verify read-only first: list my accounts and this month's spending by category. Then answer budget and spending questions. Confirm before adding, editing or deleting any transaction, and treat balances as private.
+
+Help me finish this setup one step at a time, in plain words. If <my-host> is still in this message, I haven't filled it in: it is the address I open Actual Budget at, such as actual-budget.alex.ts.net. Ask me for it before you build anything, and help me if I'm not sure. Names with alex are made-up examples, so never use them. You run in the cloud, so you can't reach an address that only works at home. If you can't connect, help me set up Tailscale on that device or on another computer in my home. If I'd rather use a Cloudflare Tunnel, keep the app's own login on. Never leave it open to the internet without a login. If I don't have the key, token or login for Actual Budget yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

@@ -11,10 +11,12 @@ Schedule and publish posts to the social accounts you connect in Blotato.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named blotato for the remote MCP server at https://mcp.blotato.com/mcp over streamable HTTP. Auth is an API key sent in the blotato-api-key header; ask me for the key through the secure credential flow, not in this chat. After connecting, list the tools and my connected accounts. Do not schedule or publish anything without showing me the exact text, account, and time first.
+
+Help me finish this setup one step at a time, in plain words. If I don't have the key, token or login for Blotato yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

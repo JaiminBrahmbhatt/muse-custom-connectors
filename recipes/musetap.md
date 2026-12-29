@@ -12,10 +12,12 @@ Let Muse control your Android phone: screenshot, tap, swipe, type and open apps.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named musetap following https://github.com/wl0x0/MuseTap. Read its SKILL.md and tools.json first and walk me through installing the Android app. I will enter my own api_key through Muse's secure flow, never in chat. Verify read-only first: take one screenshot and tell me what is on screen, no taps. After that, control the phone only for tasks I name, show me a screenshot before and after consequential steps, and confirm before sending messages, posting, buying or changing settings. Warn me plainly: this is full phone control through a closed-source app, free during testing, Android only.
+
+Help me finish this setup one step at a time, in plain words. If I don't have the key, token or login for MuseTap yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety
