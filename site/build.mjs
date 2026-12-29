@@ -15,7 +15,10 @@ const REPO = 'https://github.com/JaiminBrahmbhatt/muse-custom-connectors';
 const HOME = 'https://muse-custom-connectors.vercel.app'; // an entry whose source is this site has no source to check
 const read = (...p) => fs.readFileSync(path.join(...p), 'utf8');
 const pkg = name => path.join(SITE, 'node_modules/@astryxdesign', name);
+const json = (...p) => JSON.parse(read(...p));
 const TINTS = ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'];
+// An app without a logo gets a letter on one of these, always the same one.
+const tint = text => TINTS[[...text].reduce((n, ch) => n + ch.codePointAt(0), 0) % TINTS.length];
 const THEMES = [['muse', 'Muse'], ['neutral', 'Neutral'], ['stone', 'Stone'], ['matcha', 'Matcha'], ['butter', 'Butter'], ['chocolate', 'Chocolate'], ['y2k', 'Y2K'], ['gothic', 'Gothic', 'dark']];
 
 /* ---- Connectors ---- */
@@ -30,26 +33,26 @@ const credit = text => {
   const [, words, url] = /^(.*?)(?:,?\s*(https?:\/\/[^\s,]+))?(?:,\s*\d{4}-\d\d-\d\d)?$/.exec(text ?? '');
   return !words || words.startsWith('Added ') ? {} : {credit: words, creditUrl: url};
 };
-const extras = JSON.parse(read(SITE, 'connectors.json'));
-const connectors = Object.fromEntries(JSON.parse(read(DOCS, 'catalog.json')).connectors.map(e => {
+const extras = json(SITE, 'connectors.json'), officialList = json(SITE, 'official.json'), searchWords = json(SITE, 'search-words.json');
+const connectors = Object.fromEntries(json(DOCS, 'catalog.json').connectors.map(e => {
   const x = extras[e.id] ?? {};
   return [e.id, {
     title: x.name ?? e.name, does: x.does ?? e.summary, ask: x.ask ?? '', need: x.need ?? e.auth, note: x.note ?? e.risk,
     scope: {'read-only': 'Read-only', 'read-write': 'Read + write', 'you-decide': 'You decide the scope'}[x.scope] ?? '',
     keys: '', logo: x.logo ? `/logos/${x.logo}` : '', size: x.size ?? '100%',
-    tile: x.tile ?? (x.logo ? '#fff' : TINTS[[...e.id].reduce((n, ch) => n + ch.codePointAt(0), 0) % TINTS.length]),
+    tile: x.tile ?? (x.logo ? '#fff' : tint(e.id)),
     prompt: fullPrompt(e), source: e.source.startsWith('http') && !e.source.startsWith(HOME) ? e.source : '',
     category: e.category, status: e.maturity, ...credit(e.attribution),
     // The longer summary says more, unless it only repeats the short line.
     about: !x.does || /^Use .* from Muse\.$/.test(e.summary) ? x.does ?? e.summary : e.summary,
   }];
 }));
-const official = Object.fromEntries(JSON.parse(read(SITE, 'official.json')).connectors.map(c => [`o-${c.name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '')}`, {
+const official = Object.fromEntries(officialList.connectors.map(c => [`o-${c.name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '')}`, {
   title: c.name, does: c.does, official: true, category: c.category, keys: 'official', logo: c.logo, size: '80%',
-  tile: c.tile ?? (c.logo ? '#fff' : TINTS[[...c.name].reduce((n, ch) => n + ch.codePointAt(0), 0) % TINTS.length]),
+  tile: c.tile ?? (c.logo ? '#fff' : tint(c.name)),
 }]));
 // Everyday words that should find an app, such as "fitness" for Garmin. A name that is no longer listed is skipped.
-for (const {words, apps} of JSON.parse(read(SITE, 'search-words.json'))) for (const app of apps) {
+for (const {words, apps} of searchWords) for (const app of apps) {
   const c = connectors[app] ?? Object.values(official).find(o => o.title.toLowerCase() === app.toLowerCase());
   if (c) c.keys += ` ${words}`;
 }
@@ -57,7 +60,7 @@ for (const {words, apps} of JSON.parse(read(SITE, 'search-words.json'))) for (co
 const near = {};
 {
   const ids = new Map([...Object.keys(connectors).map(id => [id, id]), ...Object.entries(official).map(([id, c]) => [c.title.toLowerCase(), id])]);
-  for (const {apps} of JSON.parse(read(SITE, 'search-words.json'))) {
+  for (const {apps} of searchWords) {
     const group = [...new Set(apps.map(a => ids.get(a) ?? ids.get(a.toLowerCase())).filter(Boolean))];
     for (const a of group) for (const b of group) if (a !== b) (near[a] ??= {})[b] = (near[a][b] ?? 0) + 1 / group.length;
   }
@@ -65,8 +68,9 @@ const near = {};
 }
 // One list, A to Z. Symbols at the start of a name don't count.
 const order = c => c.title.normalize('NFD').replace(/^[^\p{L}\p{N}]+/u, '').toLowerCase();
-const all = Object.entries({...connectors, ...official}).sort(([, a], [, b]) => order(a) < order(b) ? -1 : 1);
-if (all.length !== Object.keys(connectors).length + JSON.parse(read(SITE, 'official.json')).connectors.length) throw new Error('Two apps share the same address.');
+const sorted = apps => Object.entries(apps).sort(([, a], [, b]) => order(a) < order(b) ? -1 : 1);
+const all = sorted({...connectors, ...official});
+if (all.length !== Object.keys(connectors).length + officialList.connectors.length) throw new Error('Two apps share the same address.');
 
 /* ---- Themes ---- */
 
@@ -86,9 +90,10 @@ const themes = THEMES.map(([slug, name, only]) => ({slug, name, only, ...swatch(
 
 /* ---- Page ---- */
 
-const app = renderToStaticMarkup(React.createElement(Theme, {theme: museTheme}, React.createElement(Page, {connectors, all, themes, repo: REPO, master: read(SITE, 'master-prompt.txt').trim()})))
+const render = (component, props) => renderToStaticMarkup(React.createElement(Theme, {theme: museTheme}, React.createElement(component, props)))
   .replace(/<link rel="preload"[^>]*>/g, '') // React's image hints; the page is small enough without them
   .replace(/^<div[^>]*data-astryx-theme=[^>]*>([\s\S]*)<\/div>$/, '$1'); // the theme sits on <html> instead of a wrapper
+const app = render(Page, {connectors, all, themes, repo: REPO, master: read(SITE, 'master-prompt.txt').trim()});
 if (app.includes('data-astryx-theme=')) throw new Error('The theme wrapper is still on the page, so other themes would not apply.');
 
 /* ---- Styles: keep only what this page uses ---- */
@@ -187,14 +192,16 @@ const facts = (id, {title, ask, does, about, need, note, scope, status, credit, 
 const inline = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const data = inline(Object.fromEntries(all.map(([id, c]) => [id, c.official ? {near: near[id]} : facts(id, c)]).filter(([, c]) => c.title || c.near)));
 const js = s => s.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).join('\n');
+const early = js(read(SITE, 'early.js')), script = js(appJs);
+const pageOf = id => `${HOME}/connectors/${id}/`, nameOf = c => `${c.title} connector for Muse`;
 // Structured data and crawl files, so search engines can index the catalog.
-const jsonld = JSON.stringify({'@context': 'https://schema.org', '@graph': [
+const jsonld = inline({'@context': 'https://schema.org', '@graph': [
   {'@type': 'WebSite', name: 'Muse Custom Connectors', url: `${HOME}/`,
     description: 'Community setup prompts that connect your apps to Muse.'},
   {'@type': 'ItemList', name: 'Muse custom connectors', numberOfItems: all.length,
-    itemListElement: all.map(([id, c], i) => ({'@type': 'ListItem', position: i + 1, name: `${c.title} connector for Muse`, url: `${HOME}/connectors/${id}/`}))},
-]}).replaceAll('<', '\\u003c');
-const page = Object.entries({css, app, data, jsonld, early: js(read(SITE, 'early.js')), js: js(appJs)})
+    itemListElement: all.map(([id, c], i) => ({'@type': 'ListItem', position: i + 1, name: nameOf(c), url: pageOf(id)}))},
+]});
+const page = Object.entries({css, app, data, jsonld, early, js: script})
   .reduce((html, [key, value]) => html.replace(`{{${key}}}`, () => value), read(SITE, 'shell.html'));
 fs.writeFileSync(path.join(DOCS, 'index.html'), page);
 fs.writeFileSync(path.join(DOCS, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${HOME}/sitemap.xml\n# llms.txt: ${HOME}/llms.txt\n`);
@@ -202,8 +209,7 @@ fs.writeFileSync(path.join(DOCS, 'robots.txt'), `User-agent: *\nAllow: /\n\nSite
 const communityCount = Object.keys(connectors).length, officialCount = Object.keys(official).length;
 const oneLine = s => String(s).replace(/\s+/g, ' ').trim();
 const mdLink = (title, url, note) => `- [${oneLine(title).replaceAll(']', '\\]')}](${url})${note ? `: ${oneLine(note)}` : ''}`;
-const sortedCommunity = Object.entries(connectors).sort(([, a], [, b]) => order(a) < order(b) ? -1 : 1);
-const sortedOfficial = Object.values(official).sort((a, b) => order(a) < order(b) ? -1 : 1);
+const rowsOf = (apps, note = c => c.does) => sorted(apps).map(([id, c]) => mdLink(`${nameOf(c)}${c.official ? ' (official)' : ''}`, pageOf(id), note(c)));
 const intro = [
   '# Muse Custom Connectors',
   '',
@@ -235,13 +241,12 @@ const keyLinks = [
 fs.writeFileSync(path.join(DOCS, 'llms.txt'), [
   ...intro, ...keyLinks,
   '## Community connectors', '',
-  ...sortedCommunity.map(([id, c]) => mdLink(`${c.title} connector for Muse`, `${HOME}/connectors/${id}/`, c.does)),
+  ...rowsOf(connectors),
   '',
   '## Official connectors', '',
   'Already supported by Muse; connect them in Settings, then Connectors, or open the page and tap Connect in Muse.',
   '',
-  ...Object.entries(official).sort(([, a], [, b]) => order(a) < order(b) ? -1 : 1)
-    .map(([id, c]) => mdLink(`${c.title} connector for Muse (official)`, `${HOME}/connectors/${id}/`, c.does)),
+  ...rowsOf(official),
   '',
   '## Optional', '',
   mdLink('Sitemap', `${HOME}/sitemap.xml`),
@@ -252,19 +257,18 @@ fs.writeFileSync(path.join(DOCS, 'llms-full.txt'), [
   `## Community connectors (${communityCount})`, '',
   'Each link is a page with what it does, what you need, its permission scope, and the setup prompt to send Muse.',
   '',
-  ...sortedCommunity.map(([id, c]) => mdLink(`${c.title} connector for Muse`, `${HOME}/connectors/${id}/`,
-    `${c.does} Category: ${c.category}.${c.scope ? ` Scope: ${c.scope}.` : ''} You will need: ${c.need}`)),
+  ...rowsOf(connectors, c => `${c.does} Category: ${c.category}.${c.scope ? ` Scope: ${c.scope}.` : ''} You will need: ${c.need}`),
   '',
   `## Official connectors (${officialCount})`, '',
   'These are already supported by Muse; connect them in Settings, then Connectors. No setup prompt needed.',
   '',
-  ...Object.entries(official).sort(([, a], [, b]) => order(a) < order(b) ? -1 : 1).map(([id, c]) => mdLink(`${c.title} connector for Muse (official)`, `${HOME}/connectors/${id}/`, c.does)),
+  ...rowsOf(official),
   '',
 ].join('\n'));
-const urls = [`${HOME}/`, ...all.map(([id]) => `${HOME}/connectors/${id}/`)];
+const urls = [`${HOME}/`, ...all.map(([id]) => pageOf(id))];
 fs.writeFileSync(path.join(DOCS, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(DOCS, 'official.json'), JSON.stringify(JSON.parse(read(SITE, 'official.json'))) + '\n'); // the master prompt sends Muse here
+fs.writeFileSync(path.join(DOCS, 'official.json'), JSON.stringify(officialList) + '\n'); // the master prompt sends Muse here
 for (const folder of fs.readdirSync(path.join(SITE, 'static'))) {
   fs.rmSync(path.join(DOCS, folder), {recursive: true, force: true});
   fs.cpSync(path.join(SITE, 'static', folder), path.join(DOCS, folder), {recursive: true});
@@ -274,13 +278,13 @@ for (const folder of fs.readdirSync(path.join(SITE, 'static'))) {
 
 // These show the same details as the list page, from the same component, and share its styles and script as files.
 fs.writeFileSync(path.join(DOCS, 'site.css'), css + '\n');
-fs.writeFileSync(path.join(DOCS, 'app.js'), js(appJs) + '\n');
+fs.writeFileSync(path.join(DOCS, 'app.js'), script + '\n');
 const esc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const clip = (s, n) => s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, '')}…`;
 const head = read(SITE, 'shell.html').match(/<link rel="icon"[\s\S]*?as="font"[^>]*>/)[0];
 fs.rmSync(path.join(DOCS, 'connectors'), {recursive: true, force: true});
 for (const [id, c] of all) {
-  const url = `${HOME}/connectors/${id}/`, name = `${c.title} connector for Muse`;
+  const url = pageOf(id), name = nameOf(c);
   const desc = clip(c.official ? `${c.does} ${c.title} is an official Muse connector. Connect it in Muse under Settings, then Connectors.` : `${c.does} Connect ${c.title} to Muse with one setup prompt. You will need: ${c.need}`, 158);
   const image = `${HOME}/${c.logo && !c.logo.startsWith('http') ? c.logo.replace(/^\//, '') : 'apple-touch-icon.png'}`;
   const ld = inline({'@context': 'https://schema.org', '@graph': [
@@ -291,8 +295,7 @@ for (const [id, c] of all) {
   ]});
   const shown = c.official ? {...c, about: c.does, prompt: `Connect my ${c.title} account`} : c;
   const similar = (near[id] ?? []).map(other => [other, connectors[other] ?? official[other]]);
-  const body = renderToStaticMarkup(React.createElement(Theme, {theme: museTheme}, React.createElement(Solo, {c: shown, near: similar, count: all.length})))
-    .replace(/<link rel="preload"[^>]*>/g, '').replace(/^<div[^>]*data-astryx-theme=[^>]*>([\s\S]*)<\/div>$/, '$1')
+  const body = render(Solo, {c: shown, near: similar, count: all.length})
     .replace('<dialog ', '<dialog open role="region" ')
     .replace(/<h2([^>]*id="sheet-title"[^>]*)>([\s\S]*?)<\/h2>/, '<h1$1>$2</h1>');
   const own = inline({[id]: c.official ? {title: c.title, official: true, does: c.does, about: c.does, ask: '', prompt: shown.prompt} : facts(id, c)});
@@ -317,7 +320,7 @@ for (const [id, c] of all) {
 <script type="application/ld+json">${ld}</script>
 ${head}
 <link rel="stylesheet" href="/site.css">
-<script>${js(read(SITE, 'early.js'))}</script>
+<script>${early}</script>
 </head>
 <body>
 ${body}
