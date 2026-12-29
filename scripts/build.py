@@ -136,6 +136,21 @@ if CHECK:
     print(f"ok: {len(catalog['connectors'])} connectors valid")
     sys.exit(0)
 
+# The table in the README lists the same entries, A to Z.
+readme = ROOT / "README.md"
+rows = []
+for entry in sorted(catalog["connectors"], key=lambda e: e["name"].lower()):
+    page = pathlib.PurePosixPath(entry["recipe"])
+    if page.name == "setup-prompt.md":
+        page = page.with_name("README.md")
+    cells = [f"[{entry['name']}]({page})", entry["category"], entry["auth"], entry["maturity"]]
+    rows.append("| " + " | ".join(cell.replace("|", "\\|") for cell in cells) + " |")
+text, found = re.subn(r"(<!-- catalog:[^\n]*-->\n\n(?:\|[^\n]*\n){2}).*?(\n<!-- /catalog -->)",
+                      lambda m: m[1] + "\n".join(rows) + "\n" + m[2], readme.read_text(), flags=re.S)
+if found != 1:
+    sys.exit("README.md: the <!-- catalog --> markers around the table are missing")
+readme.write_text(text)
+
 (ROOT / "docs" / "catalog.json").write_text(json.dumps(catalog, indent=2) + "\n")
 # The website is built from Astryx components, which needs Node.js. Packages install once.
 SITE = ROOT / "site"
