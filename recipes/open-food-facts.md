@@ -12,10 +12,12 @@ Look up packaged food by barcode or name: nutrition, ingredients, allergens.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named open-food-facts using https://world.openfoodfacts.org/api/v2, no key needed. Verify by looking up a barcode or product I name and showing nutrition per 100g, ingredients and allergens. Then answer product and ingredient questions, flag allergens I tell you about, and say plainly when a product is missing or data is incomplete. Crowd-sourced data is not a label substitute.
+
+Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

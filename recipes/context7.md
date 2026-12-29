@@ -12,10 +12,12 @@ Look up current documentation and code examples for programming libraries.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named context7 for the remote MCP server at https://mcp.context7.com/mcp over streamable HTTP. It works without a key at low limits; if I want higher limits later, ask me for an API key through the secure credential flow and send it as an Authorization: Bearer header. After connecting, list its tools and look up the docs for one library I name.
+
+Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

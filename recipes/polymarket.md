@@ -12,10 +12,12 @@ Use prediction market odds and events from Muse.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
-Create a custom connector named polymarket for Polymarket. Source: https://docs.polymarket.com/. It should let you use prediction market odds and events. Connect to https://gamma-api.polymarket.com using none for public data, entered only through Muse's secure flow, never pasted in chat, and sent only to that service. Verify read-only first with a harmless call (account/profile/list or a small search I name) and show me the result. After that, ask before any write, send, post, purchase, booking, delete or settings change, and confirm exact details first. If the API or terms have changed, say so plainly instead of guessing.
+Create a custom connector named polymarket for Polymarket. Source: https://docs.polymarket.com/. It should let you use prediction market odds and events. Connect to https://gamma-api.polymarket.com. Public data needs no key. Verify read-only first with a harmless call (account/profile/list or a small search I name) and show me the result. After that, ask before any write, send, post, purchase, booking, delete or settings change, and confirm exact details first. If the API or terms have changed, say so plainly instead of guessing.
+
+Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

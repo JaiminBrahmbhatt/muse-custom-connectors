@@ -12,10 +12,12 @@ Use Mastodon posts, timelines and notifications from Muse.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named mastodon for Mastodon. Source: https://docs.joinmastodon.org/methods/. It should let you use Mastodon posts, timelines and notifications. Connect to https://<my-instance>/api/v1 using access token, entered only through Muse's secure flow, never pasted in chat, and sent only to that service. Verify read-only first with a harmless call (account/profile/list or a small search I name) and show me the result. After that, ask before any write, send, post, purchase, booking, delete or settings change, and confirm exact details first. If the API or terms have changed, say so plainly instead of guessing.
+
+Help me finish this setup one step at a time, in plain words. If <my-instance> is still in this message, I haven't filled it in: it is my Mastodon server, such as mastodon.social. Ask me for it before you build anything, and help me if I'm not sure. If I don't have the key, token or login for Mastodon yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

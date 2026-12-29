@@ -12,10 +12,12 @@ Ask hundreds of AI models from many providers through one OpenRouter key, for a 
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Build a custom connector named openrouter for the OpenRouter API at https://openrouter.ai/api/v1. Auth is my API key sent as an Authorization: Bearer header; ask me for the key through the secure credential flow, never in this chat, and only ever send it to openrouter.ai. Verify by listing a few models from GET /models, then, only if I say yes, send one short test message to a free model. Before any paid model call, tell me the model and rough cost and get my yes. Never buy credits or change key limits.
+
+Help me finish this setup one step at a time, in plain words. If I don't have the key, token or login for OpenRouter yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

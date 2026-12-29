@@ -12,10 +12,12 @@ Free prototyping access to hosted open models like Kimi, GLM, Nemotron and DeepS
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Build a custom connector named nvidia-nim for the NVIDIA API catalog endpoint at https://integrate.api.nvidia.com/v1. Auth is my NVIDIA API key sent as a Bearer token in the Authorization header; ask me for the key through the secure credential flow, never in this chat, and only ever send it to integrate.api.nvidia.com. Verify by listing models from GET /models, then, only if I say yes, send one short test message to a free-endpoint model. Remind me this is evaluation-only with prompts recorded, keep private material out, and if a model returns an end-of-life error, pick another free model instead of retrying.
+
+Help me finish this setup one step at a time, in plain words. If I don't have the key, token or login for NVIDIA NIM yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

@@ -12,7 +12,7 @@ This is an independent community project. It is not affiliated with, endorsed by
 
 1. Browse the [website](https://muse-custom-connectors.vercel.app) or the catalog table below.
 2. Open the recipe and copy its setup prompt.
-3. Paste it into Muse, filling in any `<...>` values (your hostname, your user ID).
+3. Paste it into Muse. Muse asks you for any `<...>` part, such as your server address, and helps you find it.
 4. Enter the credential only in Muse's secure form.
 5. Let Muse verify read-only first. Only then ask it to change anything.
 

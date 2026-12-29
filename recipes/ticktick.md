@@ -12,10 +12,12 @@ Read, create and complete your TickTick tasks, lists and habits.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named ticktick for TickTick's official remote MCP server at https://mcp.ticktick.com over streamable HTTP, using OAuth sign-in. Open the sign-in so I can approve it. After connecting, list its tools and show me today's tasks. Do not create, change, complete, or delete anything until I ask.
+
+Help me finish this setup one step at a time, in plain words. When it's time to sign in, send me the secure sign-in link and tell me what I'm allowing. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

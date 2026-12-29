@@ -12,10 +12,12 @@ Ask questions about any public GitHub repository and get answers from its genera
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named deepwiki for the remote MCP server at https://mcp.deepwiki.com/mcp over streamable HTTP (public, no sign-in or API key). After connecting, list its tools and explain in three plain sentences what this repository does: <owner/repo>.
+
+Help me finish this setup one step at a time, in plain words. If <owner/repo> is still in this message, I haven't filled it in: it is a public GitHub project, such as facebook/react. Ask me for it before you build anything, and help me if I'm not sure. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

@@ -11,10 +11,12 @@ Read-only MCP over an open data science and macroeconomics textbook. A safe firs
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector called macro102 for the remote MCP server at https://macro102-mcp.vercel.app/mcp (public, no sign-in or API key). After connecting, list its tools and answer one test question from the book so I can see it works.
+
+Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

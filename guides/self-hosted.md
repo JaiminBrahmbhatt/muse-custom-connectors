@@ -12,6 +12,10 @@ Options, roughly in order of preference:
 - **Reverse proxy with a real certificate**: a public hostname with TLS and authentication in front. Simpler to reach, but now the service is on the internet, so auth and updates matter much more.
 - **Tunnel**: a Cloudflare Tunnel or similar gives a public HTTPS URL without port forwarding. Same internet-exposure caution.
 
+Some connectors are a small server you run yourself in the cloud, so they have a public HTTPS address from the start:
+
+- **Your own copy on Cloudflare, Vercel or AWS**: deploy it to your own account from the project's own instructions. The setup prompt tells Muse to walk you through this. Keys for other services go into that host's secret settings, and Muse gets only the token or sign-in that protects your copy.
+
 ## 2. A dedicated, least-privilege credential
 
 Create a separate user or scoped API key for Muse where the service supports it: read-only if that covers the job, Request-only for Seerr, exposed-entities-only for Home Assistant. If the service has one admin key, look for a header or setting that attributes and limits calls, the way Seerr uses `X-Api-User`, and make the recipe require it on every call.

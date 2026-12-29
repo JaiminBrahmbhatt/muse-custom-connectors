@@ -11,10 +11,12 @@ Search and read a self-hosted shared Markdown knowledge base through a restricte
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Build a custom connector to OpenLore, our team's knowledge server. It is a remote MCP server over Streamable HTTP at https://<my-host>/mcp. Every request needs an Authorization: Bearer token header; ask me for the token through the secure credential flow, not in this chat. The server exposes two tools, shell and list_commands; shell runs a read-only command against a virtual filesystem of Markdown. Connect to it, call list_commands, then run tree and a grep through shell, show me the output, and save the integration as a reusable skill called openlore.
+
+Help me finish this setup one step at a time, in plain words. If <my-host> is still in this message, I haven't filled it in: it is the address I open OpenLore at, such as openlore.alex.ts.net. Ask me for it before you build anything, and help me if I'm not sure. Names with alex are made-up examples, so never use them. You run in the cloud, so you can't reach an address that only works at home. If you can't connect, help me set up Tailscale on that device or on another computer in my home. If I'd rather use a Cloudflare Tunnel, keep the app's own login on. Never leave it open to the internet without a login. If I don't have the key, token or login for OpenLore yet, check its current instructions and tell me exactly where to get one, with the least access this needs. Then open your secure form for it. Never ask me to paste it in this chat. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

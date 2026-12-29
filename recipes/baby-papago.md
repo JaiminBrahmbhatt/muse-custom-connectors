@@ -12,10 +12,12 @@ Find nursing rooms, parent-child and accessible toilets, and drinking fountains 
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named baby-papago for the remote MCP server at https://baby-papago.hanigogoph.workers.dev/mcp over streamable HTTP (public, no sign-in or API key). After connecting, list its tools and test it once by finding a nursing room or parent-child toilet near Taipei Main Station, showing the facility, floor and distance.
+
+Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

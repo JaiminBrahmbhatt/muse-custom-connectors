@@ -12,10 +12,12 @@ Describe a 3D scene and Muse builds and edits it in your own Blender through the
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Build a custom connector named blender so you can work in my Blender. I will install the MCP for Blender addon from https://github.com/ahujasid/mcp-for-blender myself, enable it, and start its server; my computer is reachable on my tailnet at <my-host>. Run the mcp-for-blender MCP server on your side with BLENDER_HOST set to that host and BLENDER_PORT 9876. The addon socket has no authentication, so only ever connect over my private tailnet, never a public address. First verify read-only by listing the objects in my current scene. Do not create, change or delete anything, and do not run arbitrary Python, until I ask.
+
+Help me finish this setup one step at a time, in plain words. If Blender isn't ready yet, walk me through installing the MCP for Blender addon, turning it on and starting its server. If <my-host> is still in this message, I haven't filled it in: it is the Tailscale name of the computer that runs Blender, such as alex-pc.alex.ts.net. Ask me for it before you build anything, and help me if I'm not sure. Names with alex are made-up examples, so never use them. You run in the cloud, so you can't reach an address that only works at home. If you can't connect, help me set up Tailscale on that device or on another computer in my home. Never leave it open to the internet without a login. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

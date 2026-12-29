@@ -12,10 +12,12 @@ Free weather forecasts, air quality and historical weather, no API key.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named open-meteo using the free Open-Meteo API at https://api.open-meteo.com/v1, no key needed. Verify by fetching today's forecast for a city I name: high, low, rain chance and wind. Then answer weather, air quality (air-quality-api.open-meteo.com) and historical weather questions. Say the timezone you used and never invent numbers the API did not return.
+
+Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

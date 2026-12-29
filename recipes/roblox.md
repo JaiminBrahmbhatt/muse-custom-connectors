@@ -12,10 +12,12 @@ Read-only Roblox lookup: search users, followers, following, friends and games.
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a custom connector named roblox using Roblox's public APIs, no login or key. Verify read-only by looking up a username I name: display name, account age, follower/following/friend counts and their games. Then answer questions about users and games from public data only. Never log in as me, send friend requests, messages or trades, and slow down if rate limited.
+
+Help me finish this setup one step at a time, in plain words. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety

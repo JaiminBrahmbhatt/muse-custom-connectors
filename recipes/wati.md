@@ -11,10 +11,12 @@ WhatsApp business workspace and Astra agents: contacts, conversations, leads, ca
 
 ## Setup prompt
 
-Copy this into Muse, filling in any `<...>` values first. Enter credentials only in the secure form Muse shows, never in chat.
+Copy this into Muse. If a `<...>` part is left in, Muse asks you for it. Enter credentials only in the secure form Muse shows, never in chat.
 
 ```text
 Create a Custom Connector named wati: remote streamable HTTP, URL https://mcp.wati.io/mcp, OAuth sign-in. After connecting, list the tools and show me what you can read. Do not send any message without showing me the exact text first.
+
+Help me finish this setup one step at a time, in plain words. When it's time to sign in, send me the secure sign-in link and tell me what I'm allowing. If something fails, tell me why in plain words and what to try next. Once it works, suggest two things I can ask you.
 ```
 
 ## Safety
