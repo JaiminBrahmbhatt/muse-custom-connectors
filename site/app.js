@@ -34,7 +34,10 @@
     if (Object.hasOwn(data, id)) return {...data[id], id};
     return {id, official: true, title: nameOf(row), does: lineOf(row), ask: '', prompt: `Connect my ${nameOf(row)} account`};
   };
-  const fromHash = () => { try { return info(decodeURIComponent(location.hash.slice(1))); } catch { return null; } };
+  const pathOf = id => `/connectors/${encodeURIComponent(id)}/`;
+  const fromPath = () => { const m = location.pathname.match(/^\/connectors\/([^/]+)\/?$/); try { return m ? info(decodeURIComponent(m[1])) : null; } catch { return null; } };
+  // Old links used /#immich. Move them to the path form, once, without adding a history entry.
+  if (location.hash.length > 1) { try { const old = info(decodeURIComponent(location.hash.slice(1))); if (old) history.replaceState(null, '', pathOf(old.id)); } catch {} }
   const over = () => dialog.matches(':modal');
   let current, pushed = false;
 
@@ -58,7 +61,7 @@
     swap.hidden = !/<[^>]+>/.test(c.prompt);
     fail.hidden = true;
     source.hidden = !c.prompt || !c.source; source.firstElementChild.href = c.source || '#';
-    const full = $('.fullpage'); full.hidden = !!c.official; full.firstElementChild.href = `connectors/${c.id}/`;
+    const full = $('.fullpage'); full.hidden = false; full.firstElementChild.href = pathOf(c.id);
     rows.forEach(r => { const on = r.dataset.id === c.id; r.classList.toggle('chosen', on); const a = r.querySelector('a'); if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     dialog.querySelectorAll('*').forEach(n => { if (n.scrollTop) n.scrollTop = 0; });
   };
@@ -70,7 +73,7 @@
 
   // The address holds the open connector, so each one can be linked to. On a narrow screen Back closes it.
   const sync = () => {
-    const c = fromHash();
+    const c = fromPath();
     if (wide.matches) {
       if (over()) dialog.close();
       dialog.open = true; dialog.setAttribute('role', 'region');
@@ -87,9 +90,9 @@
   };
   let place = null;
   const show = (id, how = {}) => {
-    if (!wide.matches) { pushed = true; place = scrollY; location.hash = id; return; }
+    if (!wide.matches) { pushed = true; place = scrollY; history.pushState(null, '', pathOf(id)); sync(); return; }
     const from = byId.get(id).querySelector('.tile').getBoundingClientRect();
-    history.replaceState(null, '', `#${encodeURIComponent(id)}`);
+    history.replaceState(null, '', pathOf(id));
     fill(info(id));
     if (how.keyboard) title.focus({preventScroll: true});
     // The logo travels from the list to its place beside it.
@@ -97,8 +100,8 @@
     if (!still.matches && !how.keyboard) tile.animate([{transform: `translate(${from.x - to.x}px, ${from.y - to.y}px) scale(${from.width / to.width})`, transformOrigin: '0 0'}, {transform: 'none', transformOrigin: '0 0'}], {duration: 410, easing: 'cubic-bezier(.24, 1, .4, 1)'});
   };
 
-  // Going back to an address like #connectors would scroll to it, so return to where the visitor was.
-  addEventListener('hashchange', () => {
+  // Back closes the sheet on a narrow screen; return to where the visitor was.
+  addEventListener('popstate', () => {
     sync();
     if (!over() && place !== null) {
       const top = place; place = null;
@@ -108,8 +111,8 @@
   });
   wide.addEventListener('change', sync);
   dialog.addEventListener('close', () => {
-    if (wide.matches || !fromHash()) return;
-    if (pushed) history.back(); else history.replaceState(null, '', location.pathname + location.search);
+    if (wide.matches || !fromPath()) return;
+    if (pushed) history.back(); else history.replaceState(null, '', '/');
   });
   $('.close button').addEventListener('click', () => dialog.close());
   // The whole row opens its connector, not just the words in it.
@@ -144,7 +147,7 @@
   });
   // Share the direct link to this connector. Phones get the share sheet; elsewhere the link is copied.
   share.addEventListener('click', async () => {
-    const url = current.official ? `${location.origin}${location.pathname}#${encodeURIComponent(current.id)}` : `${location.origin}/connectors/${encodeURIComponent(current.id)}/`;
+    const url = `${location.origin}/connectors/${encodeURIComponent(current.id)}/`;
     if (navigator.share) {
       try { await navigator.share({title: `${current.title} for Muse`, text: current.does, url}); return; }
       catch (e) { if (e.name === 'AbortError') return; }
