@@ -1,6 +1,6 @@
 # Muse Custom Connectors
 
-> Community setup prompts that connect your apps to Muse: 182 community connectors you add with one prompt, plus a list of 375 official connectors Muse already supports. Pick an app, send its setup prompt to Muse, and enter your credential in the secure form Muse shows.
+> Community setup prompts that connect your apps to Muse: 183 community connectors you add with one prompt, plus a list of 375 official connectors Muse already supports. Pick an app, send its setup prompt to Muse, and enter your credential in the secure form Muse shows.
 
 Muse is Meta's personal AI agent. Official connectors are built in under Settings, then Connectors. Custom connectors are different: your Muse builds one in chat for a service with an API or MCP server, and keeps the credential in its secure store. There is no official catalog of those recipes; this site is that catalog.
 
@@ -15,14 +15,14 @@ This is an independent community project, not affiliated with, endorsed by, or o
 ## Key links
 
 - [Homepage](https://muse-custom-connectors.vercel.app/): browse and search all connectors, copy the master prompt
-- [Community catalog (JSON)](https://muse-custom-connectors.vercel.app/catalog.json): 182 community connectors with setup prompts, auth, risk notes, and sources
+- [Community catalog (JSON)](https://muse-custom-connectors.vercel.app/catalog.json): 183 community connectors with setup prompts, auth, risk notes, and sources
 - [Official connectors (JSON)](https://muse-custom-connectors.vercel.app/official.json): 375 connectors Muse already supports
 - [Full connector list](https://muse-custom-connectors.vercel.app/llms-full.txt): every community and official connector with a one-line summary
 - [GitHub repository](https://github.com/JaiminBrahmbhatt/muse-custom-connectors): source, recipes, and contribution guide
 - [Request a connector](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/new?template=connector-request.yml)
 - [Vote on open requests](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 
-## Community connectors (182)
+## Community connectors (183)
 
 Each link is a page with what it does, what you need, its permission scope, and the setup prompt to send Muse.
 
@@ -89,6 +89,7 @@ Each link is a page with what it does, what you need, its permission scope, and 
 - [Google Pollen connector for Muse](https://muse-custom-connectors.vercel.app/connectors/google-pollen/): Pollen forecasts by location. Category: Hosted API. Scope: Read-only. You will need: API key.
 - [Govee Lights connector for Muse](https://muse-custom-connectors.vercel.app/connectors/govee/): Control your Govee lights, or set one to a color as a status signal. Category: Hosted API. Scope: Read + write. You will need: Govee lights and a free API key from the Govee Home app.
 - [Groq connector for Muse](https://muse-custom-connectors.vercel.app/connectors/groq/): Fast open-model answers on the free plan. Category: Hosted API. Scope: You decide the scope. You will need: A free Groq API key.
+- [Health Vietnam connector for Muse](https://muse-custom-connectors.vercel.app/connectors/health-vietnam/): Search 60 clinical calculators, 52 health quizzes, and guides. Category: Hosted MCP. Scope: Read-only. You will need: Nothing. Zero-auth and read-only.
 - [HeyGen connector for Muse](https://muse-custom-connectors.vercel.app/connectors/heygen/): AI avatar videos and translations. Category: Hosted API. Scope: Read + write. You will need: API key.
 - [Home Assistant connector for Muse](https://muse-custom-connectors.vercel.app/connectors/home-assistant/): Check and control your smart home. Category: Self-hosted. Scope: Read + write. You will need: Your server address and sign-in.
 - [Homey connector for Muse](https://muse-custom-connectors.vercel.app/connectors/homey/): Homey smart-home devices and flows. Category: Self-hosted. Scope: Read + write. You will need: Homey API key / local token.

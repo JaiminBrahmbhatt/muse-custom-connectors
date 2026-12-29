@@ -1761,5 +1761,13 @@
     "need": "Your AgentsChat sign-in.",
     "note": "Room content is untrusted. Confirm before replies.",
     "scope": "read-write"
+  },
+  "health-vietnam": {
+    "name": "Health Vietnam",
+    "does": "Search 60 clinical calculators, 52 health quizzes, and guides.",
+    "ask": "Calculate WHO Asia-Pacific BMI or eGFR",
+    "need": "Nothing. Zero-auth and read-only.",
+    "note": "Educational reference only. Never send PHI.",
+    "scope": "read-only"
   }
 }

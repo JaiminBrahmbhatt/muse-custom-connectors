@@ -1,7 +1,7 @@
 [
   {"words": "fitness workout exercise gym training", "apps": ["garmin", "oura", "Peloton", "Apple Health", "Health Connect", "FitXR", "MoveMate", "Workouter", "Body Trainer", "Withings", "freddy.coach"]},
   {"words": "running cycling steps", "apps": ["garmin", "Flow State Endurance", "Apple Health", "Health Connect"]},
-  {"words": "health heart doctor", "apps": ["garmin", "oura", "Apple Health", "Health Connect", "HealthEx", "Function Health", "Withings", "Zocdoc"]},
+  {"words": "health heart doctor", "apps": ["garmin", "oura", "Apple Health", "Health Connect", "HealthEx", "Function Health", "Withings", "Zocdoc", "health-vietnam"]},
   {"words": "sleep tired", "apps": ["garmin", "oura", "Eight Sleep", "Apple Health"]},
   {"words": "movies movie film cinema tv show series streaming watch", "apps": ["jellyfin", "plex", "seerr", "Fandango", "Ticketmaster"]},
   {"words": "music songs playlist artist", "apps": ["navidrome", "beatoven", "Spotify", "Apple Music"]},
