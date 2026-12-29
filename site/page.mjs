@@ -14,6 +14,7 @@ import {TextInput} from '@astryxdesign/core/TextInput';
 import {ToggleButton} from '@astryxdesign/core/ToggleButton';
 
 const h = React.createElement;
+const LEGAL = 'Not affiliated with Meta or the apps shown. Meta doesn’t review custom connectors, so check each one before installing.';
 const noop = () => {};
 const svg = (...paths) => h('svg', {viewBox: '0 0 24 24', width: 20, height: 20, fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true}, ...paths);
 const halfMoon = svg(h('circle', {key: 1, cx: 12, cy: 12, r: 9}), h('path', {key: 2, d: 'M12 3v18a9 9 0 0 0 0-18z', fill: 'currentColor'}));
@@ -150,12 +151,12 @@ const Details = ({c, near = []}) => {
           h('section', {className: 'near', hidden: !near.length, 'aria-labelledby': 'near-title'},
             h(Heading, {level: 3, id: 'near-title'}, 'Similar apps'),
             h('ul', {role: 'list'}, near.map(([id, o]) => h(Near, {key: id, id, c: o})))),
-          h('p', {className: 'legal'}, 'Not affiliated with Meta or the apps shown. Meta doesn’t review custom connectors, so check each one before installing.'))),
+          h('p', {className: 'legal'}, LEGAL))),
     }));
 };
 
 const Footer = () => h('footer', null, h('div', {className: 'wrap'}, h(Text, {as: 'p', display: 'block', color: 'secondary', type: 'supporting'},
-  'Not affiliated with Meta or the apps shown. Meta doesn’t review custom connectors, so check each one before installing.'),
+  LEGAL),
   h('a', {className: 'pill pill-action sponsor', href: 'https://github.com/sponsors/JaiminBrahmbhatt', target: '_blank', rel: 'noopener'}, heartIcon, 'Sponsor')));
 
 // A connector's own page: the same details as on the list page. On a wide screen app.js then brings in the rest of the site around it.

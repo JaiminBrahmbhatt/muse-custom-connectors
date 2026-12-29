@@ -1,8 +1,6 @@
 @font-face { font-family: Figtree; src: url(/fonts/figtree-v1.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
 /* Page layout. Colors, corners and controls come from the Astryx theme in use. */
 :root { --ink: var(--color-text-primary); --soft: var(--color-text-secondary); --line: var(--color-border);
-  /* Design tokens: reuse these instead of one-off sizes so lists, sheets and tabs stay in sync. */
-  --tile-size: 56px; --tile-radius: 14px; --tile-logo-fill: 80%;
   --ease: cubic-bezier(.24, 1, .4, 1); /* Astryx's standard curve */
   --pill-radius: 99px; --pill-border: 1px solid var(--line); }
 [data-astryx-theme] {
@@ -244,7 +242,6 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 
 /* Shared pill: scope tags and row actions use the same shape. */
 .pill { display: inline-block; border: var(--pill-border); border-radius: var(--pill-radius); font-weight: 600; white-space: nowrap; }
-.pill-sm { padding: 1px 9px; font-size: 12.5px; vertical-align: 1px; }
 .pill-action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin-left: auto; flex: none; padding: 8px 16px; font-size: 15px; text-decoration: none; color: inherit; }
 .pill-action:hover { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-accent); }
 .official { display: inline-flex; align-items: center; gap: 4px; padding: 1px 9px 1px 6px; border-color: transparent; background: color-mix(in srgb, var(--color-text-accent) 12%, transparent); color: color-mix(in srgb, var(--color-text-accent) 75%, var(--ink)); font-size: 13px; line-height: 1.5; letter-spacing: 0; vertical-align: 1px; }
