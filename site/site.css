@@ -1,4 +1,4 @@
-@font-face { font-family: Figtree; src: url(fonts/figtree-v1.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: Figtree; src: url(/fonts/figtree-v1.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
 /* Page layout. Colors, corners and controls come from the Astryx theme in use. */
 :root { --ink: var(--color-text-primary); --soft: var(--color-text-secondary); --line: var(--color-border);
   /* Design tokens: reuse these instead of one-off sizes so lists, sheets and tabs stay in sync. */
@@ -153,8 +153,8 @@ dialog .astryx-layout-content { overflow-y: auto; }
 .close { display: none; }
 .sheet-top { display: flex; align-items: center; gap: 20px; }
 .sheet-top .tile { font-size: 38px; width: 88px; height: 88px; border-radius: 22px; }
-.sheet-top h2 { font-size: 36px; overflow-wrap: anywhere; }
-.sheet-top h2:focus { outline: 0; }
+.sheet-top :is(h1, h2) { font-size: 36px; line-height: 1.1; overflow-wrap: anywhere; }
+.sheet-top :is(h1, h2):focus { outline: 0; }
 .sheet-top p { margin-top: 6px; font-size: 18px; line-height: 1.4; }
 .try-asking { padding-top: 24px; }
 .try-asking > p { padding-bottom: 8px; font-size: 16px; }
@@ -162,6 +162,7 @@ dialog .astryx-layout-content { overflow-y: auto; }
 .try-asking article div:not(.astryx-chat-message-bubble) { align-items: flex-start; }
 .try-asking .astryx-chat-message-bubble { background: var(--color-accent); color: var(--color-on-accent); font-size: 17px; line-height: 1.4; }
 dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 32px; margin: 0 0 22px; }
+.setup dl > :is(:first-child, :last-child) { grid-column: 1 / -1; }
 dl dt { color: var(--ink); font-size: 17px; font-weight: 650; }
 dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 .prompt h3 { font-size: 17px; }
@@ -170,11 +171,24 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 26px 0 0; }
 .actions > * { min-height: 52px; padding-inline: 22px; font-size: 17px; }
 .setup { padding-top: 28px; }
-.ready { max-width: 60ch; padding-top: 24px; color: var(--soft); font-size: 16px; }
+.ready { padding-top: 28px; }
+.credit { color: var(--soft); }
+.credit a { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+.near { padding-top: 14px; }
+.near h3 { padding-bottom: 6px; font-size: 17px; }
+.near ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 20px; margin: 0 -6px; padding: 0; list-style: none; }
+.near a { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 8px 6px; border-radius: min(var(--radius-element), 16px); color: inherit; text-decoration: none; }
+.near a:hover { background: var(--color-overlay-hover); }
+.near .tile { width: 44px; height: 44px; border-radius: 11px; }
+.near a > span:last-child { min-width: 0; }
+.near b, .near b + span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.near b { font-size: 16px; font-weight: 650; line-height: 1.3; }
+.near b + span { color: var(--soft); font-size: 15px; line-height: 1.35; }
+.legal { display: none; }
 [data-act="share"] { min-width: 100px; }
 .paste { padding: 12px 0 0; color: var(--soft); font-size: 15px; line-height: 1.4; }
 .fail { padding: 12px 0 0; font-size: 15px; line-height: 1.4; }
-.source { padding: 12px 0; font-size: 16px; }
+.source { display: flex; flex-wrap: wrap; gap: 4px 20px; padding: 12px 0; font-size: 16px; }
 .source * { font-size: inherit; }
 
 @media (max-width: 960px) {
@@ -213,12 +227,15 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
   html:has(dialog[open]) { overflow: hidden; }
   .sheet { max-width: 680px; margin-inline: auto; padding: 0 18px calc(28px + env(safe-area-inset-bottom)); }
   .close { position: sticky; top: 0; z-index: 2; display: block; margin-inline: -18px; padding: calc(10px + env(safe-area-inset-top)) 18px 10px; background: var(--color-background-body); }
-  .close button { min-height: 44px; font-size: 16px; }
-  .sheet-top { gap: 16px; padding-top: 10px; }
+  .close a { min-height: 44px; font-size: 16px; }
+  .sheet-top { gap: 16px; align-items: flex-start; padding-top: 10px; }
   .sheet-top .tile { font-size: 30px; width: 68px; height: 68px; border-radius: 17px; }
-  .sheet-top h2 { font-size: 28px; }
+  .sheet-top :is(h1, h2) { font-size: 28px; }
+  .legal { display: block; padding-top: 28px; color: var(--soft); font-size: 14px; line-height: 1.45; }
+  /* A connector's own page is already open, so it doesn't slide in. */
+  .solo dialog[open] { animation: none; }
 }
-@media (max-width: 520px) { dl { grid-template-columns: minmax(0, 1fr); } .actions > * { flex: 1 1 40%; } .actions > :first-child { flex-basis: 100%; } }
+@media (max-width: 520px) { dl, .near ul { grid-template-columns: minmax(0, 1fr); } .actions > * { flex: 1 1 40%; padding-inline: 10px; } .actions > :first-child { flex-basis: 100%; } }
 /* Phones get the logo alone. Its name stays for screen readers. */
 @media (max-width: 620px) { .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } dialog[open], .caret { animation: none !important; } .how li::after, .how h3 { transition: none; } }

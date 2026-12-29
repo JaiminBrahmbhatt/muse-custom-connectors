@@ -1,5 +1,4 @@
 (() => {
-  const data = JSON.parse(document.getElementById('data').textContent);
   // A logo that fails to load becomes a full letter tile, same as connectors without one.
   document.addEventListener('error', e => {
     const img = e.target;
@@ -8,6 +7,12 @@
     tile.style.background = ['#d9f5ef', '#dfe8ff', '#eae2ff', '#ffe1f3'][[...img.dataset.letter].reduce((n, ch) => n + ch.codePointAt(0), 0) % 4];
     tile.textContent = img.dataset.letter;
   }, true);
+  const HOME = 'Muse Custom Connectors: connect your apps to Muse';
+  const wide = matchMedia('(min-width: 861px)'), still = matchMedia('(prefers-reduced-motion: reduce)');
+  const start = () => {
+  const data = JSON.parse(document.getElementById('data').textContent);
+  // A connector's own page holds that one connector and no list.
+  const solo = document.documentElement.classList.contains('solo');
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const dialog = $('dialog'), input = $('.search input');
   const open = $('[data-act=open]'), copy = $('[data-act=copy]'), share = $('[data-act=share]'), fail = $('.fail'), title = $('#sheet-title');
@@ -25,29 +30,44 @@
   const paste = $('.paste');
 
   // The list. A wide screen shows the chosen app beside it; a narrow one opens the app over the page.
-  const wide = matchMedia('(min-width: 861px)'), still = matchMedia('(prefers-reduced-motion: reduce)');
-  const list = $('.list'), rows = [...list.children], byId = new Map(rows.map(r => [r.dataset.id, r]));
+  const list = $('.list'), rows = [...(list?.children ?? [])], byId = new Map(rows.map(r => [r.dataset.id, r]));
   const parts = row => row.querySelectorAll('a > span'), nameOf = row => row.querySelector('.name').textContent, lineOf = row => parts(row)[1].textContent;
   const info = id => {
-    const row = byId.get(id);
-    if (!row) return null;
-    if (Object.hasOwn(data, id)) return {...data[id], id};
-    return {id, official: true, title: nameOf(row), does: lineOf(row), ask: '', prompt: `Connect my ${nameOf(row)} account`};
+    const row = byId.get(id), known = Object.hasOwn(data, id) ? data[id] : null;
+    if (known?.title) return {...known, id};
+    return row ? {id, official: true, title: nameOf(row), does: lineOf(row), about: lineOf(row), ask: '', prompt: `Connect my ${nameOf(row)} account`, near: known?.near} : null;
   };
   const pathOf = id => `/connectors/${encodeURIComponent(id)}/`;
   const fromPath = () => { const m = location.pathname.match(/^\/connectors\/([^/]+)\/?$/); try { return m ? info(decodeURIComponent(m[1])) : null; } catch { return null; } };
   // Old links used /#immich. Move them to the path form, once, without adding a history entry.
   if (location.hash.length > 1) { try { const old = info(decodeURIComponent(location.hash.slice(1))); if (old) history.replaceState(null, '', pathOf(old.id)); } catch {} }
   const over = () => dialog.matches(':modal');
+  const named = () => { const c = fromPath(); document.title = c ? `${c.title} connector for Muse` : HOME; };
   let current, pushed = false;
 
   const fill = c => {
     current = c;
     title.textContent = c.title;
     dialog.querySelectorAll('[data-f]').forEach(n => { n.textContent = c[n.dataset.f] ?? ''; });
-    const from = byId.get(c.id).querySelector('.tile'), tile = $('.sheet .tile');
-    tile.style.background = from.style.background; tile.replaceChildren(...[...from.childNodes].map(n => n.cloneNode(true)));
-    tile.querySelector('img')?.removeAttribute('loading');
+    const paint = (tile, id) => {
+      const from = byId.get(id).querySelector('.tile');
+      tile.style.background = from.style.background; tile.replaceChildren(...[...from.childNodes].map(n => n.cloneNode(true)));
+      tile.querySelector('img')?.removeAttribute('loading');
+      return tile;
+    };
+    if (!solo) {
+      paint($('.sheet .tile'), c.id);
+      const near = (c.near ?? []).filter(id => byId.has(id)), make = (tag, kids) => { const n = document.createElement(tag); n.append(...kids); return n; };
+      $('.near').hidden = !near.length;
+      $('.near ul').replaceChildren(...near.map(id => {
+        const tile = document.createElement('span'); tile.className = 'tile';
+        const a = make('a', [paint(tile, id), make('span', [make('b', [nameOf(byId.get(id))]), make('span', [lineOf(byId.get(id))])])]);
+        a.href = pathOf(id); a.dataset.id = id;
+        return make('li', [a]);
+      }));
+    }
+    // An app with nothing to say about permissions doesn't show the heading.
+    $('.setup [data-f=scope]').closest('dd').parentElement.hidden = !c.scope;
     $('.try-asking').hidden = !c.ask;
     $('.sheet .official').hidden = $('.ready').hidden = !c.official; $('.setup').hidden = c.official;
     label(open, !c.prompt ? 'Read the source' : apple ? 'Copy and open Muse' : c.official ? 'Connect in Muse' : 'Open in Muse');
@@ -58,76 +78,14 @@
     paste.hidden = !phone || !c.prompt;
     undone(copy, 'Copy prompt'); undone(share, 'Share');
     copy.hidden = c.official || !c.prompt; $('.prompt').hidden = !c.prompt;
-    swap.hidden = !/<[^>]+>/.test(c.prompt);
+    swap.firstElementChild.hidden = !/<[^>]+>/.test(c.prompt);
     fail.hidden = true;
-    source.hidden = !c.prompt || !c.source; source.firstElementChild.href = c.source || '#';
-    const full = $('.fullpage'); full.hidden = false; full.firstElementChild.href = pathOf(c.id);
+    source.firstElementChild.hidden = !c.prompt || !c.source; source.firstElementChild.href = c.source || '#';
+    const credit = $('.credit'); credit.hidden = !c.credit; credit.textContent = c.creditUrl ? '' : c.credit ?? '';
+    if (c.creditUrl) credit.append(Object.assign(document.createElement('a'), {href: c.creditUrl, target: '_blank', rel: 'noopener', textContent: c.credit}));
     rows.forEach(r => { const on = r.dataset.id === c.id; r.classList.toggle('chosen', on); const a = r.querySelector('a'); if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     dialog.querySelectorAll('*').forEach(n => { if (n.scrollTop) n.scrollTop = 0; });
   };
-  // Bring the chosen row into view, for a link that points at one app.
-  const reveal = id => {
-    const row = byId.get(id).getBoundingClientRect();
-    if (row.top < $('.search').offsetHeight || row.bottom > $('footer').getBoundingClientRect().top) scrollTo({top: scrollY + row.top - innerHeight * .4, behavior: 'instant'});
-  };
-
-  // The address holds the open connector, so each one can be linked to. On a narrow screen Back closes it.
-  const sync = () => {
-    const c = fromPath();
-    if (wide.matches) {
-      if (over()) dialog.close();
-      dialog.open = true; dialog.setAttribute('role', 'region');
-      fill(c ?? current ?? info(rows.find(r => Object.hasOwn(data, r.dataset.id)).dataset.id));
-      if (c) reveal(c.id);
-      return;
-    }
-    dialog.removeAttribute('role');
-    if (!over()) dialog.open = false;
-    if (!c) { pushed = false; if (over()) dialog.close(); return; }
-    fill(c);
-    if (!over()) dialog.showModal();
-    title.focus({preventScroll: true});
-  };
-  let place = null;
-  const show = (id, how = {}) => {
-    if (!wide.matches) { pushed = true; place = scrollY; history.pushState(null, '', pathOf(id)); sync(); return; }
-    const from = byId.get(id).querySelector('.tile').getBoundingClientRect();
-    history.replaceState(null, '', pathOf(id));
-    fill(info(id));
-    if (how.keyboard) title.focus({preventScroll: true});
-    // The logo travels from the list to its place beside it.
-    const tile = $('.sheet .tile'), to = tile.getBoundingClientRect();
-    if (!still.matches && !how.keyboard) tile.animate([{transform: `translate(${from.x - to.x}px, ${from.y - to.y}px) scale(${from.width / to.width})`, transformOrigin: '0 0'}, {transform: 'none', transformOrigin: '0 0'}], {duration: 410, easing: 'cubic-bezier(.24, 1, .4, 1)'});
-  };
-
-  // Back closes the sheet on a narrow screen; return to where the visitor was.
-  addEventListener('popstate', () => {
-    sync();
-    if (!over() && place !== null) {
-      const top = place; place = null;
-      const stay = () => scrollTo({top, behavior: 'instant'});
-      stay(); requestAnimationFrame(stay);
-    }
-  });
-  wide.addEventListener('change', sync);
-  dialog.addEventListener('close', () => {
-    if (wide.matches || !fromPath()) return;
-    if (pushed) history.back(); else history.replaceState(null, '', '/');
-  });
-  $('.close button').addEventListener('click', () => dialog.close());
-  // The whole row opens its connector, not just the words in it.
-  list.addEventListener('click', e => {
-    const row = e.target.closest('li');
-    if (!row || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    e.preventDefault(); show(row.dataset.id, {keyboard: e.detail === 0});
-  });
-  list.addEventListener('keydown', e => {
-    const step = {ArrowDown: 'nextElementSibling', ArrowUp: 'previousElementSibling'}[e.key];
-    if (!step) return;
-    let row = e.target.closest('li')[step];
-    while (row && !row.offsetHeight) row = row[step];
-    e.preventDefault(); row?.querySelector('a').focus();
-  });
   // Copy before the app takes over. This way finishes at once; the newer way can be cut off by the switch, so it is the backup.
   const copyNow = (text, from) => {
     const put = e => { e.preventDefault(); e.clipboardData.setData('text/plain', text); };
@@ -156,6 +114,86 @@
     catch { blocked('Copy the link from your browser’s address bar instead.'); }
   });
 
+  if (solo) {
+    fill(fromPath());
+    $('meta[name=theme-color]').content = getComputedStyle(document.body).backgroundColor;
+    return;
+  }
+
+  // Bring the chosen row into view, for a link that points at one app.
+  const reveal = id => {
+    const row = byId.get(id).getBoundingClientRect();
+    if (row.top < $('.search').offsetHeight || row.bottom > $('footer').getBoundingClientRect().top) scrollTo({top: scrollY + Math.max(row.top - innerHeight * .4, $('.split').getBoundingClientRect().top), behavior: 'instant'});
+  };
+
+  // The address holds the open connector, so each one can be linked to. On a narrow screen Back closes it.
+  const sync = () => {
+    const c = fromPath();
+    named();
+    if (wide.matches) {
+      if (over()) dialog.close();
+      dialog.open = true; dialog.setAttribute('role', 'region');
+      fill(c ?? current ?? info(rows.find(r => data[r.dataset.id]?.title).dataset.id));
+      if (c) reveal(c.id);
+      return;
+    }
+    dialog.removeAttribute('role');
+    if (!over()) dialog.open = false;
+    if (!c) { pushed = false; if (over()) dialog.close(); return; }
+    fill(c);
+    if (!over()) dialog.showModal();
+    title.focus({preventScroll: true});
+  };
+  let place = null;
+  const show = (id, how = {}) => {
+    if (!wide.matches) { pushed = true; place = scrollY; history.pushState(null, '', pathOf(id)); sync(); return; }
+    const from = byId.get(id).querySelector('.tile').getBoundingClientRect();
+    history.replaceState(null, '', pathOf(id));
+    fill(info(id)); named();
+    if (how.keyboard) title.focus({preventScroll: true});
+    // The logo travels from the list to its place beside it.
+    const tile = $('.sheet .tile'), to = tile.getBoundingClientRect();
+    if (!still.matches && !how.keyboard) tile.animate([{transform: `translate(${from.x - to.x}px, ${from.y - to.y}px) scale(${from.width / to.width})`, transformOrigin: '0 0'}, {transform: 'none', transformOrigin: '0 0'}], {duration: 410, easing: 'cubic-bezier(.24, 1, .4, 1)'});
+  };
+
+  // Back closes the sheet on a narrow screen; return to where the visitor was.
+  addEventListener('popstate', () => {
+    sync();
+    if (!over() && place !== null) {
+      const top = place; place = null;
+      const stay = () => scrollTo({top, behavior: 'instant'});
+      stay(); requestAnimationFrame(stay);
+    }
+  });
+  wide.addEventListener('change', sync);
+  dialog.addEventListener('close', () => {
+    if (wide.matches || !fromPath()) return;
+    if (pushed) history.back(); else { history.replaceState(null, '', '/'); named(); }
+  });
+  $('.close a').addEventListener('click', e => { e.preventDefault(); dialog.close(); });
+  // A similar app takes the place of the open one. Back still returns to the list.
+  $('.near').addEventListener('click', e => {
+    const a = e.target.closest('a');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    const id = a.dataset.id;
+    if (!wide.matches) { history.replaceState(null, '', pathOf(id)); sync(); return; }
+    show(id, {keyboard: true});
+    if (byId.get(id).offsetHeight) reveal(id);
+  });
+  // The whole row opens its connector, not just the words in it.
+  list.addEventListener('click', e => {
+    const row = e.target.closest('li');
+    if (!row || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault(); show(row.dataset.id, {keyboard: e.detail === 0});
+  });
+  list.addEventListener('keydown', e => {
+    const step = {ArrowDown: 'nextElementSibling', ArrowUp: 'previousElementSibling'}[e.key];
+    if (!step) return;
+    let row = e.target.closest('li')[step];
+    while (row && !row.offsetHeight) row = row[step];
+    e.preventDefault(); row?.querySelector('a').focus();
+  });
   // The master prompt asks Muse to pick connectors. It is too long for a link, so it is copied, then the page offers to open Muse.
   const master = $('[data-act=master]'), masterNote = $('.master-note'), masterText = $('.master .text');
   if (phone) { const a = masterNote.querySelector('a'); a.href = 'https://muse.ai/chat'; a.removeAttribute('target'); }
@@ -275,7 +313,7 @@
     const name = b.dataset.themeChoice, apply = () => { if (wanted === name) { root.dataset.astryxTheme = name; paint(); } };
     wanted = name; store('theme', name === 'muse' ? '' : name);
     if (name === 'muse' || $(`link[data-look=${name}]`)) return apply();
-    const link = Object.assign(document.createElement('link'), {rel: 'stylesheet', href: `themes/${name}.css`, onload: apply});
+    const link = Object.assign(document.createElement('link'), {rel: 'stylesheet', href: `/themes/${name}.css`, onload: apply});
     link.dataset.look = name; document.head.append(link);
   }));
   let wanted;
@@ -349,4 +387,20 @@
   new IntersectionObserver(([e]) => { seen = e.isIntersecting; watch(); }).observe(hero);
 
   filter(); paint(); sync(); watch();
+  };
+
+  start();
+  // On a wide screen, a connector's own page brings in the whole site and shows the connector beside the list, as a click there would.
+  const root = document.documentElement;
+  const settle = async () => {
+    if (!wide.matches || !root.classList.contains('solo')) return;
+    try {
+      const page = new DOMParser().parseFromString(await (await fetch('/')).text(), 'text/html');
+      if (!page.querySelector('.list') || !root.classList.contains('solo')) return;
+      document.body.replaceChildren(...page.body.childNodes);
+      root.classList.remove('solo');
+    } catch { return; } // offline: this page works on its own
+    start();
+  };
+  if (root.classList.contains('solo')) { settle(); wide.addEventListener('change', settle); }
 })();

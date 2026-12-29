@@ -108,40 +108,65 @@ const ThemeMenu = ({themes}) => h('div', {id: 'themes', popover: 'auto', role: '
     themes.map(t => h(ToggleButton, {key: t.slug, label: t.name, isPressed: t.slug === 'muse', 'data-theme-choice': t.slug, 'data-only': t.only,
       icon: h('span', {className: 'swatch', style: {background: `linear-gradient(135deg, ${t.body} 50%, ${t.accent} 50%)`}})}, t.name))));
 
-// One connector in full. On a wide screen it sits beside the list; on a phone it opens over the page. app.js fills it in.
-const Details = () => h(Dialog, {isOpen: false, onOpenChange: noop, width: 560, maxHeight: '100dvh', padding: 0, 'aria-labelledby': 'sheet-title'},
-  h(Layout, {
-    height: 'auto',
-    content: h(LayoutContent, {padding: 0},
-      h('div', {className: 'sheet'},
-        h('div', {className: 'close'}, h(Button, {label: 'Back to list', size: 'lg', icon: backIcon})),
-        h('div', {className: 'sheet-top'}, h('span', {className: 'tile'}),
-          h('div', null, h(Heading, {level: 2, id: 'sheet-title', tabIndex: -1}), h(Official, {hidden: true}), h(Text, {as: 'p', display: 'block', color: 'secondary', 'data-f': 'does'}))),
-        h('div', {className: 'try-asking'}, h(Text, {as: 'p', display: 'block', color: 'secondary'}, 'Then you can ask'),
-          h(ChatMessage, {sender: 'user'}, h(ChatMessageBubble, {'data-f': 'ask'}, ''))),
-        h('div', {className: 'actions'},
-          h(Button, {label: 'Open in Muse', variant: 'primary', size: 'lg', href: '#', target: '_blank', rel: 'noopener', 'data-act': 'open'}),
-          h(Button, {label: 'Copy prompt', size: 'lg', icon: copyIcon, 'data-act': 'copy'}),
-          h(Button, {label: 'Share', size: 'lg', icon: shareIcon, 'data-act': 'share'})),
-        h('p', {className: 'paste', hidden: true}),
-        h('p', {className: 'fail', role: 'status', hidden: true}),
-        h('p', {className: 'ready', hidden: true}, 'Muse already supports this app, so there is no prompt to set up. You can also find it in Muse under Settings, then Connectors. Availability varies by country and account, and this list isn’t from Meta.'),
-        h('div', {className: 'setup'},
-          h(MetadataList, {label: {position: 'top'}},
-            h(MetadataListItem, {label: 'You’ll need'}, h('span', {'data-f': 'need'})),
-            h(MetadataListItem, {label: 'Permissions'}, h('span', {'data-f': 'scope'})),
-            h(MetadataListItem, {label: 'Good to know'}, h('span', {'data-f': 'note'}))),
-          h('section', {className: 'prompt', 'aria-labelledby': 'prompt-title'},
-            h(Heading, {level: 3, id: 'prompt-title'}, 'Setup prompt'),
-            h(Text, {as: 'p', display: 'block', color: 'secondary', className: 'swap'}, 'Swap the parts in <brackets> for your own details.'),
-            h('div', {className: 'text', 'data-f': 'prompt', tabIndex: 0})),
-          h('p', {className: 'source'}, h(Link, {href: '#', target: '_blank', rel: 'noopener', hasUnderline: true}, 'Check the source')),
-          h('p', {className: 'source fullpage'}, h(Link, {href: '#', hasUnderline: true}, 'Full page for this connector'))))),
-  }));
+// One connector in full, and the only place its details are laid out. On a wide screen it sits beside the list; on a phone it
+// opens over the page. On the list page app.js fills it in; a connector's own page arrives filled in (c, near).
+const Near = ({id, c}) => h('li', null, h('a', {href: `/connectors/${id}/`, 'data-id': id}, h(Tile, {c, px: 44}), h('span', null, h('b', null, c.title), h('span', null, c.ask || c.does))));
+const Details = ({c, near = []}) => {
+  const f = name => ({'data-f': name, children: c?.[name] ?? ''}), item = (label, value, more) => h(MetadataListItem, {label, ...more}, value);
+  return h(Dialog, {isOpen: false, onOpenChange: noop, width: 560, maxHeight: '100dvh', padding: 0, 'aria-labelledby': 'sheet-title'},
+    h(Layout, {
+      height: 'auto',
+      content: h(LayoutContent, {padding: 0},
+        h('div', {className: 'sheet'},
+          h('div', {className: 'close'}, h(Button, {label: 'Back to list', size: 'lg', icon: backIcon, href: '/#connectors'})),
+          h('div', {className: 'sheet-top'}, c ? h(Tile, {c}) : h('span', {className: 'tile'}),
+            h('div', null, h(Heading, {level: 2, id: 'sheet-title', tabIndex: -1}, c?.title), h(Official, {hidden: !c?.official}), h(Text, {as: 'p', display: 'block', color: 'secondary', ...f('about')}))),
+          h('div', {className: 'try-asking', hidden: c && !c.ask}, h(Text, {as: 'p', display: 'block', color: 'secondary'}, 'Then you can ask'),
+            h(ChatMessage, {sender: 'user'}, h(ChatMessageBubble, f('ask')))),
+          h('div', {className: 'actions'},
+            h(Button, {label: c && !c.prompt ? 'Read the source' : c?.official ? 'Connect in Muse' : 'Open in Muse', variant: 'primary', size: 'lg', href: c ? c.prompt ? `https://muse.ai/?prompt=${encodeURIComponent(c.prompt)}` : c.source : '#', target: '_blank', rel: 'noopener', 'data-act': 'open'}),
+            h(Button, {label: 'Copy prompt', size: 'lg', icon: copyIcon, 'data-act': 'copy'}),
+            h(Button, {label: 'Share', size: 'lg', icon: shareIcon, 'data-act': 'share'})),
+          h('p', {className: 'paste', hidden: true}),
+          h('p', {className: 'fail', role: 'status', hidden: true}),
+          h('div', {className: 'ready', hidden: !c?.official},
+            h(MetadataList, {label: {position: 'top'}},
+              item('How to connect', 'Muse already supports this app, so there is no prompt to set up. Use the button above, or find it in Muse under Settings, then Connectors.'),
+              item('Signing in', 'If the app needs an account, sign in on its own page. Never paste a password or key into a chat.'),
+              item('Availability', 'Varies by country and account. This list isn’t from Meta.'))),
+          h('div', {className: 'setup', hidden: c?.official},
+            h(MetadataList, {label: {position: 'top'}},
+              item('You’ll need', h('span', f('need'))),
+              item('Permissions', h('span', f('scope'))),
+              item('Status', h('span', f('status'))),
+              item('Good to know', h('span', f('note')))),
+            h('section', {className: 'prompt', hidden: c && !c.prompt, 'aria-labelledby': 'prompt-title'},
+              h(Heading, {level: 3, id: 'prompt-title'}, 'Setup prompt'),
+              h(Text, {as: 'p', display: 'block', color: 'secondary', className: 'swap'}, h('span', {hidden: c && !/<[^>]+>/.test(c.prompt)}, 'Swap the parts in <brackets> for your own details. '), 'Enter keys only in the secure form Muse shows, never in a chat.'),
+              h('div', {className: 'text', tabIndex: 0, ...f('prompt')})),
+            h('p', {className: 'source'}, h(Link, {href: c?.source || '#', hidden: c && !(c.prompt && c.source), target: '_blank', rel: 'noopener', hasUnderline: true}, 'Check the source'),
+              h('span', {className: 'credit', hidden: !c?.credit}, c?.creditUrl ? h('a', {href: c.creditUrl, target: '_blank', rel: 'noopener'}, c.credit) : c?.credit)),
+          ),
+          h('section', {className: 'near', hidden: !near.length, 'aria-labelledby': 'near-title'},
+            h(Heading, {level: 3, id: 'near-title'}, 'Similar apps'),
+            h('ul', {role: 'list'}, near.map(([id, o]) => h(Near, {key: id, id, c: o})))),
+          h('p', {className: 'legal'}, 'Not affiliated with Meta or the apps shown. Meta doesn’t review custom connectors, so check each one before installing.'))),
+    }));
+};
+
+const Footer = () => h('footer', null, h('div', {className: 'wrap'}, h(Text, {as: 'p', display: 'block', color: 'secondary', type: 'supporting'},
+  'Not affiliated with Meta or the apps shown. Meta doesn’t review custom connectors, so check each one before installing.'),
+  h('a', {className: 'pill pill-action sponsor', href: 'https://github.com/sponsors/JaiminBrahmbhatt', target: '_blank', rel: 'noopener'}, heartIcon, 'Sponsor')));
+
+// A connector's own page: the same details as on the list page. On a wide screen app.js then brings in the rest of the site around it.
+export const Solo = ({c, near, count}) => h(React.Fragment, null,
+  h('main', null, h('section', {className: 'wrap', id: 'connectors', 'aria-labelledby': 'sheet-title'},
+    h('div', {className: 'split'}, h('div', {className: 'side'}, h('noscript', null, h('a', {href: '/#connectors'}, `See all ${count} connectors`))), h(Details, {c, near})))),
+  h(Footer));
 
 export const Page = ({connectors, all, themes, repo, master}) => h(React.Fragment, null,
   h('header', {className: 'top wrap'},
-    h('a', {className: 'brand', href: './'}, h('img', {src: 'favicon.svg', alt: '', width: 36, height: 36}), h('span', null, 'Muse Custom Connectors')),
+    h('a', {className: 'brand', href: '/'}, h('img', {src: '/favicon.svg', alt: '', width: 36, height: 36}), h('span', null, 'Muse Custom Connectors')),
     h('nav', null, h('a', {href: '#how'}, 'How it works'), h(IconButton, {label: 'GitHub repository', variant: 'ghost', size: 'lg', href: repo, icon: githubMark}),
       h(Button, {label: 'Theme', icon: halfMoon, size: 'lg', popoverTarget: 'themes'}))),
   h(ThemeMenu, {themes}),
@@ -160,12 +185,10 @@ export const Page = ({connectors, all, themes, repo, master}) => h(React.Fragmen
             h('p', {className: 'hint found', role: 'status', hidden: true}, h('span'), h('button', {type: 'button', className: 'as-link'}, 'Clear'))),
           h('div', {className: 'scroll'},
             h(List, {className: 'list short'}, all.map(([id, c]) =>
-              h(ListItem, {key: id, href: `connectors/${id}/`, 'data-id': id, 'data-keys': c.keys.trim() || undefined, 'data-more': c.ask ? c.does : undefined,
+              h(ListItem, {key: id, href: `/connectors/${id}/`, 'data-id': id, 'data-keys': c.keys.trim() || undefined, 'data-more': c.ask ? c.does : undefined,
                 label: h(React.Fragment, null, h('span', {className: 'name'}, c.title), c.official && h(React.Fragment, null, ' ', h(Official))), description: c.ask || c.does, startContent: h(Tile, {c, px: 44})}))),
             h('p', {className: 'all'}, h('button', {type: 'button', className: 'pill pill-action'}, `Show all ${all.length} apps`)),
             h('p', {className: 'none', hidden: true}, 'Nothing for that yet. Try an everyday word like music or money, or ',
               h(Link, {href: `${repo}/issues/new?template=connector-request.yml`, target: '_blank', rel: 'noopener', hasUnderline: true}, 'request it on GitHub'), '.'))),
         h(Details)))),
-  h('footer', null, h('div', {className: 'wrap'}, h(Text, {as: 'p', display: 'block', color: 'secondary', type: 'supporting'},
-    'Not affiliated with Meta or the apps shown. Meta doesn’t review custom connectors, so check each one before installing.'),
-    h('a', {className: 'pill pill-action sponsor', href: 'https://github.com/sponsors/JaiminBrahmbhatt', target: '_blank', rel: 'noopener'}, heartIcon, 'Sponsor'))));
+  h(Footer));
