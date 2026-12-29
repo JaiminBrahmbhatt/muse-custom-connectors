@@ -23,14 +23,17 @@
   const list = $('.list'), rows = [...list.children], byId = new Map(rows.map(r => [r.dataset.id, r]));
   const parts = row => row.querySelectorAll('a > span'), nameOf = row => row.querySelector('.name').textContent, lineOf = row => parts(row)[1].textContent;
   // Old links used /#immich. Send them to the full page, without adding a history entry.
+  const wide = matchMedia('(min-width: 1024px)');
+  let hashId = '';
   if (location.hash.length > 1) {
-    try { const old = decodeURIComponent(location.hash.slice(1)); if (byId.has(old)) { location.replace(`/connectors/${encodeURIComponent(old)}/`); return; } } catch {}
+    try { const old = decodeURIComponent(location.hash.slice(1)); if (byId.has(old)) hashId = old; } catch {}
+    if (hashId && !wide.matches) { location.replace(`/connectors/${encodeURIComponent(hashId)}/`); return; }
   }
   // Browsing state (search, expanded list, scroll) survives a trip to a connector page and back,
   // but a fresh visit starts clean. Back/forward navigation and the page's back link both count as returning.
   const returning = performance.getEntriesByType('navigation')[0]?.type === 'back_forward'
     || (() => { try { const f = sessionStorage.getItem('mcc-return'); sessionStorage.removeItem('mcc-return'); return !!f; } catch { return false; } })();
-  let saved = null;
+  let saved = null, expanded = false, hits = rows, last = '';
   try {
     if (returning) saved = JSON.parse(sessionStorage.getItem('mcc-browse') || 'null');
     else sessionStorage.removeItem('mcc-browse');
@@ -132,7 +135,7 @@
   input.addEventListener('input', filter);
   input.addEventListener('keydown', e => {
     if (e.key === 'ArrowDown' && hits.length) { e.preventDefault(); hits[0].querySelector('a').focus(); }
-    if (e.key === 'Enter' && input.value.trim() && hits.length) { saveState(); location.href = hits[0].querySelector('a').href; }
+    if (e.key === 'Enter' && input.value.trim() && hits.length) { saveState(); if (wide.matches) showDetail(hits[0].dataset.id, true); else location.href = hits[0].querySelector('a').href; }
   });
   tries.addEventListener('click', e => { if (e.target.tagName === 'BUTTON') { input.value = e.target.textContent; filter(); } });
   found.querySelector('button').addEventListener('click', () => { input.value = ''; filter(); input.focus({preventScroll: true}); });
@@ -236,6 +239,59 @@
   document.addEventListener('visibilitychange', watch);
   still.addEventListener('change', watch);
   new IntersectionObserver(([e]) => { seen = e.isIntersecting; watch(); }).observe(hero);
+
+
+  // Wide screens: side-by-side list and detail. The panel embeds the connector's full page content,
+  // and the address bar carries its path, so share, reload and search engines all land on the page.
+  const detail = $('.detail'), detailBody = $('.detail-body'), detailEmpty = $('.detail-empty');
+  let current = '';
+  const markCurrent = () => rows.forEach(r => r.dataset.id === current ? r.setAttribute('aria-current', 'true') : r.removeAttribute('aria-current'));
+  const closeDetail = push => {
+    current = ''; detailBody.hidden = true; detailBody.innerHTML = ''; detailEmpty.hidden = false; markCurrent();
+    if (push) history.pushState(null, '', '/');
+  };
+  const showDetail = async (id, push) => {
+    if (!byId.has(id)) return;
+    current = id; markCurrent();
+    if (push) history.pushState(null, '', `/connectors/${encodeURIComponent(id)}/`);
+    detailEmpty.hidden = true; detailBody.hidden = false;
+    detailBody.innerHTML = '<p class="muted">Loading…</p>';
+    try {
+      const html = await (await fetch(`/connectors/${encodeURIComponent(id)}/`)).text();
+      if (current !== id) return;
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      const main = doc.querySelector('main');
+      main.querySelectorAll('script').forEach(n => n.remove());
+      main.querySelectorAll('[src],[href]').forEach(n => {
+        for (const a of ['src', 'href']) { const v = n.getAttribute(a); if (v?.startsWith('../../')) n.setAttribute(a, '/' + v.slice(6)); }
+      });
+      detailBody.innerHTML = '<button type="button" class="detail-close" aria-label="Close details">✕</button>' + main.innerHTML;
+      detail.scrollTop = 0;
+    } catch { if (current === id) detailBody.innerHTML = `<p>Could not load. <a href="/connectors/${encodeURIComponent(id)}/">Open the full page</a>.</p>`; }
+  };
+  list.addEventListener('click', e => {
+    const a = e.target.closest('a'); if (!a || !wide.matches || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault(); saveState(); showDetail(a.closest('li').dataset.id, true);
+  });
+  detail.addEventListener('click', async e => {
+    if (e.target.closest('.detail-close')) return closeDetail(true);
+    const rel = e.target.closest('a[href^="/connectors/"]');
+    if (rel && wide.matches) { const id = decodeURIComponent(rel.getAttribute('href').split('/')[2]); if (byId.has(id)) { e.preventDefault(); showDetail(id, true); return; } }
+    if (e.target.id === 'copy') { try { await navigator.clipboard.writeText(detailBody.querySelector('#prompt').textContent); e.target.textContent = 'Copied'; } catch { e.target.textContent = 'Select the prompt and copy it'; } }
+    if (e.target.id === 'share') {
+      const url = location.href;
+      if (navigator.share) { try { await navigator.share({title: document.title, url}); return; } catch (err) { if (err.name === 'AbortError') return; } }
+      try { await navigator.clipboard.writeText(url); e.target.textContent = 'Link copied'; } catch { e.target.textContent = 'Copy the link from the address bar'; }
+    }
+  });
+  addEventListener('popstate', () => {
+    const m = location.pathname.match(/^\/connectors\/([^/]+)\/$/);
+    if (m && wide.matches) showDetail(decodeURIComponent(m[1]), false);
+    else if (!m) closeDetail(false);
+    else location.reload();
+  });
+  wide.addEventListener('change', () => { if (!wide.matches && current) location.href = `/connectors/${encodeURIComponent(current)}/`; });
+  if (hashId && wide.matches) { history.replaceState(null, '', `/connectors/${encodeURIComponent(hashId)}/`); showDetail(hashId, false); }
 
   filter(); paint(); watch();
   if (saved?.y) { const y = saved.y; scrollTo({top: y, behavior: 'instant'}); requestAnimationFrame(() => scrollTo({top: y, behavior: 'instant'})); }
