@@ -155,15 +155,12 @@ if (c) reveal(c.id);
 return;
 }
 dialog.removeAttribute('role');
-if (!over()) dialog.open = false;
-if (!c) { pushed = false; if (over()) dialog.close(); return; }
-fill(c);
-if (!over()) dialog.showModal();
-title.focus({preventScroll: true});
+dialog.open = false;
+pushed = false;
 };
 let place = null;
 const show = (id, how = {}) => {
-if (!wide.matches) { pushed = true; place = scrollY; history.pushState(null, '', pathOf(id)); sync(); return; }
+if (!wide.matches) { location.href = pathOf(id); return; }
 const from = byId.get(id).querySelector('.tile').getBoundingClientRect();
 history.replaceState(null, '', pathOf(id));
 fill(info(id)); named();
@@ -184,19 +181,17 @@ dialog.addEventListener('close', () => {
 if (wide.matches || !fromPath()) return;
 if (pushed) history.back(); else { history.replaceState(null, '', '/'); named(); }
 });
-$('.close a').addEventListener('click', e => { e.preventDefault(); dialog.close(); });
 $('.near').addEventListener('click', e => {
 const a = e.target.closest('a');
-if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+if (!a || e.metaKey || e.ctrlKey || e.shiftKey || !wide.matches) return;
 e.preventDefault();
 const id = a.dataset.id;
-if (!wide.matches) { history.replaceState(null, '', pathOf(id)); sync(); return; }
 show(id, {keyboard: true});
 if (byId.get(id).offsetHeight) reveal(id);
 });
 list.addEventListener('click', e => {
 const row = e.target.closest('li');
-if (!row || e.metaKey || e.ctrlKey || e.shiftKey) return;
+if (!row || e.metaKey || e.ctrlKey || e.shiftKey || !wide.matches) return;
 e.preventDefault(); show(row.dataset.id, {keyboard: e.detail === 0});
 });
 list.addEventListener('keydown', e => {

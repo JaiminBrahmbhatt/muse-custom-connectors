@@ -20,6 +20,7 @@ What changed, newest first.
 - Connector popups and pages now show the same details.
 - Connector popups now show the same header as connector pages.
 - Popups and pages now use the same theme colors and background.
+- Connector pages now use one shared layout everywhere.
 
 [FIXES]
 - Fixed Sapling pricing and the Health Vietnam tool count.
