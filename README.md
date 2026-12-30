@@ -127,6 +127,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Loops](recipes/loops.md) | Hosted API | API key | Community recipe, unverified |
 | [macro102 textbook](recipes/macro102.md) | Hosted MCP | None, public and read-only | Academic project |
 | [Magnify](recipes/magnify.md) | Hosted MCP | OAuth sign-in on Magnify, no API key | Community recipe, unverified |
+| [MartLLM](recipes/martllm.md) | Hosted MCP | OAuth sign-in on MartLLM's own page through Muse's secure sign-in flow, or a dedicated spend-capped API key collected only through the secure flow. Public endpoint needs no account. | Community recipe, unverified |
 | [Mastodon](recipes/mastodon.md) | Hosted API | Access token | Community recipe, unverified |
 | [Mealie](recipes/mealie.md) | Self-hosted | API token through the secure flow | Community recipe, unverified |
 | [Mem0](recipes/mem0.md) | Hosted API | API key | Community recipe, unverified |
