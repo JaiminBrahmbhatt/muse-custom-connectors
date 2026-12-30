@@ -18,6 +18,7 @@ What changed, newest first.
 - Made the header the same on every page.
 - Cleaned up the header.
 - Connector popups and pages now show the same details.
+- Connector popups now show the same header as connector pages.
 
 [FIXES]
 - Fixed Sapling pricing and the Health Vietnam tool count.

@@ -101,7 +101,7 @@ const Hero = ({connectors, master}) => {
       h('ol', null, STEPS.map(([title, text], i) => h('li', {key: title, className: i < 2 ? 'past' : 'past on'}, h(Heading, {level: 3}, title), h(Text, {as: 'p', display: 'block', color: 'secondary'}, text))))));
 };
 
-const ThemeMenu = ({themes}) => h('div', {id: 'themes', popover: 'auto', role: 'dialog', 'aria-label': 'Theme'},
+const ThemeMenu = ({themes, id = 'themes'}) => h('div', {id, className: 'themes', popover: 'auto', role: 'dialog', 'aria-label': 'Theme'},
   h('div', {className: 'modes', role: 'group', 'aria-label': 'Light or dark'},
     [['', 'Auto'], ['light', 'Light'], ['dark', 'Dark']].map(([value, label]) =>
       h('button', {key: value, type: 'button', 'aria-pressed': !value, 'data-mode-choice': value}, label))),
@@ -111,27 +111,28 @@ const ThemeMenu = ({themes}) => h('div', {id: 'themes', popover: 'auto', role: '
 
 // The one header every page shares: brand, How it works, Connectors, Changelog, GitHub, Theme.
 // Only the active link's underline differs between pages.
-export const Header = ({themes, repo, active, home}) => h(React.Fragment, null,
-  h('header', {className: 'top wrap'},
+export const Header = ({themes, repo, active, home, menuId = 'themes', className}) => h(React.Fragment, null,
+  h('header', {className: `top wrap${className ? ` ${className}` : ''}`},
     h('a', {className: 'brand', href: '/'}, h('img', {src: '/favicon.svg', alt: '', width: 36, height: 36}), h('span', null, 'Muse Custom Connectors')),
     h('nav', null,
       h('a', {href: home ? '#how' : '/#how', 'aria-current': active === 'how' ? 'page' : undefined}, 'How it works'),
       h('a', {href: home ? '#connectors' : '/#connectors', 'aria-current': active === 'connectors' ? 'page' : undefined}, 'Connectors'),
       h('a', {href: '/changelog/', 'aria-current': active === 'changelog' ? 'page' : undefined}, 'Changelog'),
       h('a', {className: 'gh', href: repo, 'aria-label': 'GitHub repository'}, githubMark),
-      h('button', {type: 'button', className: 'theme-btn', 'aria-label': 'Theme', popoverTarget: 'themes'}, halfMoon, h('span', {dir: 'ltr'}, 'Theme')))),
-  h(ThemeMenu, {themes}));
+      h('button', {type: 'button', className: 'theme-btn', 'aria-label': 'Theme', popoverTarget: menuId}, halfMoon, h('span', {dir: 'ltr'}, 'Theme')))),
+  h(ThemeMenu, {themes, id: menuId}));
 
 // One connector in full, and the only place its details are laid out. On a wide screen it sits beside the list; on a phone it
 // opens over the page. On the list page app.js fills it in; a connector's own page arrives filled in (c, near).
 const Near = ({id, c}) => h('li', null, h('a', {href: `/connectors/${id}/`, 'data-id': id}, h(Tile, {c, px: 44}), h('span', null, h('b', null, c.title), h('span', null, c.ask || c.does))));
-const Details = ({c, near = []}) => {
+const Details = ({c, near = [], themes, repo}) => {
   const f = name => ({'data-f': name, children: c?.[name] ?? ''}), item = (label, value, more) => h(MetadataListItem, {label, ...more}, value);
   return h(Dialog, {isOpen: false, onOpenChange: noop, width: 560, maxHeight: '100dvh', padding: 0, 'aria-labelledby': 'sheet-title'},
     h(Layout, {
       height: 'auto',
       content: h(LayoutContent, {padding: 0},
         h('div', {className: 'sheet'},
+          themes && h(Header, {themes, repo, active: 'connectors', menuId: 'themes-sheet', className: 'sheet-header'}),
           h('div', {className: 'close'}, h(Button, {label: 'Back to list', size: 'lg', icon: backIcon, href: '/#connectors'})),
           h('div', {className: 'sheet-top'}, c ? h(Tile, {c}) : h('span', {className: 'tile'}),
             h('div', null, h(Heading, {level: 2, id: 'sheet-title', tabIndex: -1}, c?.title),
@@ -180,7 +181,7 @@ const Footer = () => h('footer', null, h('div', {className: 'wrap'}, h(Text, {as
 export const Solo = ({c, near, count, themes, repo}) => h(React.Fragment, null,
   h(Header, {themes, repo, active: 'connectors'}),
   h('main', null, h('section', {className: 'wrap', id: 'connectors', 'aria-labelledby': 'sheet-title'},
-    h('div', {className: 'split'}, h('div', {className: 'side'}, h('noscript', null, h('a', {href: '/#connectors'}, `See all ${count} connectors`))), h(Details, {c, near})))),
+    h('div', {className: 'split'}, h('div', {className: 'side'}, h('noscript', null, h('a', {href: '/#connectors'}, `See all ${count} connectors`))), h(Details, {c, near, themes, repo})))),
   h(Footer));
 
 export const Page = ({connectors, all, themes, repo, master}) => h(React.Fragment, null,
@@ -205,5 +206,5 @@ export const Page = ({connectors, all, themes, repo, master}) => h(React.Fragmen
             h('p', {className: 'all'}, h('button', {type: 'button', className: 'pill pill-action'}, `Show all ${all.length} apps`)),
             h('p', {className: 'none', hidden: true}, 'Nothing for that yet. Try an everyday word like music or money, or ',
               h(Link, {href: `${repo}/issues/new?template=connector-request.yml`, target: '_blank', rel: 'noopener', hasUnderline: true}, 'request it on GitHub'), '.'))),
-        h(Details)))),
+        h(Details, {themes, repo})))),
   h(Footer));
