@@ -217,6 +217,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Wise](recipes/wise.md) | Hosted API | API token | Community recipe, unverified |
 | [X (Twitter)](recipes/x.md) | Hosted API | Bearer token / OAuth | Community recipe, unverified |
 | [xAI (Grok)](recipes/xai.md) | Hosted API | API key | Community recipe, unverified |
+| [XFeedAPI](recipes/xfeedapi.md) | Hosted MCP | A dedicated XFeedAPI key as a Bearer token in the Authorization header, sent only to https://mcp.xfeedapi.com/mcp. | Community recipe, unverified |
 | [YNAB](recipes/ynab.md) | Hosted API | Personal access token | Community recipe, unverified |
 | [YouTube comments](recipes/youtube.md) | Self-hosted | Bearer token you create, plus your own YouTube Data API key on the server | Community recipe, unverified |
 | [Zep](recipes/zep.md) | Hosted API | API key | Community recipe, unverified |
