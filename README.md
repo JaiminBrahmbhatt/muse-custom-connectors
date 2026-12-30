@@ -6,6 +6,8 @@ Meta's approved connectors live in Muse under Settings, then Connectors, and bus
 
 Every entry is built around one idea: **copy a setup prompt, paste it to your Muse, enter your credential in the secure form it shows, and it builds and verifies the connector.** No keys in chat, no keys in this repo, ever.
 
+See the [changelog](CHANGELOG.md) for how the catalog started and what changed since; every change adds an entry there in the same pull request.
+
 This is an independent community project. It is not affiliated with, endorsed by, or operated by Meta. Custom connectors are not reviewed by Meta; review each recipe and its source before installing.
 
 ## Start here
