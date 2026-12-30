@@ -1809,5 +1809,13 @@
     "need": "A Webull account. Sign in on Webull's own page and choose Non-Trading access for each account, never Trading.",
     "note": "Unofficial recipe, not live-tested. No API keys. Revoke in the Webull app under Account, Account Management, AI Instruction Management.",
     "scope": "you-decide"
+  },
+  "snaptrade": {
+    "name": "SnapTrade (Wealthsimple + other brokerages)",
+    "does": "Check brokerage balances, positions and activity, including Wealthsimple Canada.",
+    "ask": "What are my current Wealthsimple positions?",
+    "need": "A free SnapTrade Personal account with Wealthsimple connected using read-only access. Keep Wealthsimple 2FA or passkey on, and enter credentials only in the connection window you opened, never in chat.",
+    "note": "Read-only Portfolio MCP only, never the trading server. Self-directed accounts only; Invest/robo excluded, crypto unverified, data may lag. Not live-tested. Revoke in SnapTrade Settings, Connected apps.",
+    "scope": "read-only"
   }
 }

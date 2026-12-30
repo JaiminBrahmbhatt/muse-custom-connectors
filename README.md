@@ -185,6 +185,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Size Fit Profile](recipes/size-fit.md) | Community package | None | Community recipe, unverified |
 | [Smartcar](recipes/smartcar.md) | Hosted API | OAuth access token | Community recipe, unverified |
 | [SmartThings](recipes/smartthings.md) | Hosted API | Personal access token | Community recipe, unverified |
+| [SnapTrade (Wealthsimple + other brokerages)](recipes/snaptrade.md) | Hosted MCP | OAuth 2.0 sign-in with PKCE and dynamic client registration through Muse's secure sign-in flow, read scope only. No API keys. | Community recipe, unverified |
 | [Splitwise](recipes/splitwise.md) | Community package | API key as Bearer token | Community package, code reviewed |
 | [Square](recipes/square.md) | Hosted API | Access token | Community recipe, unverified |
 | [Supabase](recipes/supabase.md) | Hosted API | Personal access token | Community recipe, unverified |
