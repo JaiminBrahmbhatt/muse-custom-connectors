@@ -19,6 +19,7 @@ What changed, newest first.
 [FIXES]
 - Fixed Sapling pricing and the Health Vietnam tool count.
 - Turned on automatic dependency security checks.
+- Updated site dependencies.
 
 ## 2026-12-29
 
