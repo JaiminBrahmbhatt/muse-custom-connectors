@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-30",
   "source": "https://www.superagnt.com/muse/connectors",
   "connectors": [
     {
@@ -1153,6 +1153,12 @@
       "name": "Myrealtrip",
       "category": "Official directory",
       "does": "Search for flights, stays, tours and activities with Myrealtrip."
+    },
+    {
+      "name": "Netic",
+      "category": "Official directory",
+      "does": "Find local home-service providers across the US and Canada for HVAC, plumbing, electrical, roofing, pest control, auto and pet care, check availability, and book or request appointments. No Netic account required.",
+      "logo": "https://icon.horse/icon/netic.ai"
     },
     {
       "name": "NetworkOS",
