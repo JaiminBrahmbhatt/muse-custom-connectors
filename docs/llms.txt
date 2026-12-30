@@ -88,7 +88,7 @@ This is an independent community project, not affiliated with, endorsed by, or o
 - [Google Pollen connector for Muse](https://muse-custom-connectors.vercel.app/connectors/google-pollen/): Pollen forecasts by location.
 - [Govee Lights connector for Muse](https://muse-custom-connectors.vercel.app/connectors/govee/): Control your Govee lights, or set one to a color as a status signal.
 - [Groq connector for Muse](https://muse-custom-connectors.vercel.app/connectors/groq/): Fast open-model answers on the free plan.
-- [Health Vietnam connector for Muse](https://muse-custom-connectors.vercel.app/connectors/health-vietnam/): Search clinical calculators, health quizzes, and guides.
+- [Health Vietnam connector for Muse](https://muse-custom-connectors.vercel.app/connectors/health-vietnam/): Run 60 clinical calculators and search 52 health quizzes across 28 specialties.
 - [HeyGen connector for Muse](https://muse-custom-connectors.vercel.app/connectors/heygen/): AI avatar videos and translations.
 - [Home Assistant connector for Muse](https://muse-custom-connectors.vercel.app/connectors/home-assistant/): Check and control your smart home.
 - [Homey connector for Muse](https://muse-custom-connectors.vercel.app/connectors/homey/): Homey smart-home devices and flows.

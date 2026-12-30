@@ -1788,10 +1788,10 @@
   },
   "health-vietnam": {
     "name": "Health Vietnam",
-    "does": "Search clinical calculators, health quizzes, and guides.",
+    "does": "Run 60 clinical calculators and search 52 health quizzes across 28 specialties.",
     "ask": "Calculate WHO Asia-Pacific BMI or eGFR",
     "need": "Nothing. Zero-auth and read-only.",
-    "note": "Educational reference only. Never send PHI.",
+    "note": "Educational reference only. Never send PHI. Methodology: healthvietnam.com/en/tools/methodology",
     "scope": "read-only"
   },
   "xfeedapi": {

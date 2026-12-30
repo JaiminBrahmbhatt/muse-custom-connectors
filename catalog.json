@@ -2643,7 +2643,7 @@
       "id": "health-vietnam",
       "name": "Health Vietnam",
       "category": "Hosted MCP",
-      "summary": "Run read-only clinical calculators, search health quizzes, and look up Vietnam medical facilities via remote MCP.",
+      "summary": "Run 60 read-only clinical calculators/tools, search 52 evidence-based health quizzes across 28 specialties, and look up Vietnam medical facilities via remote MCP.",
       "transport": "Remote streamable HTTP MCP at https://healthvietnam.com/mcp",
       "auth": "None (public read-only, rate-limited to 15 requests/day per client)",
       "maturity": "Community recipe, unverified",

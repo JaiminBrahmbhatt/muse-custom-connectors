@@ -1,6 +1,6 @@
 # Health Vietnam
 
-Run read-only clinical calculators, search health quizzes, and look up Vietnam medical facilities via remote MCP.
+Run 60 read-only clinical calculators/tools, search 52 evidence-based health quizzes across 28 specialties, and look up Vietnam medical facilities via remote MCP.
 
 - Category: Hosted MCP
 - Transport: Remote streamable HTTP MCP at https://healthvietnam.com/mcp
