@@ -180,6 +180,14 @@
     "size": "72%",
     "scope": "read-only"
   },
+  "icloud": {
+    "name": "iCloud",
+    "does": "Check your iCloud Calendar, Contacts and Mail.",
+    "ask": "What's on my calendar tomorrow?",
+    "need": "Your iCloud email, such as alex@icloud.com (example), and an app-specific password from account.apple.com. Muse walks you through it.",
+    "note": "Unofficial, not made by Apple. Starts read-only. Muse's official IMAP Email already covers iCloud Mail; this adds Calendar and Contacts. Enter the app-specific password only in the secure form, never in chat.",
+    "scope": "read-only"
+  },
   "google-maps": {
     "name": "Google Maps",
     "does": "Find places, routes and weather.",
