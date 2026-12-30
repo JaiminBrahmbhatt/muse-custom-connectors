@@ -212,6 +212,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Vinted](recipes/vinted.md) | Community package | None for watching public listings; your own Vinted account for buying | Community recipe, unverified |
 | [Wati](recipes/wati.md) | Hosted MCP | OAuth sign-in, no API key | Official vendor guide |
 | [Webflow](recipes/webflow.md) | Hosted API | API token | Community recipe, unverified |
+| [Webull](recipes/webull.md) | Hosted MCP | OAuth authorization code sign-in on Webull's own page through Muse's secure sign-in flow. No API keys. | Community recipe, unverified |
 | [WeChat Bridge](recipes/wechat-bridge.md) | Community package | Owner binding per its docs | Community recipe, unverified |
 | [Wikidata](recipes/wikidata.md) | Hosted API | None | Community recipe, unverified |
 | [Wise](recipes/wise.md) | Hosted API | API token | Community recipe, unverified |
