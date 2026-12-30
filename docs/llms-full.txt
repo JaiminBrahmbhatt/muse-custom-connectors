@@ -1,6 +1,6 @@
 # Muse Custom Connectors
 
-> Community setup prompts that connect your apps to Muse: 188 community connectors you add with one prompt, plus a list of 375 official connectors Muse already supports. Pick an app, send its setup prompt to Muse, and enter your credential in the secure form Muse shows.
+> Community setup prompts that connect your apps to Muse: 189 community connectors you add with one prompt, plus a list of 375 official connectors Muse already supports. Pick an app, send its setup prompt to Muse, and enter your credential in the secure form Muse shows.
 
 Muse is Meta's personal AI agent. Official connectors are built in under Settings, then Connectors. Custom connectors are different: your Muse builds one in chat for a service with an API or MCP server, and keeps the credential in its secure store. There is no official catalog of those recipes; this site is that catalog.
 
@@ -15,14 +15,14 @@ This is an independent community project, not affiliated with, endorsed by, or o
 ## Key links
 
 - [Homepage](https://muse-custom-connectors.vercel.app/): browse and search all connectors, copy the master prompt
-- [Community catalog (JSON)](https://muse-custom-connectors.vercel.app/catalog.json): 188 community connectors with setup prompts, auth, risk notes, and sources
+- [Community catalog (JSON)](https://muse-custom-connectors.vercel.app/catalog.json): 189 community connectors with setup prompts, auth, risk notes, and sources
 - [Official connectors (JSON)](https://muse-custom-connectors.vercel.app/official.json): 375 connectors Muse already supports
 - [Full connector list](https://muse-custom-connectors.vercel.app/llms-full.txt): every community and official connector with a one-line summary
 - [GitHub repository](https://github.com/JaiminBrahmbhatt/muse-custom-connectors): source, recipes, and contribution guide
 - [Request a connector](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/new?template=connector-request.yml)
 - [Vote on open requests](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 
-## Community connectors (188)
+## Community connectors (189)
 
 Each link is a page with what it does, what you need, its permission scope, and the setup prompt to send Muse.
 
@@ -177,6 +177,7 @@ Each link is a page with what it does, what you need, its permission scope, and 
 - [Size Fit Profile connector for Muse](https://muse-custom-connectors.vercel.app/connectors/size-fit/): Remember your sizes and convert AU/US/UK/EU when shopping. Category: Community package. Scope: You decide the scope. You will need: Your sizes and brands that fit you.
 - [Smartcar connector for Muse](https://muse-custom-connectors.vercel.app/connectors/smartcar/): Connected car location, battery and lock state. Category: Hosted API. Scope: Read + write. You will need: An access token from Smartcar.
 - [SmartThings connector for Muse](https://muse-custom-connectors.vercel.app/connectors/smartthings/): SmartThings devices, scenes and locations. Category: Hosted API. Scope: Read + write. You will need: A personal access token from SmartThings.
+- [SnapTrade (Wealthsimple + other brokerages) connector for Muse](https://muse-custom-connectors.vercel.app/connectors/snaptrade/): Check brokerage balances, positions and activity, including Wealthsimple Canada. Category: Hosted MCP. Scope: Read-only. You will need: A free SnapTrade Personal account with Wealthsimple connected using read-only access. Keep Wealthsimple 2FA or passkey on, and enter credentials only in the connection window you opened, never in chat.
 - [Splitwise connector for Muse](https://muse-custom-connectors.vercel.app/connectors/splitwise/): See who owes what and add shared expenses. Category: Community package. Scope: Read + write. You will need: Splitwise Pro and an API key.
 - [Square connector for Muse](https://muse-custom-connectors.vercel.app/connectors/square/): Payments, orders, catalog and customers. Category: Hosted API. Scope: Read + write. You will need: An access token from Square.
 - [Supabase connector for Muse](https://muse-custom-connectors.vercel.app/connectors/supabase/): Postgres database, auth and storage projects. Category: Hosted API. Scope: Read + write. You will need: A personal access token from Supabase.
