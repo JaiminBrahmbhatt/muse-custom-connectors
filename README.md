@@ -103,6 +103,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Hubitat](recipes/hubitat.md) | Self-hosted | Maker API access token | Community recipe, unverified |
 | [Hugging Face](recipes/huggingface.md) | Hosted API | Access token | Community recipe, unverified |
 | [Hume AI](recipes/hume-ai.md) | Hosted API | API key | Community recipe, unverified |
+| [iCloud](recipes/icloud.md) | Community package | Apple ID email plus app-specific password (two-factor authentication required), entered through Muse's secure form | Community recipe, unverified |
 | [Ideogram](recipes/ideogram.md) | Hosted API | API key | Community recipe, unverified |
 | [Immich](recipes/immich.md) | Self-hosted | Scoped API key in x-api-key header | Community recipe, unverified |
 | [Jellyfin](recipes/jellyfin.md) | Self-hosted | API key in Authorization: MediaBrowser Token header | Community recipe, unverified |
