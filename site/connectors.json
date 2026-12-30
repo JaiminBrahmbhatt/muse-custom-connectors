@@ -82,7 +82,7 @@
   },
   "openlore": {
     "name": "OpenLore",
-    "does": "Search your team’s knowledge base.",
+    "does": "Search your team\u2019s knowledge base.",
     "ask": "What did our team decide about pricing?",
     "need": "Your OpenLore address, such as openlore.alex.ts.net, and a read-only token.",
     "note": "Your server will be on the public internet, so require sign-in.",
@@ -94,7 +94,7 @@
     "name": "macro102",
     "does": "Ask questions of an open economics textbook.",
     "ask": "Why do prices rise when interest rates fall?",
-    "need": "Nothing. It’s free and public.",
+    "need": "Nothing. It\u2019s free and public.",
     "note": "A safe one to try first.",
     "logo": "macro102.webp",
     "size": "100%",
@@ -106,7 +106,7 @@
     "does": "Compare prices on Taobao, JD and Pinduoduo.",
     "ask": "Where is this rice cooker cheapest?",
     "need": "A Haina API key, which needs approval.",
-    "note": "It can’t order or pay. Check the final price on the product page.",
+    "note": "It can\u2019t order or pay. Check the final price on the product page.",
     "scope": "read-only"
   },
   "pi-muse-connector": {
@@ -133,7 +133,7 @@
   "arcade": {
     "name": "Arcade",
     "does": "Bring your work apps through one gateway.",
-    "ask": "What’s new across my work apps?",
+    "ask": "What\u2019s new across my work apps?",
     "need": "An Arcade account with a gateway that has the tools you want.",
     "note": "Muse can use every tool in the gateway, so start with a few.",
     "logo": "arcade.svg",
@@ -163,7 +163,7 @@
   "deepwiki": {
     "name": "DeepWiki",
     "does": "Ask how any public GitHub project works.",
-    "ask": "How does React’s scheduler work?",
+    "ask": "How does React\u2019s scheduler work?",
     "need": "Just a public GitHub project to ask about, such as facebook/react. No account or key.",
     "note": "Answers are AI-written, so check important ones against the code.",
     "logo": "deepwiki.svg",
@@ -201,8 +201,8 @@
   "parallel": {
     "name": "Parallel Search",
     "does": "Search the web and read pages.",
-    "ask": "What’s the latest research on sleep?",
-    "need": "Nothing to start. It’s free without an account.",
+    "ask": "What\u2019s the latest research on sleep?",
+    "need": "Nothing to start. It\u2019s free without an account.",
     "note": "Your searches go to Parallel.",
     "logo": "parallel.svg",
     "size": "72%",
@@ -221,7 +221,7 @@
   "ticktick": {
     "name": "TickTick",
     "does": "Manage your tasks, lists and habits.",
-    "ask": "What’s left on my list today?",
+    "ask": "What\u2019s left on my list today?",
     "need": "Your TickTick sign-in.",
     "note": "Muse can change and complete tasks, so check before you approve.",
     "logo": "ticktick.svg",
@@ -233,7 +233,7 @@
     "does": "Read and sort new comments on your channel.",
     "ask": "Any new comments worth a reply?",
     "need": "Your own copy on a free Cloudflare account, a YouTube API key, and Node.js on your computer. Muse walks you through it.",
-    "note": "It’s read-only unless you turn on replies.",
+    "note": "It\u2019s read-only unless you turn on replies.",
     "logo": "youtube.svg",
     "size": "72%",
     "scope": "read-only"
@@ -369,7 +369,7 @@
   "rss-reader": {
     "name": "RSS Reader",
     "does": "Follow websites in a swipeable reader app, with a morning digest.",
-    "ask": "What’s new on the sites I follow?",
+    "ask": "What\u2019s new on the sites I follow?",
     "need": "Just the websites you want to follow. No account or key.",
     "note": "Some sites have no feed. Muse says so instead of guessing.",
     "logo": "rss-reader.svg",
@@ -429,7 +429,7 @@
   "size-fit": {
     "name": "Size Fit Profile",
     "does": "Remember your sizes and convert AU/US/UK/EU when shopping.",
-    "ask": "What’s my US size in these shoes?",
+    "ask": "What\u2019s my US size in these shoes?",
     "need": "Your sizes and brands that fit you.",
     "note": "Guidance, not a guarantee.",
     "logo": "size-fit.svg",
@@ -457,7 +457,7 @@
   "nextcloud": {
     "name": "Nextcloud",
     "does": "Search your files, calendar and contacts on your own server.",
-    "ask": "What’s on my calendar tomorrow?",
+    "ask": "What\u2019s on my calendar tomorrow?",
     "need": "Your Nextcloud address, such as cloud.alex.ts.net, and an app password.",
     "note": "App password only, never your main password.",
     "scope": "read-write",
@@ -591,7 +591,7 @@
   "musetap": {
     "name": "MuseTap",
     "does": "Muse taps, swipes and types on your Android phone.",
-    "ask": "What’s on my phone screen right now?",
+    "ask": "What\u2019s on my phone screen right now?",
     "need": "Android phone and the MuseTap app.",
     "note": "Very high risk: full phone control, closed-source app.",
     "scope": "read-write"
@@ -671,7 +671,7 @@
   "bluesky": {
     "name": "Bluesky",
     "does": "Bluesky posts, feeds and profile.",
-    "ask": "What’s new in my Bluesky feed?",
+    "ask": "What\u2019s new in my Bluesky feed?",
     "need": "An app password from Bluesky.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
@@ -827,7 +827,7 @@
   "docusign": {
     "name": "DocuSign",
     "does": "Envelopes and e-signature status.",
-    "ask": "Who hasn’t signed the contract yet?",
+    "ask": "Who hasn\u2019t signed the contract yet?",
     "need": "An access token from DocuSign.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
@@ -1115,7 +1115,7 @@
   "monday": {
     "name": "monday.com",
     "does": "Boards, items and updates.",
-    "ask": "What’s behind schedule on my board?",
+    "ask": "What\u2019s behind schedule on my board?",
     "need": "An API token from monday.com.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
@@ -1126,7 +1126,7 @@
     "name": "Moonraker (Klipper)",
     "does": "Klipper 3D printer status and control.",
     "ask": "How long until my print is done?",
-    "need": "Your printer’s Moonraker address, such as printer.alex.ts.net, and an API key if you set one.",
+    "need": "Your printer\u2019s Moonraker address, such as printer.alex.ts.net, and an API key if you set one.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "moonraker.svg",
@@ -1155,7 +1155,7 @@
   "newsapi": {
     "name": "NewsAPI",
     "does": "News headlines and articles search.",
-    "ask": "What are today’s top headlines?",
+    "ask": "What are today\u2019s top headlines?",
     "need": "An API key from NewsAPI.",
     "note": "Read-only.",
     "scope": "read-only"
@@ -1407,7 +1407,7 @@
   "sentry": {
     "name": "Sentry",
     "does": "Errors, issues and releases.",
-    "ask": "What’s the most common error today?",
+    "ask": "What\u2019s the most common error today?",
     "need": "An auth token from Sentry.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
@@ -1502,7 +1502,7 @@
     "name": "Tesla Fleet API",
     "does": "Tesla vehicle state, charging and commands.",
     "ask": "Is my car charged for tomorrow?",
-    "need": "An access token from Tesla’s developer site.",
+    "need": "An access token from Tesla\u2019s developer site.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "tesla-fleet-api.svg",
@@ -1539,7 +1539,7 @@
   "triggerdev": {
     "name": "Trigger.dev",
     "does": "Background jobs and task runs.",
-    "ask": "Did last night’s jobs all finish?",
+    "ask": "Did last night\u2019s jobs all finish?",
     "need": "A secret key from Trigger.dev.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
@@ -1607,7 +1607,7 @@
   "vapi": {
     "name": "Vapi",
     "does": "Voice AI phone agents and calls.",
-    "ask": "How did today’s phone calls go?",
+    "ask": "How did today\u2019s phone calls go?",
     "need": "A private API key from Vapi.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write"
@@ -1716,7 +1716,7 @@
     "name": "Plex",
     "does": "Search and play your Plex library.",
     "ask": "Play something funny under 90 minutes",
-    "need": "Your Plex server’s address, such as plex.alex.ts.net, and a Plex token.",
+    "need": "Your Plex server\u2019s address, such as plex.alex.ts.net, and a Plex token.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "plex.svg",
@@ -1816,6 +1816,94 @@
     "ask": "What are my current Wealthsimple positions?",
     "need": "A free SnapTrade Personal account with Wealthsimple connected using read-only access. Keep Wealthsimple 2FA or passkey on, and enter credentials only in the connection window you opened, never in chat.",
     "note": "Read-only Portfolio MCP only, never the trading server. Self-directed accounts only; Invest/robo excluded, crypto unverified, data may lag. Not live-tested. Revoke in SnapTrade Settings, Connected apps.",
+    "scope": "read-only"
+  },
+  "openstax": {
+    "name": "OpenStax",
+    "does": "Read free OpenStax textbooks and study from real sections.",
+    "ask": "Find the OpenStax biology book and explain photosynthesis from it.",
+    "need": "A free OpenStax account. Sign in only through Muse's secure link, never in chat.",
+    "note": "Official OpenStax MCP. Read-only, openly licensed textbooks.",
+    "scope": "read-only"
+  },
+  "project-gutenberg": {
+    "name": "Project Gutenberg",
+    "does": "Search and read free public-domain classic books in full.",
+    "ask": "Find Frankenstein and summarize chapter 5 from the actual text.",
+    "need": "Nothing. No account or key.",
+    "note": "Keyless Gutendex API. Text comes from Gutenberg mirrors; do not scrape gutenberg.org.",
+    "scope": "read-only"
+  },
+  "semantic-scholar": {
+    "name": "Semantic Scholar",
+    "does": "Search research papers and trace who cited them.",
+    "ask": "Find the most cited papers on retrieval-augmented generation.",
+    "need": "An Ai2 Asta API key from its request form, entered only in Muse's secure form, never in chat.",
+    "note": "Ai2 Asta hosted MCP. Read-only; metadata can be incomplete, so check linked papers.",
+    "scope": "read-only"
+  },
+  "arxiv": {
+    "name": "arXiv",
+    "does": "Search and read arXiv preprints in full.",
+    "ask": "Find recent arXiv papers on small language models and compare them.",
+    "need": "Nothing. No account or key; the server runs locally with uvx.",
+    "note": "Community MCP server. Preprints are not peer reviewed; respect arXiv rate limits.",
+    "scope": "read-only"
+  },
+  "internet-archive": {
+    "name": "Internet Archive",
+    "does": "Search Archive items and see old versions of web pages via Wayback.",
+    "ask": "What did example.com look like in 2010?",
+    "need": "Nothing. No account or key.",
+    "note": "Public items only; never bypass lending restrictions. Open Library covers book metadata.",
+    "scope": "read-only"
+  },
+  "khan-academy": {
+    "name": "Khan Academy",
+    "does": "Find Khan Academy lessons and learn a topic step by step.",
+    "ask": "Teach me fractions using Khan Academy lessons.",
+    "need": "Nothing. No account or key; runs locally with npx.",
+    "note": "Unofficial and may break; Khan's public API is deprecated. Content CC BY-NC-SA.",
+    "scope": "read-only"
+  },
+  "mit-opencourseware": {
+    "name": "MIT OpenCourseWare",
+    "does": "Find MIT OCW problem sets and exams by topic and practice.",
+    "ask": "Find MIT's linear algebra course and quiz me from its problem sets.",
+    "need": "Nothing. No account or key; runs locally, needs poppler tools.",
+    "note": "Community ocw-mcp, not official MIT. CC BY-NC-SA, credit MIT.",
+    "scope": "read-only"
+  },
+  "core": {
+    "name": "CORE",
+    "does": "Search open-access papers and read their full text legally.",
+    "ask": "Find open-access papers on battery recycling with full text.",
+    "need": "A free CORE API key for full text, entered only in Muse's secure form, never in chat.",
+    "note": "Attribution and non-commercial terms; check each paper's license.",
+    "scope": "read-only"
+  },
+  "standard-ebooks": {
+    "name": "Standard Ebooks",
+    "does": "Get clean, well-typeset public-domain ebooks.",
+    "ask": "What classic novels did Standard Ebooks release recently?",
+    "need": "Nothing for the public feed. Full catalogue feed needs Patrons Circle.",
+    "note": "Public feed is new releases; full catalogue is a Patrons Circle perk.",
+    "scope": "read-only"
+  },
+  "hathitrust": {
+    "name": "HathiTrust",
+    "does": "Check if a book is public domain and which libraries hold it.",
+    "ask": "Is ISBN 9780140449136 public domain on HathiTrust?",
+    "need": "Nothing. No account or key. You need an ISBN, OCLC or LCCN to look up.",
+    "note": "Identifier lookup only, no keyword search or full text. Data API retired 2024.",
+    "scope": "read-only"
+  },
+  "libretexts": {
+    "name": "LibreTexts",
+    "does": "Search and read free LibreTexts open textbooks by subject.",
+    "ask": "Find a LibreTexts physics chapter on rotational motion and teach it.",
+    "need": "Nothing. No account or key; install the community server from source.",
+    "note": "Small inactive community MCP; review source first. Mostly CC BY-NC-SA.",
     "scope": "read-only"
   }
 }

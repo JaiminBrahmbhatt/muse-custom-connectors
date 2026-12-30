@@ -30,6 +30,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-argos/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-arketa/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-arthr/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/arxiv/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-asana/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/ashby/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-aso-studio/</loc></url>
@@ -90,6 +91,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/composio/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-connily/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/context7/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/core/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-crosswalk/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-crunchbase/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-cult-beauty/</loc></url>
@@ -200,6 +202,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-guidejar/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gumroad/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-gusto/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/hathitrust/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-haven/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-health-connect/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/health-vietnam/</loc></url>
@@ -233,6 +236,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-instore/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-intellist/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-interests-connector/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/internet-archive/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-introwise/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-invitio/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-ioconnex-document-converter/</loc></url>
@@ -245,6 +249,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-kakaopay/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-kavak/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-keywordise/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/khan-academy/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/kit/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-klaviyo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/kling/</loc></url>
@@ -258,6 +263,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lemonpost/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-lena/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/letta/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/libretexts/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-life360/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-linear/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-link-by-stripe/</loc></url>
@@ -291,6 +297,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-meta-business-manager/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-meta-catalog/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/mistral/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/mit-opencourseware/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-moltbook/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/monday/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-money-forward-me/</loc></url>
@@ -330,6 +337,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-opendoor/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/openlore/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/openrouter/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/openstax/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-opentable/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/openweathermap/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-opusclip/</loc></url>
@@ -382,6 +390,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-postpone/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/printful/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-printify/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/project-gutenberg/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-prophecy-ai/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/prusa-connect/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-quickbooks/</loc></url>
@@ -421,6 +430,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-security-capture-the-flag/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/seerr/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-seller-profit-doctor/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/semantic-scholar/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/sendgrid/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sengi/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-sentisense/</loc></url>
@@ -456,6 +466,7 @@
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-spotify/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-spreeflo/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/square/</loc></url>
+  <url><loc>https://muse-custom-connectors.vercel.app/connectors/standard-ebooks/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-starbucks/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-staythere/</loc></url>
   <url><loc>https://muse-custom-connectors.vercel.app/connectors/o-stayvisible/</loc></url>
