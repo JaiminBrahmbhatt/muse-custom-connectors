@@ -52,6 +52,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Blotato](recipes/blotato.md) | Hosted MCP | API key in blotato-api-key header | Official vendor guide |
 | [Bluesky](recipes/bluesky.md) | Hosted API | App password | Community recipe, unverified |
 | [Brave Search](recipes/brave-search.md) | Hosted API | API key | Community recipe, unverified |
+| [Buffer](recipes/buffer.md) | Hosted API | Personal API key as a Bearer token in the Authorization header, collected through the secure flow | Community recipe, unverified |
 | [Burner (Spare Android)](recipes/burner.md) | Community package | Per its setup docs | Community recipe, unverified |
 | [Buttondown](recipes/buttondown.md) | Hosted API | API key | Community recipe, unverified |
 | [Buzzsprout](recipes/buzzsprout.md) | Hosted API | API token | Community recipe, unverified |
