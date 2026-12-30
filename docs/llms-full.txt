@@ -1,6 +1,6 @@
 # Muse Custom Connectors
 
-> Community setup prompts that connect your apps to Muse: 200 community connectors you add with one prompt, plus a list of 376 official connectors Muse already supports. Pick an app, send its setup prompt to Muse, and enter your credential in the secure form Muse shows.
+> Community setup prompts that connect your apps to Muse: 201 community connectors you add with one prompt, plus a list of 376 official connectors Muse already supports. Pick an app, send its setup prompt to Muse, and enter your credential in the secure form Muse shows.
 
 Muse is Meta's personal AI agent. Official connectors are built in under Settings, then Connectors. Custom connectors are different: your Muse builds one in chat for a service with an API or MCP server, and keeps the credential in its secure store. There is no official catalog of those recipes; this site is that catalog.
 
@@ -15,7 +15,7 @@ This is an independent community project, not affiliated with, endorsed by, or o
 ## Key links
 
 - [Homepage](https://muse-custom-connectors.vercel.app/): browse and search all connectors, copy the master prompt
-- [Community catalog (JSON)](https://muse-custom-connectors.vercel.app/catalog.json): 200 community connectors with setup prompts, auth, risk notes, and sources
+- [Community catalog (JSON)](https://muse-custom-connectors.vercel.app/catalog.json): 201 community connectors with setup prompts, auth, risk notes, and sources
 - [Official connectors (JSON)](https://muse-custom-connectors.vercel.app/official.json): 376 connectors Muse already supports
 - [Full connector list](https://muse-custom-connectors.vercel.app/llms-full.txt): every community and official connector with a one-line summary
 - [GitHub repository](https://github.com/JaiminBrahmbhatt/muse-custom-connectors): source, recipes, and contribution guide
@@ -23,7 +23,7 @@ This is an independent community project, not affiliated with, endorsed by, or o
 - [Request a connector](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/new?template=connector-request.yml)
 - [Vote on open requests](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 
-## Community connectors (200)
+## Community connectors (201)
 
 Each link is a page with what it does, what you need, its permission scope, and the setup prompt to send Muse.
 
@@ -118,6 +118,7 @@ Each link is a page with what it does, what you need, its permission scope, and 
 - [Loops connector for Muse](https://muse-custom-connectors.vercel.app/connectors/loops/): Email contacts, campaigns and loops. Category: Hosted API. Scope: Read + write. You will need: An API key from Loops.
 - [macro102 connector for Muse](https://muse-custom-connectors.vercel.app/connectors/macro102/): Ask questions of an open economics textbook. Category: Hosted MCP. Scope: Read-only. You will need: Nothing. It’s free and public.
 - [Magnify connector for Muse](https://muse-custom-connectors.vercel.app/connectors/magnify/): Search flights, check Mag Miles and gift cards. Category: Hosted MCP. Scope: Read + write. You will need: Your Magnify sign-in.
+- [MartLLM connector for Muse](https://muse-custom-connectors.vercel.app/connectors/martllm/): Make videos, pictures, music and speech, quoted free before you pay. Category: Hosted MCP. Scope: You decide the scope. You will need: A MartLLM account with a small prepaid balance (from $5, no free trial) or a dedicated spend-capped API key. Price lookup is free with no account.
 - [Mastodon connector for Muse](https://muse-custom-connectors.vercel.app/connectors/mastodon/): Mastodon posts, timelines and notifications. Category: Hosted API. Scope: Read + write. You will need: Your Mastodon server, such as mastodon.social, and an access token.
 - [Mealie connector for Muse](https://muse-custom-connectors.vercel.app/connectors/mealie/): Search your recipes, plan meals, make shopping lists. Category: Self-hosted. Scope: Read + write. You will need: Your Mealie address, such as mealie.alex.ts.net, and an API token.
 - [Mem0 connector for Muse](https://muse-custom-connectors.vercel.app/connectors/mem0/): Long-term memory layer for AI apps. Category: Hosted API. Scope: Read + write. You will need: An API key from Mem0.

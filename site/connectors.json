@@ -1905,5 +1905,15 @@
     "need": "Nothing. No account or key; install the community server from source.",
     "note": "Small inactive community MCP; review source first. Mostly CC BY-NC-SA.",
     "scope": "read-only"
+  },
+  "martllm": {
+    "name": "MartLLM",
+    "does": "Make videos, pictures, music and speech, quoted free before you pay.",
+    "ask": "Quote a short video, then ask before making it",
+    "need": "A MartLLM account with a small prepaid balance (from $5, no free trial) or a dedicated spend-capped API key. Price lookup is free with no account.",
+    "note": "Paid generation. Always quote and ask before every paid make. Do not connect Meta ads, Vault or Connections unless you mean to.",
+    "scope": "you-decide",
+    "logo": "martllm.svg",
+    "size": "80%"
   }
 }
