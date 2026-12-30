@@ -6,7 +6,7 @@
     "build": "node build.mjs"
   },
   "devDependencies": {
-    "@astryxdesign/cli": "^0.7.35",
+    "@astryxdesign/cli": "^0.7.36",
     "@astryxdesign/core": "^0.7.35",
     "@astryxdesign/theme-butter": "^0.7.35",
     "@astryxdesign/theme-chocolate": "^0.7.35",
