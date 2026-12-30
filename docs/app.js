@@ -90,6 +90,8 @@ return make('li', [a]);
 $('.setup [data-f=scope]').closest('dd').parentElement.hidden = !c.scope;
 $('.try-asking').hidden = !c.ask;
 $('.sheet .official').hidden = $('.ready').hidden = !c.official; $('.setup').hidden = c.official;
+$('[data-pill=category]').hidden = c.official || !c.category;
+$('[data-pill=scope]').hidden = !c.scope;
 label(open, !c.prompt ? 'Read the source' : apple ? 'Copy and open Muse' : c.official ? 'Connect in Muse' : 'Open in Muse');
 open.href = c.prompt ? `https://muse.ai/${phone ? 'chat' : ''}?prompt=${encodeURIComponent(c.prompt)}` : c.source;
 if (phone && c.prompt) open.removeAttribute('target'); else open.target = '_blank';

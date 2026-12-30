@@ -189,7 +189,7 @@ for (const {slug} of themes.slice(1)) {
 
 /* ---- Write ---- */
 
-const facts = (id, {title, ask, does, about, need, note, scope, status, credit, creditUrl, prompt, source}) => ({title, ask, does, about, need, note, scope, status, credit, creditUrl, prompt, source, near: near[id]});
+const facts = (id, {title, ask, does, about, need, note, scope, status, category, credit, creditUrl, prompt, source}) => ({title, ask, does, about, need, note, scope, status, category, credit, creditUrl, prompt, source, near: near[id]});
 const inline = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const data = inline(Object.fromEntries(all.map(([id, c]) => [id, c.official ? {near: near[id]} : facts(id, c)]).filter(([, c]) => c.title || c.near)));
 const js = s => s.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).join('\n');

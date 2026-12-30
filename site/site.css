@@ -257,5 +257,8 @@ dl dd { color: var(--soft); font-size: 17px; line-height: 1.5; }
 .pill-action:hover { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-accent); }
 .official { display: inline-flex; align-items: center; gap: 4px; padding: 1px 9px 1px 6px; border-color: transparent; background: color-mix(in srgb, var(--color-text-accent) 12%, transparent); color: color-mix(in srgb, var(--color-text-accent) 75%, var(--ink)); font-size: 13px; line-height: 1.5; letter-spacing: 0; vertical-align: 1px; }
 .official svg { width: 15px; height: 15px; }
-.sheet .official { margin-top: 8px; padding: 3px 12px 3px 9px; font-size: 15px; }
+.sheet .official { padding: 3px 12px 3px 9px; font-size: 15px; }
 .sheet .official svg { width: 18px; height: 18px; }
+.sheet-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.sheet-pills:empty { display: none; }
+.sheet .tag { padding: 3px 12px; font-size: 15px; line-height: 1.5; color: var(--soft); }
