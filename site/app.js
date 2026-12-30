@@ -9,7 +9,38 @@
   }, true);
   const HOME = 'Muse Custom Connectors: connect your apps to Muse';
   const wide = matchMedia('(min-width: 861px)'), still = matchMedia('(prefers-reduced-motion: reduce)');
+  const initTheme = () => {
+  // Theme and light/dark choices, remembered on this device. early.js applies them on the next visit.
+  const root = document.documentElement, looks = [...document.querySelectorAll('[data-theme-choice]')], modes = [...document.querySelectorAll('[data-mode-choice]')];
+  if (!looks.length) return;
+  const store = (key, value) => { try { value ? localStorage.setItem(key, value) : localStorage.removeItem(key); } catch {} };
+  const load = key => { try { return localStorage.getItem(key) || ''; } catch { return ''; } };
+  const press = buttons => chosen => buttons.forEach(b => b.setAttribute('aria-pressed', b === chosen));
+  const pressLook = press(looks), pressMode = press(modes);
+  let mode = load('mode');
+  const paint = () => {
+    const look = looks.find(b => b.dataset.themeChoice === root.dataset.astryxTheme), only = look.dataset.only;
+    if (only || mode) root.dataset.theme = only || mode; else delete root.dataset.theme;
+    pressLook(look);
+    pressMode(modes.find(b => b.dataset.modeChoice === (only || mode)) || modes[0]);
+    modes.forEach(b => { b.disabled = !!only && b.dataset.modeChoice !== only; });
+    document.querySelector('meta[name=theme-color]').content = getComputedStyle(document.body).backgroundColor;
+  };
+  looks.forEach(b => b.addEventListener('click', () => {
+    const name = b.dataset.themeChoice, apply = () => { if (wanted === name) { root.dataset.astryxTheme = name; paint(); } };
+    wanted = name; store('theme', name === 'muse' ? '' : name);
+    if (name === 'muse' || document.querySelector(`link[data-look=${name}]`)) return apply();
+    const link = Object.assign(document.createElement('link'), {rel: 'stylesheet', href: `/themes/${name}.css`, onload: apply});
+    link.dataset.look = name; document.head.append(link);
+  }));
+  let wanted;
+  modes.forEach(b => b.addEventListener('click', () => { mode = b.dataset.modeChoice; store('mode', mode); paint(); }));
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paint);
+  paint();
+  };
   const start = () => {
+    initTheme();
+    if (!document.getElementById('data')) return; // changelog: header and Theme only
     const data = JSON.parse(document.getElementById('data').textContent);
     // A connector's own page holds that one connector and no list.
     const solo = document.documentElement.classList.contains('solo');
@@ -288,41 +319,6 @@
     tries.addEventListener('click', e => { if (e.target.tagName === 'BUTTON') { input.value = e.target.textContent; filter(); } });
     found.querySelector('button').addEventListener('click', () => { input.value = ''; filter(); input.focus({preventScroll: true}); });
 
-    // Theme and light/dark choices, remembered on this device. early.js applies them on the next visit.
-    const root = document.documentElement, looks = $$('[data-theme-choice]'), modes = $$('[data-mode-choice]');
-    const store = (key, value) => { try { value ? localStorage.setItem(key, value) : localStorage.removeItem(key); } catch {} };
-    const load = key => { try { return localStorage.getItem(key) || ''; } catch { return ''; } };
-    // Astryx draws pressed and unpressed buttons with different classes, so borrow both sets from the page.
-    const press = buttons => {
-      const parts = b => [b, ...b.querySelectorAll('*')];
-      const look = pressed => parts(buttons.find(b => b.getAttribute('aria-pressed') === pressed)).map(n => n.className);
-      const on = look('true'), off = look('false');
-      return chosen => buttons.forEach(b => {
-        parts(b).forEach((n, i) => { n.className = (b === chosen ? on : off)[i]; });
-        b.setAttribute('aria-pressed', b === chosen);
-      });
-    };
-    const pressLook = press(looks), pressMode = press(modes);
-    let mode = load('mode');
-    const paint = () => {
-      const look = looks.find(b => b.dataset.themeChoice === root.dataset.astryxTheme), only = look.dataset.only;
-      if (only || mode) root.dataset.theme = only || mode; else delete root.dataset.theme;
-      pressLook(look);
-      pressMode(modes.find(b => b.dataset.modeChoice === (only || mode)) || modes[0]);
-      modes.forEach(b => { b.disabled = !!only && b.dataset.modeChoice !== only; });
-      $('meta[name=theme-color]').content = getComputedStyle(document.body).backgroundColor;
-    };
-    looks.forEach(b => b.addEventListener('click', () => {
-      const name = b.dataset.themeChoice, apply = () => { if (wanted === name) { root.dataset.astryxTheme = name; paint(); } };
-      wanted = name; store('theme', name === 'muse' ? '' : name);
-      if (name === 'muse' || $(`link[data-look=${name}]`)) return apply();
-      const link = Object.assign(document.createElement('link'), {rel: 'stylesheet', href: `/themes/${name}.css`, onload: apply});
-      link.dataset.look = name; document.head.append(link);
-    }));
-    let wanted;
-    modes.forEach(b => b.addEventListener('click', () => { mode = b.dataset.modeChoice; store('mode', mode); paint(); }));
-    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paint);
-
     // Hero: the example chat sets an app up, then asks it something. The steps below light up along with it.
     const hero = $('.hero'), log = $('.log'), typed = $('.typed'), caret = $('.caret'), send = $('.send'), pauses = $$('[data-act=pause]');
     const examples = $$('.examples button[data-app]'), names = $$('.chat-app > span'), how = $$('.how li'), part = name => log.querySelector(`[data-chat=${name}]`);
@@ -389,7 +385,7 @@
     dialog.addEventListener('close', watch); dialog.addEventListener('toggle', watch);
     new IntersectionObserver(([e]) => { seen = e.isIntersecting; watch(); }).observe(hero);
 
-    filter(); paint(); sync(); watch();
+    filter(); sync(); watch();
   };
 
   start();
