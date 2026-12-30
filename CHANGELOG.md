@@ -17,6 +17,7 @@ What changed, newest first.
 - Added this changelog page, with the same header as the homepage.
 - Made the header the same on every page.
 - Cleaned up the header.
+- Connector popups and pages now show the same details.
 
 [FIXES]
 - Fixed Sapling pricing and the Health Vietnam tool count.
