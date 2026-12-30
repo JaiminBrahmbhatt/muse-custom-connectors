@@ -42,6 +42,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Apollo.io](recipes/apollo.md) | Hosted API | API key | Community recipe, unverified |
 | [Aqara](recipes/aqara.md) | Hosted API | Aqara account / developer token | Community recipe, unverified |
 | [Arcade](recipes/arcade.md) | Hosted MCP | OAuth sign-in | Official vendor guide |
+| [arXiv](recipes/arxiv.md) | Community package | None | Community recipe, unverified |
 | [Ashby](recipes/ashby.md) | Hosted API | API key | Community recipe, unverified |
 | [Atlassian (Jira + Confluence)](recipes/atlassian.md) | Community package | Atlassian API token | Community recipe, unverified |
 | [Attio](recipes/attio.md) | Hosted API | API key | Community recipe, unverified |
@@ -67,6 +68,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Cohere](recipes/cohere.md) | Hosted API | API key | Community recipe, unverified |
 | [Composio Connect](recipes/composio.md) | Hosted MCP | API key in x-consumer-api-key header | Official vendor guide |
 | [Context7](recipes/context7.md) | Hosted MCP | None needed at low limits, optional API key as Bearer token | Community recipe, unverified |
+| [CORE](recipes/core.md) | Hosted API | Optional free CORE API key as a Bearer token in the Authorization header, collected through Muse's secure form; full text needs a key | Community recipe, unverified |
 | [Deepgram](recipes/deepgram.md) | Hosted API | API key | Community recipe, unverified |
 | [DeepSeek](recipes/deepseek.md) | Hosted API | API key | Community recipe, unverified |
 | [DeepWiki](recipes/deepwiki.md) | Hosted MCP | None, public repositories only | Community recipe, unverified |
@@ -98,6 +100,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Google Pollen](recipes/google-pollen.md) | Hosted API | API key | Community recipe, unverified |
 | [Govee Lights](recipes/govee.md) | Hosted API | API key in Govee-API-Key header, applied for in the Govee Home app | Community recipe, unverified |
 | [Groq](recipes/groq.md) | Hosted API | API key as a Bearer token in the Authorization header, collected through the secure flow | Community recipe, unverified |
+| [HathiTrust](recipes/hathitrust.md) | Hosted API | None | Community recipe, unverified |
 | [Health Vietnam](recipes/health-vietnam.md) | Hosted MCP | None (public read-only, rate-limited to 15 requests/day per client) | Community recipe, unverified |
 | [HeyGen](recipes/heygen.md) | Hosted API | API key | Community recipe, unverified |
 | [Home Assistant](recipes/home-assistant.md) | Self-hosted | OAuth sign-in | Community recipe, unverified |
@@ -108,12 +111,15 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [iCloud](recipes/icloud.md) | Community package | Apple ID email plus app-specific password (two-factor authentication required), entered through Muse's secure form | Community recipe, unverified |
 | [Ideogram](recipes/ideogram.md) | Hosted API | API key | Community recipe, unverified |
 | [Immich](recipes/immich.md) | Self-hosted | Scoped API key in x-api-key header | Community recipe, unverified |
+| [Internet Archive](recipes/internet-archive.md) | Community package | None | Community recipe, unverified |
 | [Jellyfin](recipes/jellyfin.md) | Self-hosted | API key in Authorization: MediaBrowser Token header | Community recipe, unverified |
+| [Khan Academy](recipes/khan-academy.md) | Community package | None | Community recipe, unverified |
 | [Kit (ConvertKit)](recipes/kit.md) | Hosted API | API key | Community recipe, unverified |
 | [Kling AI](recipes/kling.md) | Hosted API | Access key and secret | Community recipe, unverified |
 | [Langfuse](recipes/langfuse.md) | Hosted API | Public and secret key | Community recipe, unverified |
 | [Lemon Squeezy](recipes/lemon-squeezy.md) | Hosted API | API key | Community recipe, unverified |
 | [Letta](recipes/letta.md) | Hosted API | API key | Community recipe, unverified |
+| [LibreTexts](recipes/libretexts.md) | Community package | None | Community recipe, unverified |
 | [LinkedIn](recipes/linkedin.md) | Community package | LinkedIn sign-in per its docs | Community recipe, unverified |
 | [Lob](recipes/lob.md) | Hosted API | API key | Community recipe, unverified |
 | [Loops](recipes/loops.md) | Hosted API | API key | Community recipe, unverified |
@@ -123,6 +129,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Mealie](recipes/mealie.md) | Self-hosted | API token through the secure flow | Community recipe, unverified |
 | [Mem0](recipes/mem0.md) | Hosted API | API key | Community recipe, unverified |
 | [Mistral AI](recipes/mistral.md) | Hosted API | API key | Community recipe, unverified |
+| [MIT OpenCourseWare](recipes/mit-opencourseware.md) | Community package | None | Community recipe, unverified |
 | [monday.com](recipes/monday.md) | Hosted API | API token | Community recipe, unverified |
 | [Moonraker (Klipper)](recipes/moonraker.md) | Self-hosted | None on LAN, or API key | Community recipe, unverified |
 | [Muse Local Gateway](recipes/muse-local-gateway.md) | Self-hosted | Tailnet access | Community recipe, unverified |
@@ -144,6 +151,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [OpenAI API](recipes/openai.md) | Hosted API | API key | Community recipe, unverified |
 | [OpenLore](recipes/openlore.md) | Self-hosted | Bearer token for a dedicated read-only identity, or OAuth | Official project guide |
 | [OpenRouter](recipes/openrouter.md) | Hosted API | API key as Authorization: Bearer header, collected through the secure flow | Community recipe, unverified |
+| [OpenStax](recipes/openstax.md) | Hosted MCP | OAuth sign-in with a free OpenStax account through Muse's secure sign-in flow | Official vendor guide |
 | [OpenWeatherMap](recipes/openweathermap.md) | Hosted API | API key | Community recipe, unverified |
 | [Oura Ring](recipes/oura.md) | Hosted API | OAuth: register your own app at cloud.ouraring.com/oauth/applications, client ID and secret through the secure flow | Community recipe, unverified |
 | [Paddle](recipes/paddle.md) | Hosted API | API key | Community recipe, unverified |
@@ -163,6 +171,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [PostHog](recipes/posthog.md) | Hosted API | Personal API key | Community recipe, unverified |
 | [Postmark](recipes/postmark.md) | Hosted API | Server token | Community recipe, unverified |
 | [Printful](recipes/printful.md) | Hosted API | OAuth / API token | Community recipe, unverified |
+| [Project Gutenberg](recipes/project-gutenberg.md) | Hosted API | None | Community recipe, unverified |
 | [Prusa Connect](recipes/prusa-connect.md) | Hosted API | API token | Community recipe, unverified |
 | [Rachio](recipes/rachio.md) | Hosted API | API key | Community recipe, unverified |
 | [Railway](recipes/railway.md) | Hosted API | API token | Community recipe, unverified |
@@ -179,6 +188,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [S3 Blob Store](recipes/s3-blob-store.md) | Community package | Per its setup docs | Community recipe, unverified |
 | [Sapling](recipes/sapling.md) | Hosted API | API key as a Bearer token in the Authorization header, collected through the secure flow | Community recipe, unverified |
 | [Seerr (NAS media requests)](recipes/seerr/README.md) | Self-hosted | API key in X-Api-Key header, plus mandatory X-Api-User for a limited Seerr user | Verified |
+| [Semantic Scholar](recipes/semantic-scholar.md) | Hosted MCP | Ai2 Asta API key in the x-api-key header, collected through Muse's secure form | Community recipe, unverified |
 | [SendGrid](recipes/sendgrid.md) | Hosted API | API key | Community recipe, unverified |
 | [Sentry](recipes/sentry.md) | Hosted API | Auth token | Community recipe, unverified |
 | [Shippo](recipes/shippo.md) | Hosted API | API token | Community recipe, unverified |
@@ -188,6 +198,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [SnapTrade (Wealthsimple + other brokerages)](recipes/snaptrade.md) | Hosted MCP | OAuth 2.0 sign-in with PKCE and dynamic client registration through Muse's secure sign-in flow, read scope only. No API keys. | Community recipe, unverified |
 | [Splitwise](recipes/splitwise.md) | Community package | API key as Bearer token | Community package, code reviewed |
 | [Square](recipes/square.md) | Hosted API | Access token | Community recipe, unverified |
+| [Standard Ebooks](recipes/standard-ebooks.md) | Hosted API | None for new-releases feed; Patrons Circle email with blank password for OPDS catalogue | Community recipe, unverified |
 | [Supabase](recipes/supabase.md) | Hosted API | Personal access token | Community recipe, unverified |
 | [SwitchBot](recipes/switchbot.md) | Hosted API | Token and secret | Community recipe, unverified |
 | [Tally](recipes/tally.md) | Hosted API | API key | Community recipe, unverified |
