@@ -12,6 +12,7 @@ What changed, newest first.
 - Community list is now 201. Total is 577 with official connectors.
 
 [WEBSITE]
+- Added a contributors page thanking everyone who helped.
 - Added this changelog page, with the same header as the homepage.
 - Made the header the same on every page.
 - Cleaned up the header.
