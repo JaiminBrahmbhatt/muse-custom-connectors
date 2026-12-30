@@ -23,6 +23,10 @@ That validates the catalog, generates the recipe page under `recipes/`, and buil
 
 A recipe that needs code, like Seerr, lives in its own folder under `recipes/<id>/` with a README, a setup prompt, parameterized helper code with no personal values, and a connector doc template. The catalog entry points at it and `scripts/build.py` leaves it alone.
 
+## Credit for superseded pull requests
+
+When a contributor's pull request cannot merge as-is (for example it is based on old main, or checks cannot run on a fork) and a maintainer opens a superseding pull request with their work, credit the original author so GitHub counts the contribution: add a `Co-authored-by: Name <id+login@users.noreply.github.com>` trailer to the superseding commit (use the author's GitHub no-reply email), name them in the pull request body, comment on and link the original pull request, and add them to `CONTRIBUTORS.md` if they are not listed yet. A closed, unmerged pull request alone does not put its author in the repository Contributors list; the co-author trailer on the merged commit does.
+
 ## Review bar
 
 A recipe is rejected if its prompt asks a user to paste a credential in chat, hides a write inside a read, disables approval prompts, or cannot say what data the connector can reach.
