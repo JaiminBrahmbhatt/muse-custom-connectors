@@ -12,7 +12,7 @@ What changed, newest first.
 - Community list is now 201. Total is 577 with official connectors.
 
 [WEBSITE]
-- Added this changelog page.
+- Added this changelog page, with the same header as the homepage.
 
 [FIXES]
 - Fixed Sapling pricing and the Health Vietnam tool count.
