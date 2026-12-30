@@ -46,65 +46,125 @@ else if (mode === 'light' || mode === 'dark') root.dataset.theme = mode;
 <main class="wrap changelog">
 <a class="back" href="/">&larr; All connectors</a>
 <h1>Changelog</h1>
-<p>How this catalog started, and what changed since. Every catalog or website change adds an entry here in the same pull request, newest first. This file is also the source for the website's <a href="https://muse-custom-connectors.vercel.app/changelog/">changelog page</a>.</p>
+<p>What changed, newest first. This file also builds the website <a href="https://muse-custom-connectors.vercel.app/changelog/">changelog page</a>.</p>
 <h2>2026-12-30</h2>
+<p>[NEW CONNECTORS]</p>
 <ul>
-<li>Added 11 free education and books connectors in one batch: OpenStax (official MCP), Project Gutenberg via Gutendex, Semantic Scholar, arXiv, Internet Archive, Khan Academy, MIT OpenCourseWare, CORE, Standard Ebooks, LibreTexts, and HathiTrust. Community catalog reached <strong>200</strong>, total <strong>575</strong> with official connectors.</li>
-<li>Added this changelog, on GitHub and as a page on the website.</li>
-<li>Merged the five open community pull requests after fixing their checks: Buffer, Sapling (pricing corrected to paid-only detector), Health Vietnam, and XFeedAPI. Webull was redesigned around its official Cloud MCP with OAuth and a Non-Trading grant instead of a local secret file. Contributors were credited and thanked on their pull requests.</li>
-<li>Added iCloud (Mail, Calendar, Contacts) credited to MrGo2/icloud-mcp, and SnapTrade read-only for Wealthsimple Canada and other brokerages.</li>
-<li>Health Vietnam entry updated to 60 clinical tools after the author confirmed the count.</li>
+<li>Added 11 free education and book connectors: OpenStax, Project Gutenberg, Semantic Scholar, arXiv, Internet Archive, Khan Academy, MIT OpenCourseWare, CORE, Standard Ebooks, LibreTexts, and HathiTrust.</li>
+<li>Added Buffer, Sapling, Health Vietnam, XFeedAPI, and Webull from community pull requests. Contributors credited on each entry.</li>
+<li>Added iCloud for Mail, Calendar, and Contacts. Credit to MrGo2/icloud-mcp.</li>
+<li>Added SnapTrade read-only for Wealthsimple Canada and other brokerages.</li>
+<li>Community list is now 200. Total is 575 with official connectors.</li>
+</ul>
+<p>[WEBSITE]</p>
+<ul>
+<li>Added this changelog page.</li>
+<li>Every change now adds a changelog entry in the same pull request.</li>
+</ul>
+<p>[FIXES]</p>
+<ul>
+<li>Fixed Sapling pricing. The detector is paid only, there is no free detector.</li>
+<li>Rebuilt Webull around its official login. No secret key file, no trading access.</li>
+<li>Health Vietnam now says 60 clinical tools. The author confirmed the count.</li>
 </ul>
 <h2>2026-12-29</h2>
+<p>[WEBSITE]</p>
 <ul>
-<li>Every connector URL became a proper path, <code>/connectors/&lt;id&gt;/</code>, for all 557 connectors at the time, official and community. No more <code>#</code> links. Old hash links still convert to the path.</li>
-<li>Generated a full page for each of the 375 official connectors, with a Connect button and how-to-connect steps. Sitemap grew to 558 URLs.</li>
-<li>Tried removing the modal for full pages only, then reverted to the working modal view the same day after clicks broke. Lesson kept: content changes and navigation changes do not ship together.</li>
-<li>Made setup placeholders obvious: all 32 entries with <code>&lt;you&gt;</code>, <code>&lt;host&gt;</code>, or similar parts in their prompt got a filled fictional example, such as <code>garmin-mcp-app.alex.workers.dev</code>, plus where to find the real value.</li>
-<li>Google Search Console verified, sitemap submitted and read successfully with 183 discovered pages at the time. Bing Webmaster Tools imported from Search Console.</li>
+<li>Every connector link is now a clean path, like <code>/connectors/immich/</code>. No more <code>#</code> links.</li>
+<li>Old <code>#</code> links still work. They turn into the clean path.</li>
+<li>Added a full page for each of the 375 official connectors.</li>
+<li>Each official page has a Connect button and simple setup steps.</li>
+<li>Tried removing the pop-up view. Clicks broke, so it was reverted the same day.</li>
+<li>Setup prompts with parts like <code>&lt;you&gt;</code> now show a filled example, like <code>garmin-mcp-app.alex.workers.dev</code>.</li>
+<li>Google verified the site and read the sitemap.</li>
+<li>Bing imported the site from Google.</li>
 </ul>
 <h2>2026-12-28</h2>
+<p>[NEW CONNECTORS]</p>
 <ul>
-<li>SEO basics shipped: meta description, canonical, Open Graph and Twitter cards, JSON-LD, <code>robots.txt</code>, and a generated <code>sitemap.xml</code>. Google site verification added; do not remove it.</li>
-<li>Per-connector pages launched for community connectors, each with its own title, description, setup prompt, source, and related connectors. Homepage rows link to them while the modal still opens in place.</li>
-<li>Added <code>llms.txt</code> and <code>llms-full.txt</code> so AI assistants can read the whole catalog as plain text.</li>
-<li>Fixed all 6 Dependabot alerts, one dev-only package (<code>domutils</code>) pinned through an npm override.</li>
-<li>AgentsChat added from the daily scan. Community catalog reached 182.</li>
+<li>Added AgentsChat. Community list reached 182.</li>
+</ul>
+<p>[WEBSITE]</p>
+<ul>
+<li>Added a full page for each community connector.</li>
+<li>Added page titles, descriptions, and share cards for search engines.</li>
+<li>Added <code>robots.txt</code> and a sitemap.</li>
+<li>Added <code>llms.txt</code> so AI assistants can read the full list as plain text.</li>
+</ul>
+<p>[FIXES]</p>
+<ul>
+<li>Fixed all 6 Dependabot alerts. One dev-only package was the cause.</li>
 </ul>
 <h2>2026-12-27</h2>
+<p>[NEW CONNECTORS]</p>
 <ul>
-<li>Harvested the awesome-muse lists: 123 connectors added in one batch, each verified against its primary source with a source link, attribution, and permission scope. Community catalog jumped from 61 to 184.</li>
-<li>Fixed 10 stale entries found in that batch: removed PlayHT, Amadeus self-service, and Black Forest Labs (now an official FLUX duplicate), and corrected Hume, Firecrawl, Pipedrive, Oura, DocuSign, Upstash, and Lemon Squeezy. Catalog settled at 181.</li>
-<li>GitHub Sponsors enrolled, funding file and support link added.</li>
-<li>Example chat got a play/pause icon button in its header; the duplicate outer button was removed.</li>
-<li>Vinted, MuseTap, and Roblox added from GitHub issues.</li>
-<li>Change rule set: always pull latest main first, never save over a file from an older copy, and make changes through a pull request, merging when clean or rebasing when not. Main is branch-protected with a validate check.</li>
-<li>Daily scan started: awesome lists, official list refresh, duplicate audit, and community feedback, quiet when nothing changes.</li>
+<li>Added 123 connectors from the awesome-muse lists. Community list went from 61 to 184.</li>
+<li>Added Vinted, MuseTap, and Roblox from GitHub issues.</li>
+</ul>
+<p>[WEBSITE]</p>
+<ul>
+<li>Added a play and pause button to the example chat.</li>
+<li>Removed the duplicate play and pause button outside the chat.</li>
+<li>Added GitHub Sponsors and a support link.</li>
+</ul>
+<p>[FIXES]</p>
+<ul>
+<li>Removed PlayHT, Amadeus self-service, and Black Forest Labs. They shut down or became official.</li>
+<li>Fixed Hume, Firecrawl, Pipedrive, Oura, DocuSign, Upstash, and Lemon Squeezy entries. Community list settled at 181.</li>
+</ul>
+<p>[OTHER]</p>
+<ul>
+<li>New rule: pull the latest main first, change files in a pull request, merge when clean.</li>
+<li>Daily scan started for new connectors and community feedback.</li>
 </ul>
 <h2>2026-12-26</h2>
+<p>[NEW CONNECTORS]</p>
 <ul>
-<li>Official tab launched and expanded to <strong>375 official connectors</strong>, each with a Connect button and a verified logo or letter tile. Community and official sit side by side so duplicates are easy to spot.</li>
-<li>Permission scope tags added to community entries: Read-only, Read + write, or You decide the scope.</li>
-<li>All 8 Astryx themes restored, design system unified around shared tokens, one Tile component, and shared pill styles. Phone layout and modal scrolling fixed.</li>
-<li>Master prompt added: paste it into Muse and it fetches both lists and suggests the 10 connectors that fit you. Copy button included because long prompt links fail in the Android app.</li>
-<li>14 open-API and self-hosted entries added, including Frigate, Nextcloud, Mealie, Actual Budget, Uptime Kuma, Open-Meteo, and Wikidata. Govee Lights added from feedback.</li>
-<li>Vercel Analytics script added; recording starts once Web Analytics is enabled in the Vercel dashboard.</li>
+<li>Added 14 open and self-hosted connectors, including Frigate, Nextcloud, Mealie, Actual Budget, Uptime Kuma, Open-Meteo, and Wikidata.</li>
+<li>Added Govee Lights from feedback.</li>
+</ul>
+<p>[WEBSITE]</p>
+<ul>
+<li>Added the Official tab with 375 official connectors.</li>
+<li>Each official connector has a Connect button and a real logo or letter tile.</li>
+<li>Added permission tags: Read-only, Read + write, and You decide the scope.</li>
+<li>Restored all 8 themes. Fixed phone layout and pop-up scrolling.</li>
+<li>Added the master prompt. Paste it into Muse and it suggests 10 connectors for you.</li>
+<li>Added a copy button for the master prompt. Long links break in the Android app.</li>
 </ul>
 <h2>2026-12-25</h2>
+<p>[NEW CONNECTORS]</p>
 <ul>
-<li>Community feedback loop started on Threads, Reddit, and GitHub: Tapo, RSS Reader, Obsidian, and PhotoPrism added from requests, with finders credited.</li>
-<li>Free AI second-opinion recipes added: Gemini, Groq, NVIDIA NIM, and Cloudflare Workers AI.</li>
-<li>Magnify, Blender, OBS Studio, and Baby Papago added from Threads; Desktop Commander Remote, OpenRouter, Polar, and Resend from a shared directory. ElevenLabs and Crosswalk skipped as official duplicates.</li>
-<li>Logos added for 14 connectors, only real verified logos; letter tiles where none exists.</li>
-<li>Connector request form and vote links added on GitHub.</li>
-<li>Validate catalog workflow added, so every pull request checks the catalog and generated site.</li>
+<li>Added Tapo, RSS Reader, Obsidian, and PhotoPrism from community requests.</li>
+<li>Added Gemini, Groq, NVIDIA NIM, and Cloudflare Workers AI recipes.</li>
+<li>Added Magnify, Blender, OBS Studio, and Baby Papago from Threads.</li>
+<li>Added Desktop Commander Remote, OpenRouter, Polar, and Resend.</li>
+<li>Skipped ElevenLabs and Crosswalk. Muse already offers them officially.</li>
+</ul>
+<p>[WEBSITE]</p>
+<ul>
+<li>Added real logos for 14 connectors. Letter tiles where no real logo exists.</li>
+<li>Added a connector request form on GitHub.</li>
+</ul>
+<p>[OTHER]</p>
+<ul>
+<li>Added the Validate catalog check for every pull request.</li>
 </ul>
 <h2>2026-12-24</h2>
+<p>[NEW CONNECTORS]</p>
 <ul>
-<li>The catalog started: recipes for Muse custom connectors scattered across GitHub, collected in one place with a copy-paste setup prompt each. First version had 25 entries and a simple website.</li>
-<li>First audit removed Linear and Postiz because Muse already offers official connectors for them, and the &quot;not already official&quot; rule was written into the contributing guide. Catalog settled at 23 verified entries.</li>
-<li>Website rebuilt with Astryx: search, filters, themes, dark mode, and Open in Muse buttons.</li>
-<li>Source attribution added to entries: who found a recipe, where, and when.</li>
+<li>The catalog started with 25 entries.</li>
+<li>Removed Linear and Postiz. Muse already offers them officially.</li>
+<li>First checked list settled at 23 entries.</li>
+</ul>
+<p>[WEBSITE]</p>
+<ul>
+<li>First website shipped with search, filters, themes, dark mode, and Open in Muse buttons.</li>
+<li>Entries now credit who found each recipe, where, and when.</li>
+</ul>
+<p>[OTHER]</p>
+<ul>
+<li>New rule: do not add a connector Muse already offers officially.</li>
 </ul>
 </main>
 <script defer src="/_vercel/insights/script.js"></script>
