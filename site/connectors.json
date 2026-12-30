@@ -1777,5 +1777,13 @@
     "need": "A Buffer account and its personal API key.",
     "note": "Drafts are the default; scheduling or publishing is allowed only after explicit approval of the exact content and time.",
     "scope": "read-write"
+  },
+  "sapling": {
+    "name": "Sapling",
+    "does": "Score a draft for AI authorship before you send it.",
+    "ask": "Does this draft sound AI-written?",
+    "need": "A Sapling API key with paid detector access ($5 minimum, then $5 per 1M characters). The free trial does not include the detector.",
+    "note": "Paid-only detector. Scored text goes to Sapling; the connector always sends zero_retention: true.",
+    "scope": "read-only"
   }
 }

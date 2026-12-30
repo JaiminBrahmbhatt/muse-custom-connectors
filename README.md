@@ -176,6 +176,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Roblox](recipes/roblox.md) | Hosted API | None | Community recipe, unverified |
 | [RSS Reader](recipes/rss-reader.md) | Community package | None, public feeds only | Community recipe, unverified |
 | [S3 Blob Store](recipes/s3-blob-store.md) | Community package | Per its setup docs | Community recipe, unverified |
+| [Sapling](recipes/sapling.md) | Hosted API | API key as a Bearer token in the Authorization header, collected through the secure flow | Community recipe, unverified |
 | [Seerr (NAS media requests)](recipes/seerr/README.md) | Self-hosted | API key in X-Api-Key header, plus mandatory X-Api-User for a limited Seerr user | Verified |
 | [SendGrid](recipes/sendgrid.md) | Hosted API | API key | Community recipe, unverified |
 | [Sentry](recipes/sentry.md) | Hosted API | Auth token | Community recipe, unverified |
