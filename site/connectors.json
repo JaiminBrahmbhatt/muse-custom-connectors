@@ -1785,5 +1785,13 @@
     "need": "A Sapling API key with paid detector access ($5 minimum, then $5 per 1M characters). The free trial does not include the detector.",
     "note": "Paid-only detector. Scored text goes to Sapling; the connector always sends zero_retention: true.",
     "scope": "read-only"
+  },
+  "health-vietnam": {
+    "name": "Health Vietnam",
+    "does": "Search clinical calculators, health quizzes, and guides.",
+    "ask": "Calculate WHO Asia-Pacific BMI or eGFR",
+    "need": "Nothing. Zero-auth and read-only.",
+    "note": "Educational reference only. Never send PHI.",
+    "scope": "read-only"
   }
 }
