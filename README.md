@@ -98,6 +98,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Google Pollen](recipes/google-pollen.md) | Hosted API | API key | Community recipe, unverified |
 | [Govee Lights](recipes/govee.md) | Hosted API | API key in Govee-API-Key header, applied for in the Govee Home app | Community recipe, unverified |
 | [Groq](recipes/groq.md) | Hosted API | API key as a Bearer token in the Authorization header, collected through the secure flow | Community recipe, unverified |
+| [Health Vietnam](recipes/health-vietnam.md) | Hosted MCP | None (public read-only, rate-limited to 15 requests/day per client) | Community recipe, unverified |
 | [HeyGen](recipes/heygen.md) | Hosted API | API key | Community recipe, unverified |
 | [Home Assistant](recipes/home-assistant.md) | Self-hosted | OAuth sign-in | Community recipe, unverified |
 | [Homey](recipes/homey.md) | Self-hosted | Homey API key / local token | Community recipe, unverified |
