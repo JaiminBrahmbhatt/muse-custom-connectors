@@ -1793,5 +1793,13 @@
     "need": "Nothing. Zero-auth and read-only.",
     "note": "Educational reference only. Never send PHI.",
     "scope": "read-only"
+  },
+  "xfeedapi": {
+    "name": "XFeedAPI",
+    "does": "Search public X posts and read timelines.",
+    "ask": "What are people saying about our launch?",
+    "need": "A dedicated XFeedAPI key.",
+    "note": "Verify access for free. Approve a credit limit before each data call.",
+    "scope": "you-decide"
   }
 }
