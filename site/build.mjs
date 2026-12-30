@@ -8,7 +8,7 @@ import parseSelector from 'postcss-selector-parser';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {Theme} from '@astryxdesign/core/theme';
-import {Page, Solo} from './page.mjs';
+import {Header, Page, Solo} from './page.mjs';
 
 const SITE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.dirname(SITE), DOCS = path.join(ROOT, 'docs');
 const REPO = 'https://github.com/JaiminBrahmbhatt/muse-custom-connectors';
@@ -297,7 +297,7 @@ for (const [id, c] of all) {
   ]});
   const shown = c.official ? {...c, about: c.does, prompt: `Connect my ${c.title} account`} : c;
   const similar = (near[id] ?? []).map(other => [other, connectors[other] ?? official[other]]);
-  const body = render(Solo, {c: shown, near: similar, count: all.length})
+  const body = render(Solo, {c: shown, near: similar, count: all.length, themes, repo: REPO})
     .replace('<dialog ', '<dialog open role="region" ')
     .replace(/<h2([^>]*id="sheet-title"[^>]*)>([\s\S]*?)<\/h2>/, '<h1$1>$2</h1>');
   const own = inline({[id]: c.official ? {title: c.title, official: true, does: c.does, about: c.does, ask: '', prompt: shown.prompt} : facts(id, c)});
@@ -392,18 +392,16 @@ ${head}
 .changelog li{overflow-wrap:anywhere}
 .changelog a{color:var(--color-text-accent)}
 .changelog code{font-size:.92em;overflow-wrap:anywhere}
-.changelog{padding-top:8px}.top nav a[aria-current]{text-decoration:underline;text-underline-offset:4px}@media(max-width:640px){.top nav{gap:8px}.top nav a[href='/#how']{display:none}}
+.changelog{padding-top:8px}
 </style>
 <script>${early}</script>
 </head>
 <body>
-<header class="top wrap">
-<a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span>Muse Custom Connectors</span></a>
-<nav><a href="/#how">How it works</a><a href="/#connectors">Connectors</a><a href="/changelog/" aria-current="page">Changelog</a><a href="${REPO}" aria-label="GitHub repository"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg></a></nav>
-</header>
+${render(Header, {themes, repo: REPO, active: 'changelog'})}
 <main class="wrap changelog">
 ${mdHtml(read(ROOT, 'CHANGELOG.md'))}
 </main>
+<script src="/app.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

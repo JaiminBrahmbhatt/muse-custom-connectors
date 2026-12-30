@@ -104,10 +104,23 @@ const Hero = ({connectors, master}) => {
 const ThemeMenu = ({themes}) => h('div', {id: 'themes', popover: 'auto', role: 'dialog', 'aria-label': 'Theme'},
   h('div', {className: 'modes', role: 'group', 'aria-label': 'Light or dark'},
     [['', 'Auto'], ['light', 'Light'], ['dark', 'Dark']].map(([value, label]) =>
-      h(ToggleButton, {key: value, label, isPressed: !value, 'data-mode-choice': value}, label))),
+      h('button', {key: value, type: 'button', 'aria-pressed': !value, 'data-mode-choice': value}, label))),
   h('div', {className: 'looks', role: 'group', 'aria-label': 'Theme'},
-    themes.map(t => h(ToggleButton, {key: t.slug, label: t.name, isPressed: t.slug === 'muse', 'data-theme-choice': t.slug, 'data-only': t.only,
-      icon: h('span', {className: 'swatch', style: {background: `linear-gradient(135deg, ${t.body} 50%, ${t.accent} 50%)`}})}, t.name))));
+    themes.map(t => h('button', {key: t.slug, type: 'button', 'aria-pressed': t.slug === 'muse', 'data-theme-choice': t.slug, 'data-only': t.only},
+      h('span', {className: 'swatch', style: {background: `linear-gradient(135deg, ${t.body} 50%, ${t.accent} 50%)`}}), t.name))));
+
+// The one header every page shares: brand, How it works, Connectors, Changelog, GitHub, Theme.
+// Only the active link's underline differs between pages.
+export const Header = ({themes, repo, active, home}) => h(React.Fragment, null,
+  h('header', {className: 'top wrap'},
+    h('a', {className: 'brand', href: '/'}, h('img', {src: '/favicon.svg', alt: '', width: 36, height: 36}), h('span', null, 'Muse Custom Connectors')),
+    h('nav', null,
+      h('a', {href: home ? '#how' : '/#how', 'aria-current': active === 'how' ? 'page' : undefined}, 'How it works'),
+      h('a', {href: home ? '#connectors' : '/#connectors', 'aria-current': active === 'connectors' ? 'page' : undefined}, 'Connectors'),
+      h('a', {href: '/changelog/', 'aria-current': active === 'changelog' ? 'page' : undefined}, 'Changelog'),
+      h('a', {className: 'gh', href: repo, 'aria-label': 'GitHub repository'}, githubMark),
+      h('button', {type: 'button', className: 'theme-btn', 'aria-label': 'Theme', popoverTarget: 'themes'}, halfMoon, h('span', {dir: 'ltr'}, 'Theme')))),
+  h(ThemeMenu, {themes}));
 
 // One connector in full, and the only place its details are laid out. On a wide screen it sits beside the list; on a phone it
 // opens over the page. On the list page app.js fills it in; a connector's own page arrives filled in (c, near).
@@ -160,17 +173,14 @@ const Footer = () => h('footer', null, h('div', {className: 'wrap'}, h(Text, {as
   h('a', {className: 'pill pill-action sponsor', href: 'https://github.com/sponsors/JaiminBrahmbhatt', target: '_blank', rel: 'noopener'}, heartIcon, 'Sponsor')));
 
 // A connector's own page: the same details as on the list page. On a wide screen app.js then brings in the rest of the site around it.
-export const Solo = ({c, near, count}) => h(React.Fragment, null,
+export const Solo = ({c, near, count, themes, repo}) => h(React.Fragment, null,
+  h(Header, {themes, repo, active: 'connectors'}),
   h('main', null, h('section', {className: 'wrap', id: 'connectors', 'aria-labelledby': 'sheet-title'},
     h('div', {className: 'split'}, h('div', {className: 'side'}, h('noscript', null, h('a', {href: '/#connectors'}, `See all ${count} connectors`))), h(Details, {c, near})))),
   h(Footer));
 
 export const Page = ({connectors, all, themes, repo, master}) => h(React.Fragment, null,
-  h('header', {className: 'top wrap'},
-    h('a', {className: 'brand', href: '/'}, h('img', {src: '/favicon.svg', alt: '', width: 36, height: 36}), h('span', null, 'Muse Custom Connectors')),
-    h('nav', null, h('a', {href: '#how'}, 'How it works'), h('a', {href: '/changelog/'}, 'Changelog'), h(IconButton, {label: 'GitHub repository', variant: 'ghost', size: 'lg', href: repo, icon: githubMark}),
-      h(Button, {label: 'Theme', icon: halfMoon, size: 'lg', popoverTarget: 'themes'}))),
-  h(ThemeMenu, {themes}),
+  h(Header, {themes, repo, home: true}),
   h('main', null,
     h(Hero, {connectors, master}),
     h('section', {className: 'wrap', id: 'connectors', 'aria-labelledby': 'connectors-title'},
