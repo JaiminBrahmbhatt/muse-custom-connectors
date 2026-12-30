@@ -1915,5 +1915,21 @@
     "scope": "you-decide",
     "logo": "martllm.svg",
     "size": "80%"
+  },
+  "motion-ui-kit": {
+    "name": "Motion UI Kit",
+    "does": "Make pages Muse builds feel sharp with proven free animation libraries.",
+    "ask": "Add tasteful motion to my landing page",
+    "need": "A web project Muse is building for you. No account or key.",
+    "note": "Picks 2-3 libraries by job, not all of them. Free items only, licenses checked.",
+    "scope": "you-decide"
+  },
+  "video-editing-kit": {
+    "name": "Video Editing Kit",
+    "does": "Cut, caption and export videos with free FFmpeg and Whisper, plus Remotion motion graphics.",
+    "ask": "Turn this clip into a captioned vertical short",
+    "need": "Your video file. No account or key.",
+    "note": "Preview render first. Remotion free only for individuals and teams up to 3.",
+    "scope": "you-decide"
   }
 }

@@ -9,7 +9,8 @@ What changed, newest first.
 - Added Buffer, Sapling, Health Vietnam, XFeedAPI, Webull, iCloud, and SnapTrade.
 - Added Netic to the official list.
 - Added MartLLM, with paid-generation warnings.
-- Community list is now 201. Total is 577 with official connectors.
+- Added Motion UI Kit and Video Editing Kit.
+- Community list is now 203. Total is 579 with official connectors.
 
 [WEBSITE]
 - Added a contributors page thanking everyone who helped.

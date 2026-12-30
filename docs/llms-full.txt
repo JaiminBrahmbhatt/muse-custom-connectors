@@ -1,6 +1,6 @@
 # Muse Custom Connectors
 
-> Community setup prompts that connect your apps to Muse: 201 community connectors you add with one prompt, plus a list of 376 official connectors Muse already supports. Pick an app, send its setup prompt to Muse, and enter your credential in the secure form Muse shows.
+> Community setup prompts that connect your apps to Muse: 203 community connectors you add with one prompt, plus a list of 376 official connectors Muse already supports. Pick an app, send its setup prompt to Muse, and enter your credential in the secure form Muse shows.
 
 Muse is Meta's personal AI agent. Official connectors are built in under Settings, then Connectors. Custom connectors are different: your Muse builds one in chat for a service with an API or MCP server, and keeps the credential in its secure store. There is no official catalog of those recipes; this site is that catalog.
 
@@ -15,7 +15,7 @@ This is an independent community project, not affiliated with, endorsed by, or o
 ## Key links
 
 - [Homepage](https://muse-custom-connectors.vercel.app/): browse and search all connectors, copy the master prompt
-- [Community catalog (JSON)](https://muse-custom-connectors.vercel.app/catalog.json): 201 community connectors with setup prompts, auth, risk notes, and sources
+- [Community catalog (JSON)](https://muse-custom-connectors.vercel.app/catalog.json): 203 community connectors with setup prompts, auth, risk notes, and sources
 - [Official connectors (JSON)](https://muse-custom-connectors.vercel.app/official.json): 376 connectors Muse already supports
 - [Full connector list](https://muse-custom-connectors.vercel.app/llms-full.txt): every community and official connector with a one-line summary
 - [GitHub repository](https://github.com/JaiminBrahmbhatt/muse-custom-connectors): source, recipes, and contribution guide
@@ -23,7 +23,7 @@ This is an independent community project, not affiliated with, endorsed by, or o
 - [Request a connector](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/new?template=connector-request.yml)
 - [Vote on open requests](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 
-## Community connectors (201)
+## Community connectors (203)
 
 Each link is a page with what it does, what you need, its permission scope, and the setup prompt to send Muse.
 
@@ -126,6 +126,7 @@ Each link is a page with what it does, what you need, its permission scope, and 
 - [MIT OpenCourseWare connector for Muse](https://muse-custom-connectors.vercel.app/connectors/mit-opencourseware/): Find MIT OCW problem sets and exams by topic and practice. Category: Community package. Scope: Read-only. You will need: Nothing. No account or key; runs locally, needs poppler tools.
 - [monday.com connector for Muse](https://muse-custom-connectors.vercel.app/connectors/monday/): Boards, items and updates. Category: Hosted API. Scope: Read + write. You will need: An API token from monday.com.
 - [Moonraker (Klipper) connector for Muse](https://muse-custom-connectors.vercel.app/connectors/moonraker/): Klipper 3D printer status and control. Category: Self-hosted. Scope: Read + write. You will need: Your printer’s Moonraker address, such as printer.alex.ts.net, and an API key if you set one.
+- [Motion UI Kit connector for Muse](https://muse-custom-connectors.vercel.app/connectors/motion-ui-kit/): Make pages Muse builds feel sharp with proven free animation libraries. Category: Community package. Scope: You decide the scope. You will need: A web project Muse is building for you. No account or key.
 - [Muse Local Gateway connector for Muse](https://muse-custom-connectors.vercel.app/connectors/muse-local-gateway/): Work on your own computer over Tailscale, sandboxed. Category: Self-hosted. Scope: Read + write. You will need: Docker and a free Tailscale account, on the computer you want Muse to use.
 - [MuseTap connector for Muse](https://muse-custom-connectors.vercel.app/connectors/musetap/): Muse taps, swipes and types on your Android phone. Category: Hosted API. Scope: Read + write. You will need: Android phone and the MuseTap app.
 - [n8n connector for Muse](https://muse-custom-connectors.vercel.app/connectors/n8n/): Run the workflows you choose. Category: Self-hosted. Scope: Read + write. You will need: Your n8n address, such as n8n.alex.ts.net, and your sign-in.
@@ -215,6 +216,7 @@ Each link is a page with what it does, what you need, its permission scope, and 
 - [Vapi connector for Muse](https://muse-custom-connectors.vercel.app/connectors/vapi/): Voice AI phone agents and calls. Category: Hosted API. Scope: Read + write. You will need: A private API key from Vapi.
 - [Vaultwarden connector for Muse](https://muse-custom-connectors.vercel.app/connectors/vaultwarden/): Look up logins in your own password vault. Category: Self-hosted. Scope: Read-only. You will need: Your Vaultwarden address, such as vault.alex.ts.net, and your vault login.
 - [VEED connector for Muse](https://muse-custom-connectors.vercel.app/connectors/veed/): AI video editing and subtitles. Category: Hosted API. Scope: Read + write. You will need: An API key from VEED.
+- [Video Editing Kit connector for Muse](https://muse-custom-connectors.vercel.app/connectors/video-editing-kit/): Cut, caption and export videos with free FFmpeg and Whisper, plus Remotion motion graphics. Category: Community package. Scope: You decide the scope. You will need: Your video file. No account or key.
 - [Vinted connector for Muse](https://muse-custom-connectors.vercel.app/connectors/vinted/): Get alerts when matching secondhand deals are posted. Category: Community package. Scope: Read-only. You will need: Items, sizes and a price cap to watch.
 - [Wati connector for Muse](https://muse-custom-connectors.vercel.app/connectors/wati/): Work with WhatsApp contacts, chats and campaigns. Category: Hosted MCP. Scope: Read + write. You will need: Your Wati sign-in.
 - [Webflow connector for Muse](https://muse-custom-connectors.vercel.app/connectors/webflow/): Webflow sites, CMS items and forms. Category: Hosted API. Scope: Read + write. You will need: An API token from Webflow.

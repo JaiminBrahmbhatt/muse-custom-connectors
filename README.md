@@ -135,6 +135,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [MIT OpenCourseWare](recipes/mit-opencourseware.md) | Community package | None | Community recipe, unverified |
 | [monday.com](recipes/monday.md) | Hosted API | API token | Community recipe, unverified |
 | [Moonraker (Klipper)](recipes/moonraker.md) | Self-hosted | None on LAN, or API key | Community recipe, unverified |
+| [Motion UI Kit](recipes/motion-ui-kit.md) | Community package | None. Free libraries only; skip paid Pro items. | Community recipe, unverified |
 | [Muse Local Gateway](recipes/muse-local-gateway.md) | Self-hosted | Tailnet access | Community recipe, unverified |
 | [MuseTap](recipes/musetap.md) | Hosted API | Your own MuseTap api_key through the secure flow | Community recipe, unverified |
 | [n8n](recipes/n8n.md) | Self-hosted | OAuth preferred, or personal MCP access token | Community recipe, unverified |
@@ -224,6 +225,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Vapi](recipes/vapi.md) | Hosted API | Private API key | Community recipe, unverified |
 | [Vaultwarden](recipes/vaultwarden.md) | Self-hosted | Vault credentials through the secure flow | Community recipe, unverified |
 | [VEED](recipes/veed.md) | Hosted API | API key | Community recipe, unverified |
+| [Video Editing Kit](recipes/video-editing-kit.md) | Community package | None for FFmpeg and Whisper. Remotion is free for individuals and teams up to 3 people; larger companies need a paid Company License. | Community recipe, unverified |
 | [Vinted](recipes/vinted.md) | Community package | None for watching public listings; your own Vinted account for buying | Community recipe, unverified |
 | [Wati](recipes/wati.md) | Hosted MCP | OAuth sign-in, no API key | Official vendor guide |
 | [Webflow](recipes/webflow.md) | Hosted API | API token | Community recipe, unverified |
