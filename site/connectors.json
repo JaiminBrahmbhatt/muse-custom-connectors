@@ -1801,5 +1801,13 @@
     "need": "A dedicated XFeedAPI key.",
     "note": "Verify access for free. Approve a credit limit before each data call.",
     "scope": "you-decide"
+  },
+  "webull": {
+    "name": "Webull",
+    "does": "Check balances, positions and market data.",
+    "ask": "What are my current Webull positions?",
+    "need": "A Webull account. Sign in on Webull's own page and choose Non-Trading access for each account, never Trading.",
+    "note": "Unofficial recipe, not live-tested. No API keys. Revoke in the Webull app under Account, Account Management, AI Instruction Management.",
+    "scope": "you-decide"
   }
 }
