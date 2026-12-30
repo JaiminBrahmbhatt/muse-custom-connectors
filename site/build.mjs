@@ -8,7 +8,7 @@ import parseSelector from 'postcss-selector-parser';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {Theme} from '@astryxdesign/core/theme';
-import {Header, Page, Solo} from './page.mjs';
+import {Footer, Header, Page, Solo} from './page.mjs';
 
 const SITE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.dirname(SITE), DOCS = path.join(ROOT, 'docs');
 const REPO = 'https://github.com/JaiminBrahmbhatt/muse-custom-connectors';
@@ -401,6 +401,7 @@ ${render(Header, {themes, repo: REPO, active: 'changelog'})}
 <main class="wrap changelog">
 ${mdHtml(read(ROOT, 'CHANGELOG.md'))}
 </main>
+${render(Footer)}
 <script src="/app.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
