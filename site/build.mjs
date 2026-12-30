@@ -235,6 +235,7 @@ const keyLinks = [
   mdLink('Official connectors (JSON)', `${HOME}/official.json`, `${officialCount} connectors Muse already supports`),
   mdLink('Full connector list', `${HOME}/llms-full.txt`, 'every community and official connector with a one-line summary'),
   mdLink('GitHub repository', REPO, 'source, recipes, and contribution guide'),
+  mdLink('Changelog', `${HOME}/changelog/`, 'how the catalog started and what changed, newest first'),
   mdLink('Request a connector', `${REPO}/issues/new?template=connector-request.yml`),
   mdLink('Vote on open requests', `${REPO}/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement`),
   '',
@@ -266,7 +267,7 @@ fs.writeFileSync(path.join(DOCS, 'llms-full.txt'), [
   ...rowsOf(official),
   '',
 ].join('\n'));
-const urls = [`${HOME}/`, ...all.map(([id]) => pageOf(id))];
+const urls = [`${HOME}/`, `${HOME}/changelog/`, ...all.map(([id]) => pageOf(id))];
 fs.writeFileSync(path.join(DOCS, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(DOCS, 'official.json'), JSON.stringify(officialList) + '\n'); // the master prompt sends Muse here
@@ -333,3 +334,74 @@ ${body}
 </html>
 `);
 }
+
+
+/* ---- Changelog page, generated from CHANGELOG.md so repo and website never drift ---- */
+
+const mdInline = text => esc(text)
+  .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>')
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+  .replace(/`([^`]+)`/g, '<code>$1</code>');
+const mdHtml = md => {
+  const out = []; let list = false;
+  for (const line of md.split('\n')) {
+    if (line.startsWith('- ')) { if (!list) { out.push('<ul>'); list = true; } out.push(`<li>${mdInline(line.slice(2))}</li>`); continue; }
+    if (list) { out.push('</ul>'); list = false; }
+    if (line.startsWith('## ')) out.push(`<h2>${mdInline(line.slice(3))}</h2>`);
+    else if (line.startsWith('# ')) out.push(`<h1>${mdInline(line.slice(2))}</h1>`);
+    else if (line.trim()) out.push(`<p>${mdInline(line)}</p>`);
+  }
+  if (list) out.push('</ul>');
+  return out.join('\n');
+};
+const changelogUrl = `${HOME}/changelog/`;
+const changelogDesc = 'How the Muse Custom Connectors catalog started and what changed since, newest first.';
+const changelogLd = inline({'@context': 'https://schema.org', '@graph': [
+  {'@type': 'WebPage', name: 'Changelog: Muse Custom Connectors', url: changelogUrl, description: changelogDesc},
+  {'@type': 'BreadcrumbList', itemListElement: [
+    {'@type': 'ListItem', position: 1, name: 'Muse Custom Connectors', item: `${HOME}/`},
+    {'@type': 'ListItem', position: 2, name: 'Changelog', item: changelogUrl}]},
+]});
+fs.mkdirSync(path.join(DOCS, 'changelog'), {recursive: true});
+fs.writeFileSync(path.join(DOCS, 'changelog', 'index.html'), `<!doctype html>
+<html lang="en" data-astryx-theme="muse" data-astryx-theme-colors>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog: Muse Custom Connectors</title>
+<meta name="description" content="${changelogDesc}">
+<meta name="theme-color" content="#e6f3ff">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="${changelogUrl}">
+<meta property="og:title" content="Changelog: Muse Custom Connectors">
+<meta property="og:description" content="${changelogDesc}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${changelogUrl}">
+<meta property="og:site_name" content="Muse Custom Connectors">
+<meta property="og:image" content="${HOME}/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">${changelogLd}</script>
+${head}
+<link rel="stylesheet" href="/site.css">
+<style>
+.changelog{max-width:760px;margin-inline:auto;padding-block:28px 72px}
+.changelog h1{font-size:clamp(36px,6vw,54px);margin:0 0 12px}
+.changelog h2{font-size:26px;margin:38px 0 10px;padding-top:22px;border-top:1px solid var(--line)}
+.changelog p{color:var(--soft);margin:0 0 12px}
+.changelog ul{margin:0;padding-left:22px;display:grid;gap:10px}
+.changelog li{overflow-wrap:anywhere}
+.changelog a{color:var(--color-text-accent)}
+.changelog code{font-size:.92em;overflow-wrap:anywhere}
+.changelog .back{display:inline-block;min-height:44px;padding:10px 0;font-weight:600;color:var(--ink);text-decoration:none}
+</style>
+<script>${early}</script>
+</head>
+<body>
+<main class="wrap changelog">
+<a class="back" href="/">&larr; All connectors</a>
+${mdHtml(read(ROOT, 'CHANGELOG.md'))}
+</main>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
+`);

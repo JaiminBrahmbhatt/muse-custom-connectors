@@ -19,6 +19,7 @@ This is an independent community project, not affiliated with, endorsed by, or o
 - [Official connectors (JSON)](https://muse-custom-connectors.vercel.app/official.json): 375 connectors Muse already supports
 - [Full connector list](https://muse-custom-connectors.vercel.app/llms-full.txt): every community and official connector with a one-line summary
 - [GitHub repository](https://github.com/JaiminBrahmbhatt/muse-custom-connectors): source, recipes, and contribution guide
+- [Changelog](https://muse-custom-connectors.vercel.app/changelog/): how the catalog started and what changed, newest first
 - [Request a connector](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/new?template=connector-request.yml)
 - [Vote on open requests](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 
