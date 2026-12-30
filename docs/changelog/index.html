@@ -30,7 +30,7 @@
 .changelog li{overflow-wrap:anywhere}
 .changelog a{color:var(--color-text-accent)}
 .changelog code{font-size:.92em;overflow-wrap:anywhere}
-.changelog .back{display:inline-block;min-height:44px;padding:10px 0;font-weight:600;color:var(--ink);text-decoration:none}
+.changelog{padding-top:8px}.top nav a[aria-current]{text-decoration:underline;text-underline-offset:4px}@media(max-width:640px){.top nav{gap:8px}.top nav a[href='/#how']{display:none}}
 </style>
 <script>try {
 const root = document.documentElement, theme = localStorage.theme, mode = localStorage.mode;
@@ -43,8 +43,11 @@ else if (mode === 'light' || mode === 'dark') root.dataset.theme = mode;
 } catch {}</script>
 </head>
 <body>
+<header class="top wrap">
+<a class="brand" href="/"><img src="/favicon.svg" alt="" width="36" height="36"><span>Muse Custom Connectors</span></a>
+<nav><a href="/#how">How it works</a><a href="/#connectors">Connectors</a><a href="/changelog/" aria-current="page">Changelog</a><a href="https://github.com/JaiminBrahmbhatt/muse-custom-connectors" aria-label="GitHub repository"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg></a></nav>
+</header>
 <main class="wrap changelog">
-<a class="back" href="/">&larr; All connectors</a>
 <h1>Changelog</h1>
 <p>What changed, newest first.</p>
 <h2>2026-12-30</h2>
@@ -58,7 +61,7 @@ else if (mode === 'light' || mode === 'dark') root.dataset.theme = mode;
 </ul>
 <p>[WEBSITE]</p>
 <ul>
-<li>Added this changelog page.</li>
+<li>Added this changelog page, with the same header as the homepage.</li>
 </ul>
 <p>[FIXES]</p>
 <ul>
