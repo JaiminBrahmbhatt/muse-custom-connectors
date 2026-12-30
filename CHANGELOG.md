@@ -7,7 +7,8 @@ What changed, newest first.
 [NEW CONNECTORS]
 - Added 11 free education and book connectors, including OpenStax, Project Gutenberg, and MIT OpenCourseWare.
 - Added Buffer, Sapling, Health Vietnam, XFeedAPI, Webull, iCloud, and SnapTrade.
-- Community list is now 200. Total is 575 with official connectors.
+- Added Netic to the official list.
+- Community list is now 200. Total is 576 with official connectors.
 
 [WEBSITE]
 - Added this changelog page.
