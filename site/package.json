@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "test:ui": "node tests/ui.test.mjs"
   },
   "devDependencies": {
     "@astryxdesign/cli": "^0.7.36",
@@ -16,6 +17,7 @@
     "@astryxdesign/theme-stone": "^0.7.36",
     "@astryxdesign/theme-y2k": "^0.7.36",
     "@stylexjs/stylex": "^0.19.2",
+    "playwright-core": "^1.66.1",
     "postcss": "^8.5.35",
     "postcss-selector-parser": "^7.2.1",
     "react": "^19.3.1",
