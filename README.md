@@ -115,6 +115,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Immich](recipes/immich.md) | Self-hosted | Scoped API key in x-api-key header | Community recipe, unverified |
 | [Internet Archive](recipes/internet-archive.md) | Community package | None | Community recipe, unverified |
 | [Jellyfin](recipes/jellyfin.md) | Self-hosted | API key in Authorization: MediaBrowser Token header | Community recipe, unverified |
+| [KaiCalls](recipes/kaicalls.md) | Hosted MCP | OAuth sign-in on KaiCalls' own page through Muse's secure sign-in flow, or a scoped KaiCalls API key collected only through the secure flow and sent only to www.kaicalls.com. | Community recipe, unverified |
 | [Khan Academy](recipes/khan-academy.md) | Community package | None | Community recipe, unverified |
 | [Kit (ConvertKit)](recipes/kit.md) | Hosted API | API key | Community recipe, unverified |
 | [Kling AI](recipes/kling.md) | Hosted API | Access key and secret | Community recipe, unverified |
