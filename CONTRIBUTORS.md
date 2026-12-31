@@ -16,6 +16,7 @@ Thank you to everyone who opened a pull request or issue that helped grow this c
 - [@offmybach](https://github.com/offmybach) — Vinted ([#14](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/14))
 - [@arndhungerberg-maker](https://github.com/arndhungerberg-maker) — Revolut ([#57](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/57))
 - [@al-global-tech](https://github.com/al-global-tech) — MartLLM ([#71](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/71))
+- [@cgallic](https://github.com/cgallic) — KaiCalls ([#93](https://github.com/JaiminBrahmbhatt/muse-custom-connectors/issues/93))
 
 ## Automated
 

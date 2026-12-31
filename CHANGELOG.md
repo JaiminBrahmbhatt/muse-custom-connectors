@@ -2,6 +2,12 @@
 
 What changed, newest first.
 
+## 2026-12-31
+
+[NEW CONNECTORS]
+- Added KaiCalls, with paid and real-phone-call warnings.
+- Community list is now 204. Total is 580 with official connectors.
+
 ## 2026-12-30
 
 [NEW CONNECTORS]
