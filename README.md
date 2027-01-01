@@ -51,6 +51,7 @@ Want a recipe that is not here? [Open a connector request](https://github.com/Ja
 | [Audiobookshelf](recipes/audiobookshelf.md) | Self-hosted | API token through the secure flow | Community recipe, unverified |
 | [Baby Papago (Taiwan)](recipes/baby-papago.md) | Hosted MCP | None, public and read-only | Community recipe, unverified |
 | [Beatoven.ai](recipes/beatoven.md) | Hosted API | API key | Community recipe, unverified |
+| [Bleed](recipes/bleed.md) | Hosted MCP | No account. For a browser file, a short-lived bdp_ pairing code from Bleed Agents, Connect agent, collected only through Muse's secure credential flow, shortest duration and read access first; edit access only when you ask Muse to change the design. A bdk_ browser-pairing key, if used, also goes through the secure flow as a Bearer token sent only to bleed.build. | Community recipe, unverified |
 | [Blender (MCP for Blender)](recipes/blender.md) | Community package | None. The addon socket has no authentication or encryption | Community recipe, unverified |
 | [Blotato](recipes/blotato.md) | Hosted MCP | API key in blotato-api-key header | Official vendor guide |
 | [Bluesky](recipes/bluesky.md) | Hosted API | App password | Community recipe, unverified |

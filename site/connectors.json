@@ -1939,5 +1939,13 @@
     "need": "A paid KaiCalls account ($2 first week, then from $10/mo). Start read-only.",
     "note": "High risk: real calls to real people. Approve every call. Muse Phone already covers US business calls.",
     "scope": "you-decide"
+  },
+  "bleed": {
+    "name": "Bleed",
+    "does": "Design posters, covers and app UI as editable layers, in the browser or by CLI.",
+    "ask": "Design a poster I can edit",
+    "need": "Free, no account. A short-lived pairing code from Bleed, or the local Bleed CLI.",
+    "note": "Alpha, keep backups. Read access first, shortest pairing time. Ask before sharing a link.",
+    "scope": "you-decide"
   }
 }
