@@ -8,7 +8,7 @@ Design posters, covers, social graphics, landing pages and app UI with Muse in B
 - Maturity: Community recipe, unverified
 - Risk: Alpha software, keep backups of important files. A pairing code is a session credential granting read, comment or edit access for 15 minutes to 24 hours, so use the shortest time and least access that works and never paste it in chat. The hosted MCP can read requests in memory; local bleed mcp keeps the encryption key on your machine and uses end-to-end encrypted RPC. Share links can be opened by anyone who has them, so ask before sharing, exporting over an existing file, or deleting anything. Only use photos, fonts and artwork you have rights to use.
 - Source: https://github.com/anomalyco/bleed
-- Found via: Found via @rammcodes_ on Threads, https://www.threads.com/@rammcodes_/post/DhnzskNjkor, 2026-12-31; built by anomalyco, https://github.com/anomalyco/bleed
+- Found via: Found via @rammcodes_ on Threads, https://www.threads.com/@rammcodes_/post/DhnzskNjkor, 2026-12-31
 
 ## Setup prompt
 

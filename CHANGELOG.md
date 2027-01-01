@@ -8,6 +8,9 @@ What changed, newest first.
 - Added Bleed for designing posters and graphics, with MCP, CLI and design skill.
 - Community list is now 205. Total is 581 with official connectors.
 
+[FIXES]
+- Fixed the Bleed credit link.
+
 ## 2026-12-31
 
 [NEW CONNECTORS]
