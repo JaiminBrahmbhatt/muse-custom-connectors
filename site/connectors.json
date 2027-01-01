@@ -1947,5 +1947,13 @@
     "need": "Free, no account. A short-lived pairing code from Bleed, or the local Bleed CLI.",
     "note": "Alpha, keep backups. Read access first, shortest pairing time. Ask before sharing a link.",
     "scope": "you-decide"
+  },
+  "blood": {
+    "name": "Blood",
+    "does": "Write, test and ship Blood code with property tests and typed effects.",
+    "ask": "Build me a checklist app in Blood",
+    "need": "Free, MIT, no account. Muse installs the toolchain and reads the Blood skill.",
+    "note": "Early pre-alpha, expect breaking changes. Native crypto/TLS unaudited, not for production.",
+    "scope": "you-decide"
   }
 }

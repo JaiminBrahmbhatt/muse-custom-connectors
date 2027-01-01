@@ -6,7 +6,8 @@ What changed, newest first.
 
 [NEW CONNECTORS]
 - Added Bleed for designing posters and graphics, with MCP, CLI and design skill.
-- Community list is now 205. Total is 581 with official connectors.
+- Added Blood, so Muse can write and test code in the Blood language.
+- Community list is now 206. Total is 582 with official connectors.
 
 [FIXES]
 - Fixed the Bleed credit link.
