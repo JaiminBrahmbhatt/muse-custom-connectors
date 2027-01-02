@@ -1,0 +1,16 @@
+[
+  {"id": "money", "label": "Money", "words": "money finance"},
+  {"id": "health", "label": "Health and fitness", "words": "health fitness"},
+  {"id": "home", "label": "Home and family", "words": "home family"},
+  {"id": "food", "label": "Food", "words": "food"},
+  {"id": "travel", "label": "Travel", "words": "travel trip"},
+  {"id": "shopping", "label": "Shopping", "words": "shopping shop buy"},
+  {"id": "fun", "label": "Music, video and games", "words": "entertainment fun"},
+  {"id": "design", "label": "Photos and design", "words": "design creative"},
+  {"id": "social", "label": "Social media", "words": "social"},
+  {"id": "messages", "label": "Messages and mail", "words": "messages"},
+  {"id": "work", "label": "Work and notes", "words": "work productivity"},
+  {"id": "business", "label": "Business and selling", "words": "business"},
+  {"id": "code", "label": "Coding and AI", "words": "coding developer"},
+  {"id": "learn", "label": "Learning and research", "words": "learning study research"}
+]

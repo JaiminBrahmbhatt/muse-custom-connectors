@@ -33,13 +33,13 @@ const credit = text => {
   const [, words, url] = /^(.*?)(?:,?\s*(https?:\/\/[^\s,]+))?(?:,\s*\d{4}-\d\d-\d\d)?$/.exec(text ?? '');
   return !words || words.startsWith('Added ') ? {} : {credit: words, creditUrl: url};
 };
-const extras = json(SITE, 'connectors.json'), officialList = json(SITE, 'official.json'), searchWords = json(SITE, 'search-words.json');
+const extras = json(SITE, 'connectors.json'), officialList = json(SITE, 'official.json'), searchWords = json(SITE, 'search-words.json'), topics = json(SITE, 'topics.json');
 const connectors = Object.fromEntries(json(DOCS, 'catalog.json').connectors.map(e => {
   const x = extras[e.id] ?? {};
   return [e.id, {
     title: x.name ?? e.name, does: x.does ?? e.summary, ask: x.ask ?? '', need: x.need ?? e.auth, note: x.note ?? e.risk,
     scope: {'read-only': 'Read-only', 'read-write': 'Read + write', 'you-decide': 'You decide the scope'}[x.scope] ?? '',
-    keys: '', logo: x.logo ? `/logos/${x.logo}` : '', size: x.size ?? '100%',
+    keys: '', topics: x.topics, logo: x.logo ? `/logos/${x.logo}` : '', size: x.size ?? '100%',
     tile: x.tile ?? (x.logo ? '#fff' : tint(e.id)),
     prompt: fullPrompt(e), source: e.source.startsWith('http') && !e.source.startsWith(HOME) ? e.source : '',
     category: e.category, status: e.maturity, ...credit(e.attribution),
@@ -48,7 +48,7 @@ const connectors = Object.fromEntries(json(DOCS, 'catalog.json').connectors.map(
   }];
 }));
 const official = Object.fromEntries(officialList.connectors.map(c => [`o-${c.name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '')}`, {
-  title: c.name, does: c.does, official: true, category: c.category, keys: 'official', logo: c.logo && !c.logo.startsWith('http') ? `/${c.logo}` : c.logo, size: '80%',
+  title: c.name, does: c.does, official: true, category: c.category, keys: 'official', topics: c.topics, logo: c.logo && !c.logo.startsWith('http') ? `/${c.logo}` : c.logo, size: '80%',
   tile: c.tile ?? (c.logo ? '#fff' : tint(c.name)),
 }]));
 // Everyday words that should find an app, such as "fitness" for Garmin. A name that is no longer listed is skipped.
@@ -69,6 +69,11 @@ const near = {};
 // One list, A to Z. Symbols at the start of a name don't count.
 const order = c => c.title.normalize('NFD').replace(/^[^\p{L}\p{N}]+/u, '').toLowerCase();
 for (const c of [...Object.values(connectors), ...Object.values(official)]) if (c.logo && !c.logo.startsWith('http') && !fs.existsSync(path.join(SITE, 'static', c.logo))) throw new Error(`${c.title}: ${c.logo} does not exist.`);
+// Every app needs a place under at least one topic, so nothing is left out when people browse by one.
+for (const c of [...Object.values(connectors), ...Object.values(official)]) {
+  const wrong = c.topics?.trim() ? c.topics.split(' ').filter(t => !topics.some(x => x.id === t)) : ['none'];
+  if (wrong.length) throw new Error(`${c.title}: "topics" needs one or two of: ${topics.map(t => t.id).join(', ')}. Found: ${wrong.join(', ')}.`);
+}
 const sorted = apps => Object.entries(apps).sort(([, a], [, b]) => order(a) < order(b) ? -1 : 1);
 const all = sorted({...connectors, ...official});
 if (all.length !== Object.keys(connectors).length + officialList.connectors.length) throw new Error('Two apps share the same address.');
@@ -94,7 +99,7 @@ const themes = THEMES.map(([slug, name, only]) => ({slug, name, only, ...swatch(
 const render = (component, props) => renderToStaticMarkup(React.createElement(Theme, {theme: museTheme}, React.createElement(component, props)))
   .replace(/<link rel="preload"[^>]*>/g, '') // React's image hints; the page is small enough without them
   .replace(/^<div[^>]*data-astryx-theme=[^>]*>([\s\S]*)<\/div>$/, '$1'); // the theme sits on <html> instead of a wrapper
-const app = render(Page, {connectors, all, themes, repo: REPO, master: read(SITE, 'master-prompt.txt').trim()});
+const app = render(Page, {topics, connectors, all, themes, repo: REPO, master: read(SITE, 'master-prompt.txt').trim()});
 if (app.includes('data-astryx-theme=')) throw new Error('The theme wrapper is still on the page, so other themes would not apply.');
 
 /* ---- Styles: keep only what this page uses ---- */

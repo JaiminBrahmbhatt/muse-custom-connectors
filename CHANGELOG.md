@@ -2,6 +2,12 @@
 
 What changed, newest first.
 
+## 2027-01-02
+
+[WEBSITE]
+- Browse connectors by topic, such as Money, Food, or Travel. Every app is in at least one.
+- Search now looks at topics too.
+
 ## 2027-01-01
 
 [NEW CONNECTORS]

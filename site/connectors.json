@@ -7,7 +7,8 @@
     "note": "Keep locks, garage doors and alarms unshared.",
     "logo": "home-assistant.webp",
     "size": "66%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "home"
   },
   "immich": {
     "name": "Immich",
@@ -17,7 +18,8 @@
     "note": "Give the key read-only access.",
     "logo": "immich.svg",
     "size": "84%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "design"
   },
   "jellyfin": {
     "name": "Jellyfin",
@@ -27,7 +29,8 @@
     "note": "This key is close to admin access, so keep it private.",
     "logo": "jellyfin.svg",
     "size": "66%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "fun"
   },
   "seerr": {
     "name": "Seerr",
@@ -37,7 +40,8 @@
     "note": "The key alone has admin access. The limited user keeps Muse in bounds.",
     "logo": "seerr.svg",
     "size": "70%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "fun"
   },
   "paperless-ngx": {
     "name": "Paperless-ngx",
@@ -47,7 +51,8 @@
     "note": "Set up a separate user for Muse and start read-only.",
     "logo": "paperless-ngx.svg",
     "size": "68%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "work"
   },
   "n8n": {
     "name": "n8n",
@@ -57,7 +62,8 @@
     "note": "Share only a few. A workflow can do anything its logins allow.",
     "logo": "n8n.svg",
     "size": "76%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "work code"
   },
   "composio": {
     "name": "Composio",
@@ -68,7 +74,8 @@
     "logo": "composio.webp",
     "size": "100%",
     "tile": "#171614",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code work"
   },
   "wati": {
     "name": "Wati",
@@ -78,36 +85,40 @@
     "note": "Muse can message customers. Read each draft before it goes out.",
     "logo": "wati.svg",
     "size": "100%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "messages business"
   },
   "openlore": {
     "name": "OpenLore",
-    "does": "Search your team\u2019s knowledge base.",
+    "does": "Search your team’s knowledge base.",
     "ask": "What did our team decide about pricing?",
     "need": "Your OpenLore address, such as openlore.alex.ts.net, and a read-only token.",
     "note": "Your server will be on the public internet, so require sign-in.",
     "logo": "openlore.svg",
     "size": "100%",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "work"
   },
   "macro102": {
     "name": "macro102",
     "does": "Ask questions of an open economics textbook.",
     "ask": "Why do prices rise when interest rates fall?",
-    "need": "Nothing. It\u2019s free and public.",
+    "need": "Nothing. It’s free and public.",
     "note": "A safe one to try first.",
     "logo": "macro102.webp",
     "size": "100%",
     "tile": "#0b1425",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "muse-china-shopping": {
     "name": "China Shopping",
     "does": "Compare prices on Taobao, JD and Pinduoduo.",
     "ask": "Where is this rice cooker cheapest?",
     "need": "A Haina API key, which needs approval.",
-    "note": "It can\u2019t order or pay. Check the final price on the product page.",
-    "scope": "read-only"
+    "note": "It can’t order or pay. Check the final price on the product page.",
+    "scope": "read-only",
+    "topics": "shopping"
   },
   "pi-muse-connector": {
     "name": "Pi Muse",
@@ -118,7 +129,8 @@
     "logo": "pi.svg",
     "size": "92%",
     "tile": "#0c1440",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   },
   "amap": {
     "name": "Amap",
@@ -128,17 +140,19 @@
     "note": "Your searches and start point go to Amap. This installs community code.",
     "logo": "amap.svg",
     "size": "84%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "travel"
   },
   "arcade": {
     "name": "Arcade",
     "does": "Bring your work apps through one gateway.",
-    "ask": "What\u2019s new across my work apps?",
+    "ask": "What’s new across my work apps?",
     "need": "An Arcade account with a gateway that has the tools you want.",
     "note": "Muse can use every tool in the gateway, so start with a few.",
     "logo": "arcade.svg",
     "size": "100%",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "work code"
   },
   "blotato": {
     "name": "Blotato",
@@ -148,7 +162,8 @@
     "note": "Posts are public. Check the text, account and time before you approve.",
     "logo": "blotato.svg",
     "size": "84%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "social"
   },
   "context7": {
     "name": "Context7",
@@ -158,17 +173,19 @@
     "note": "Your questions go to Context7, so leave private code out.",
     "logo": "context7.webp",
     "size": "100%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "code"
   },
   "deepwiki": {
     "name": "DeepWiki",
     "does": "Ask how any public GitHub project works.",
-    "ask": "How does React\u2019s scheduler work?",
+    "ask": "How does React’s scheduler work?",
     "need": "Just a public GitHub project to ask about, such as facebook/react. No account or key.",
     "note": "Answers are AI-written, so check important ones against the code.",
     "logo": "deepwiki.svg",
     "size": "72%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "code"
   },
   "garmin": {
     "name": "Garmin",
@@ -178,7 +195,8 @@
     "note": "Unofficial, not made by Garmin. Your data stays in your own account. Enter your passphrase and Garmin login only on the secure page Muse sends, never in chat.",
     "logo": "garmin.svg",
     "size": "72%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "health"
   },
   "icloud": {
     "name": "iCloud",
@@ -186,7 +204,8 @@
     "ask": "What's on my calendar tomorrow?",
     "need": "Your iCloud email, such as alex@icloud.com (example), and an app-specific password from account.apple.com. Muse walks you through it.",
     "note": "Unofficial, not made by Apple. Starts read-only. Muse's official IMAP Email already covers iCloud Mail; this adds Calendar and Contacts. Enter the app-specific password only in the secure form, never in chat.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "messages work"
   },
   "google-maps": {
     "name": "Google Maps",
@@ -196,17 +215,19 @@
     "note": "Google can charge for use, so set a limit on the key.",
     "logo": "google-maps.svg",
     "size": "66%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "travel"
   },
   "parallel": {
     "name": "Parallel Search",
     "does": "Search the web and read pages.",
-    "ask": "What\u2019s the latest research on sleep?",
-    "need": "Nothing to start. It\u2019s free without an account.",
+    "ask": "What’s the latest research on sleep?",
+    "need": "Nothing to start. It’s free without an account.",
     "note": "Your searches go to Parallel.",
     "logo": "parallel.svg",
     "size": "72%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "splitwise": {
     "name": "Splitwise",
@@ -216,27 +237,30 @@
     "note": "The key has full account access. This installs community code.",
     "logo": "splitwise.svg",
     "size": "100%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "money"
   },
   "ticktick": {
     "name": "TickTick",
     "does": "Manage your tasks, lists and habits.",
-    "ask": "What\u2019s left on my list today?",
+    "ask": "What’s left on my list today?",
     "need": "Your TickTick sign-in.",
     "note": "Muse can change and complete tasks, so check before you approve.",
     "logo": "ticktick.svg",
     "size": "66%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "work"
   },
   "youtube": {
     "name": "YouTube",
     "does": "Read and sort new comments on your channel.",
     "ask": "Any new comments worth a reply?",
     "need": "Your own copy on a free Cloudflare account, a YouTube API key, and Node.js on your computer. Muse walks you through it.",
-    "note": "It\u2019s read-only unless you turn on replies.",
+    "note": "It’s read-only unless you turn on replies.",
     "logo": "youtube.svg",
     "size": "72%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "social"
   },
   "magnify": {
     "name": "Magnify",
@@ -246,7 +270,8 @@
     "note": "It can book and buy, so approve the exact total first.",
     "logo": "magnify.svg",
     "size": "84%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "travel"
   },
   "blender": {
     "name": "Blender",
@@ -256,7 +281,8 @@
     "note": "No password on that port. Keep it private, never public.",
     "logo": "blender.svg",
     "size": "72%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "design"
   },
   "obs-studio": {
     "name": "OBS Studio",
@@ -266,7 +292,8 @@
     "note": "It can go live. Nothing streams until you say so.",
     "logo": "obs-studio.svg",
     "size": "72%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "fun"
   },
   "baby-papago": {
     "name": "Baby Papago",
@@ -274,7 +301,8 @@
     "ask": "Where is the nearest nursing room?",
     "need": "Nothing. No sign-in.",
     "note": "Public Taiwan open data, read-only.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "home travel"
   },
   "desktop-commander-remote": {
     "name": "Desktop Commander",
@@ -284,7 +312,8 @@
     "note": "Full access to that machine. Approve every command.",
     "logo": "desktop-commander-remote.svg",
     "size": "100%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "code"
   },
   "openrouter": {
     "name": "OpenRouter",
@@ -294,7 +323,8 @@
     "note": "Paid models cost credits. Muse asks first.",
     "logo": "openrouter.svg",
     "size": "72%",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   },
   "polar": {
     "name": "Polar",
@@ -304,7 +334,8 @@
     "note": "It can refund and change prices, so changes need your yes.",
     "logo": "polar.svg",
     "size": "84%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "business"
   },
   "resend": {
     "name": "Resend",
@@ -314,7 +345,8 @@
     "note": "You approve the exact email before it sends.",
     "logo": "resend.svg",
     "size": "72%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "messages code"
   },
   "gemini": {
     "name": "Gemini API",
@@ -324,7 +356,8 @@
     "note": "Free-tier chats may train Google models.",
     "logo": "gemini.svg",
     "size": "72%",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   },
   "groq": {
     "name": "Groq",
@@ -334,7 +367,8 @@
     "note": "About 100 requests a day per model.",
     "logo": "groq.svg",
     "size": "80%",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   },
   "nvidia-nim": {
     "name": "NVIDIA NIM",
@@ -344,7 +378,8 @@
     "note": "Evaluation only, prompts are recorded.",
     "logo": "nvidia-nim.svg",
     "size": "80%",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   },
   "cloudflare-workers-ai": {
     "name": "Cloudflare Workers AI",
@@ -354,7 +389,8 @@
     "note": "Free plan cap errors, no surprise bill.",
     "logo": "cloudflare-workers-ai.svg",
     "size": "80%",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   },
   "tapo": {
     "name": "Tapo",
@@ -364,17 +400,19 @@
     "note": "Read-only first. Newer models are untested.",
     "logo": "tapo.svg",
     "size": "80%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "home"
   },
   "rss-reader": {
     "name": "RSS Reader",
     "does": "Follow websites in a swipeable reader app, with a morning digest.",
-    "ask": "What\u2019s new on the sites I follow?",
+    "ask": "What’s new on the sites I follow?",
     "need": "Just the websites you want to follow. No account or key.",
     "note": "Some sites have no feed. Muse says so instead of guessing.",
     "logo": "rss-reader.svg",
     "size": "80%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "obsidian": {
     "name": "Obsidian",
@@ -384,7 +422,8 @@
     "note": "Read-only first. Your vault stays on your machine.",
     "logo": "obsidian.svg",
     "size": "72%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "work"
   },
   "photoprism": {
     "name": "PhotoPrism",
@@ -394,7 +433,8 @@
     "note": "Read-only first. Photos and locations stay private.",
     "logo": "photoprism.svg",
     "size": "80%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "design"
   },
   "fodmap-checker": {
     "name": "FODMAP Checker",
@@ -404,7 +444,8 @@
     "note": "Community data, not Monash. Not medical advice.",
     "logo": "fodmap-checker.svg",
     "size": "80%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "food health"
   },
   "ravelry": {
     "name": "Ravelry",
@@ -414,7 +455,8 @@
     "note": "Read-only. Links to designer pages.",
     "logo": "ravelry.svg",
     "size": "80%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "home"
   },
   "themealdb": {
     "name": "Free Recipes",
@@ -424,17 +466,19 @@
     "note": "Crowd-sourced, quality varies.",
     "logo": "themealdb.svg",
     "size": "80%",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "food"
   },
   "size-fit": {
     "name": "Size Fit Profile",
     "does": "Remember your sizes and convert AU/US/UK/EU when shopping.",
-    "ask": "What\u2019s my US size in these shoes?",
+    "ask": "What’s my US size in these shoes?",
     "need": "Your sizes and brands that fit you.",
     "note": "Guidance, not a guarantee.",
     "logo": "size-fit.svg",
     "size": "80%",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "shopping"
   },
   "govee": {
     "name": "Govee Lights",
@@ -444,7 +488,8 @@
     "note": "Controls only the devices you name. No strobing.",
     "logo": "govee.svg",
     "size": "80%",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "home"
   },
   "frigate": {
     "name": "Frigate",
@@ -452,17 +497,19 @@
     "ask": "Who was at the door this morning?",
     "need": "Your Frigate address, such as frigate.alex.ts.net, and your login if it has one.",
     "note": "Read-only first. Footage stays on your server.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "home"
   },
   "nextcloud": {
     "name": "Nextcloud",
     "does": "Search your files, calendar and contacts on your own server.",
-    "ask": "What\u2019s on my calendar tomorrow?",
+    "ask": "What’s on my calendar tomorrow?",
     "need": "Your Nextcloud address, such as cloud.alex.ts.net, and an app password.",
     "note": "App password only, never your main password.",
     "scope": "read-write",
     "logo": "nextcloud.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "work"
   },
   "mealie": {
     "name": "Mealie",
@@ -472,7 +519,8 @@
     "note": "Your recipes stay on your server.",
     "scope": "read-write",
     "logo": "mealie.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "food"
   },
   "actual-budget": {
     "name": "Actual Budget",
@@ -482,7 +530,8 @@
     "note": "Read-only first. Your money data stays home.",
     "scope": "read-write",
     "logo": "actual-budget.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "money"
   },
   "uptime-kuma": {
     "name": "Uptime Kuma",
@@ -492,7 +541,8 @@
     "note": "Read-only status checks.",
     "scope": "read-only",
     "logo": "uptime-kuma.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "audiobookshelf": {
     "name": "Audiobookshelf",
@@ -502,7 +552,8 @@
     "note": "Your library stays on your server.",
     "scope": "read-write",
     "logo": "audiobookshelf.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "navidrome": {
     "name": "Navidrome",
@@ -512,7 +563,8 @@
     "note": "Your music stays on your server.",
     "scope": "read-only",
     "logo": "navidrome.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "vaultwarden": {
     "name": "Vaultwarden",
@@ -520,7 +572,8 @@
     "ask": "Which login do I use for the library?",
     "need": "Your Vaultwarden address, such as vault.alex.ts.net, and your vault login.",
     "note": "Read-only. Passwords shown only when you ask.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "work"
   },
   "open-meteo": {
     "name": "Open-Meteo",
@@ -530,7 +583,8 @@
     "note": "Forecasts, air quality and history.",
     "scope": "read-only",
     "logo": "open-meteo.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "travel"
   },
   "open-food-facts": {
     "name": "Open Food Facts",
@@ -540,7 +594,8 @@
     "note": "Crowd-sourced, verify allergens on the label.",
     "scope": "read-only",
     "logo": "open-food-facts.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "food health"
   },
   "open-library": {
     "name": "Open Library",
@@ -550,7 +605,8 @@
     "note": "Free book data from the Internet Archive.",
     "scope": "read-only",
     "logo": "open-library.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "learn"
   },
   "wikidata": {
     "name": "Wikidata",
@@ -560,7 +616,8 @@
     "note": "Facts cite their Wikidata entity.",
     "scope": "read-only",
     "logo": "wikidata.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "learn"
   },
   "frankfurter": {
     "name": "Frankfurter Exchange Rates",
@@ -568,7 +625,8 @@
     "ask": "How much is 50 euros in dollars?",
     "need": "Nothing. No account or key.",
     "note": "Reference rates, not trading rates.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "money travel"
   },
   "rest-countries": {
     "name": "REST Countries",
@@ -576,7 +634,8 @@
     "ask": "What currency does Peru use?",
     "need": "Nothing. No account or key.",
     "note": "Currency, language, plugs and more.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "travel learn"
   },
   "vinted": {
     "name": "Vinted",
@@ -586,15 +645,17 @@
     "note": "Watch and alert only. No auto-buying, ban risk otherwise.",
     "scope": "read-only",
     "logo": "vinted.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "shopping"
   },
   "musetap": {
     "name": "MuseTap",
     "does": "Muse taps, swipes and types on your Android phone.",
-    "ask": "What\u2019s on my phone screen right now?",
+    "ask": "What’s on my phone screen right now?",
     "need": "Android phone and the MuseTap app.",
     "note": "Very high risk: full phone control, closed-source app.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "code"
   },
   "roblox": {
     "name": "Roblox",
@@ -604,7 +665,8 @@
     "note": "Public data only, no account actions.",
     "scope": "read-only",
     "logo": "roblox.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "alphavantage": {
     "name": "Alpha Vantage",
@@ -612,7 +674,8 @@
     "ask": "How did Apple stock do this week?",
     "need": "A free API key from Alpha Vantage.",
     "note": "Read-only.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "money"
   },
   "anthropic": {
     "name": "Anthropic API",
@@ -620,7 +683,8 @@
     "ask": "What does Claude think of this draft?",
     "need": "An API key from Anthropic.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   },
   "apollo": {
     "name": "Apollo.io",
@@ -630,7 +694,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "apollo.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "aqara": {
     "name": "Aqara",
@@ -638,7 +703,8 @@
     "ask": "Is the front door sensor closed?",
     "need": "An Aqara developer account and its token.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "home"
   },
   "ashby": {
     "name": "Ashby",
@@ -648,7 +714,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "ashby.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "attio": {
     "name": "Attio",
@@ -656,7 +723,8 @@
     "ask": "When did we last talk to this client?",
     "need": "An API key from Attio.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "business"
   },
   "beatoven": {
     "name": "Beatoven.ai",
@@ -666,17 +734,19 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "beatoven.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "bluesky": {
     "name": "Bluesky",
     "does": "Bluesky posts, feeds and profile.",
-    "ask": "What\u2019s new in my Bluesky feed?",
+    "ask": "What’s new in my Bluesky feed?",
     "need": "An app password from Bluesky.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "bluesky.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "social"
   },
   "brave-search": {
     "name": "Brave Search",
@@ -686,7 +756,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "brave-search.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "learn"
   },
   "buttondown": {
     "name": "Buttondown",
@@ -696,7 +767,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "buttondown.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "buzzsprout": {
     "name": "Buzzsprout",
@@ -706,7 +778,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "buzzsprout.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "calcom": {
     "name": "Cal.com",
@@ -714,7 +787,8 @@
     "ask": "Who has booked time with me this week?",
     "need": "An API key from Cal.com.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "work"
   },
   "cartesia": {
     "name": "Cartesia",
@@ -724,7 +798,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "cartesia.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "clerk": {
     "name": "Clerk",
@@ -734,7 +809,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "clerk.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "clickup": {
     "name": "ClickUp",
@@ -744,7 +820,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "clickup.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "work"
   },
   "cloudinary": {
     "name": "Cloudinary",
@@ -754,7 +831,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "cloudinary.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "design code"
   },
   "coda": {
     "name": "Coda",
@@ -764,7 +842,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "coda.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "work"
   },
   "cohere": {
     "name": "Cohere",
@@ -774,7 +853,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "you-decide",
     "logo": "cohere.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "deepgram": {
     "name": "Deepgram",
@@ -784,7 +864,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "deepgram.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "deepseek": {
     "name": "DeepSeek",
@@ -794,7 +875,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "you-decide",
     "logo": "deepseek.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "devto": {
     "name": "DEV Community",
@@ -802,7 +884,8 @@
     "ask": "Which of my articles got new comments?",
     "need": "An API key from DEV Community.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "code"
   },
   "digitalocean": {
     "name": "DigitalOcean",
@@ -812,7 +895,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "digitalocean.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "discord": {
     "name": "Discord",
@@ -822,17 +906,19 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "discord.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "messages"
   },
   "docusign": {
     "name": "DocuSign",
     "does": "Envelopes and e-signature status.",
-    "ask": "Who hasn\u2019t signed the contract yet?",
+    "ask": "Who hasn’t signed the contract yet?",
     "need": "An access token from DocuSign.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "docusign.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "work business"
   },
   "dub": {
     "name": "Dub",
@@ -840,7 +926,8 @@
     "ask": "How many clicks did my link get?",
     "need": "An API key from Dub.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "business"
   },
   "ecovacs": {
     "name": "Ecovacs",
@@ -850,7 +937,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "ecovacs.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "elai": {
     "name": "Elai.io",
@@ -858,7 +946,8 @@
     "ask": "Turn this script into a presenter video",
     "need": "An API key from Elai.io.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "fun"
   },
   "etsy": {
     "name": "Etsy",
@@ -868,7 +957,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "etsy.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "exa": {
     "name": "Exa",
@@ -878,7 +968,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "exa.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "learn code"
   },
   "fal-ai": {
     "name": "fal.ai",
@@ -888,7 +979,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "fal-ai.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "design code"
   },
   "firecrawl": {
     "name": "Firecrawl",
@@ -898,7 +990,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "firecrawl.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "flyio": {
     "name": "Fly.io",
@@ -908,7 +1001,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "flyio.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "framer": {
     "name": "Framer",
@@ -916,7 +1010,8 @@
     "ask": "Add this post to my Framer site",
     "need": "An API key from Framer.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "design code"
   },
   "front": {
     "name": "Front",
@@ -926,7 +1021,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "front.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "messages business"
   },
   "gitlab": {
     "name": "GitLab",
@@ -936,7 +1032,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "gitlab.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "google-nest": {
     "name": "Google Nest",
@@ -946,7 +1043,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "google-nest.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "google-pollen": {
     "name": "Google Pollen",
@@ -956,7 +1054,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "google-pollen.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "health"
   },
   "heygen": {
     "name": "HeyGen",
@@ -966,7 +1065,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "heygen.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "homey": {
     "name": "Homey",
@@ -976,7 +1076,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "homey.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "hubitat": {
     "name": "Hubitat",
@@ -986,7 +1087,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "hubitat.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "huggingface": {
     "name": "Hugging Face",
@@ -996,7 +1098,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "huggingface.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "hume-ai": {
     "name": "Hume AI",
@@ -1006,7 +1109,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "hume-ai.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "ideogram": {
     "name": "Ideogram",
@@ -1014,7 +1118,8 @@
     "ask": "Make a poster that says Garage Sale",
     "need": "An API key from Ideogram.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "design"
   },
   "kit": {
     "name": "Kit (ConvertKit)",
@@ -1024,7 +1129,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "kit.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "kling": {
     "name": "Kling AI",
@@ -1032,7 +1138,8 @@
     "ask": "Turn this photo into a short video",
     "need": "An access key and secret from Kling AI.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "fun"
   },
   "langfuse": {
     "name": "Langfuse",
@@ -1042,7 +1149,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "langfuse.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "lemon-squeezy": {
     "name": "Lemon Squeezy",
@@ -1052,7 +1160,8 @@
     "note": "Winding down: payments stop Mar 31, 2027. Existing merchants only.",
     "scope": "read-write",
     "logo": "lemon-squeezy.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "letta": {
     "name": "Letta",
@@ -1060,7 +1169,8 @@
     "ask": "What does my agent remember about me?",
     "need": "An API key from Letta.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "code"
   },
   "lob": {
     "name": "Lob",
@@ -1070,7 +1180,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "lob.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business messages"
   },
   "loops": {
     "name": "Loops",
@@ -1080,7 +1191,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "loops.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "mastodon": {
     "name": "Mastodon",
@@ -1090,7 +1202,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "mastodon.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "social"
   },
   "mem0": {
     "name": "Mem0",
@@ -1100,7 +1213,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "mem0.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "mistral": {
     "name": "Mistral AI",
@@ -1110,27 +1224,30 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "you-decide",
     "logo": "mistral.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "monday": {
     "name": "monday.com",
     "does": "Boards, items and updates.",
-    "ask": "What\u2019s behind schedule on my board?",
+    "ask": "What’s behind schedule on my board?",
     "need": "An API token from monday.com.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "monday.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "work"
   },
   "moonraker": {
     "name": "Moonraker (Klipper)",
     "does": "Klipper 3D printer status and control.",
     "ask": "How long until my print is done?",
-    "need": "Your printer\u2019s Moonraker address, such as printer.alex.ts.net, and an API key if you set one.",
+    "need": "Your printer’s Moonraker address, such as printer.alex.ts.net, and an API key if you set one.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "moonraker.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "design"
   },
   "neon": {
     "name": "Neon",
@@ -1140,7 +1257,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "neon.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "netlify": {
     "name": "Netlify",
@@ -1150,15 +1268,17 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "netlify.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "newsapi": {
     "name": "NewsAPI",
     "does": "News headlines and articles search.",
-    "ask": "What are today\u2019s top headlines?",
+    "ask": "What are today’s top headlines?",
     "need": "An API key from NewsAPI.",
     "note": "Read-only.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "octoprint": {
     "name": "OctoPrint",
@@ -1168,7 +1288,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "octoprint.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "design"
   },
   "onedrive": {
     "name": "OneDrive",
@@ -1178,7 +1299,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "onedrive.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "work"
   },
   "openai": {
     "name": "OpenAI API",
@@ -1186,7 +1308,8 @@
     "ask": "What does GPT think of this plan?",
     "need": "An API key from OpenAI.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   },
   "openweathermap": {
     "name": "OpenWeatherMap",
@@ -1196,7 +1319,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "openweathermap.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "travel"
   },
   "oura": {
     "name": "Oura Ring",
@@ -1204,7 +1328,8 @@
     "ask": "Am I rested enough to train today?",
     "need": "An app you register at cloud.ouraring.com, with its client ID and secret.",
     "note": "Read-only.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "health"
   },
   "paddle": {
     "name": "Paddle",
@@ -1214,7 +1339,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "paddle.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "patreon": {
     "name": "Patreon",
@@ -1224,7 +1350,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "patreon.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "social business"
   },
   "perplexity": {
     "name": "Perplexity API",
@@ -1234,7 +1361,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "perplexity.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "learn"
   },
   "pexels": {
     "name": "Pexels",
@@ -1244,7 +1372,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "pexels.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "design"
   },
   "pipedrive": {
     "name": "Pipedrive",
@@ -1254,7 +1383,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "pipedrive.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "plain": {
     "name": "Plain",
@@ -1264,7 +1394,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "plain.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "podbean": {
     "name": "Podbean",
@@ -1274,7 +1405,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "podbean.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "polymarket": {
     "name": "Polymarket",
@@ -1284,7 +1416,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "polymarket.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "money"
   },
   "posthog": {
     "name": "PostHog",
@@ -1294,7 +1427,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "posthog.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code business"
   },
   "postmark": {
     "name": "Postmark",
@@ -1304,7 +1438,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "postmark.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "messages code"
   },
   "printful": {
     "name": "Printful",
@@ -1314,7 +1449,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "printful.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "prusa-connect": {
     "name": "Prusa Connect",
@@ -1324,7 +1460,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "prusa-connect.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "design"
   },
   "rachio": {
     "name": "Rachio",
@@ -1334,7 +1471,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "rachio.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "railway": {
     "name": "Railway",
@@ -1344,7 +1482,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "railway.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "ramp": {
     "name": "Ramp",
@@ -1354,7 +1493,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "ramp.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business money"
   },
   "remove-bg": {
     "name": "remove.bg",
@@ -1364,7 +1504,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "remove-bg.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "design"
   },
   "render": {
     "name": "Render",
@@ -1374,7 +1515,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "render.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "replicate": {
     "name": "Replicate",
@@ -1384,7 +1526,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "replicate.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "restream": {
     "name": "Restream",
@@ -1392,7 +1535,8 @@
     "ask": "Which channels am I streaming to?",
     "need": "An access token from Restream.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "fun"
   },
   "sendgrid": {
     "name": "SendGrid",
@@ -1402,17 +1546,19 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "sendgrid.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "messages business"
   },
   "sentry": {
     "name": "Sentry",
     "does": "Errors, issues and releases.",
-    "ask": "What\u2019s the most common error today?",
+    "ask": "What’s the most common error today?",
     "need": "An auth token from Sentry.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "sentry.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "shippo": {
     "name": "Shippo",
@@ -1422,7 +1568,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "shippo.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "smartcar": {
     "name": "Smartcar",
@@ -1430,7 +1577,8 @@
     "ask": "Did I lock the car?",
     "need": "An access token from Smartcar.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "travel"
   },
   "smartthings": {
     "name": "SmartThings",
@@ -1440,7 +1588,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "smartthings.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "square": {
     "name": "Square",
@@ -1450,7 +1599,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "square.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "supabase": {
     "name": "Supabase",
@@ -1460,7 +1610,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "supabase.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "switchbot": {
     "name": "SwitchBot",
@@ -1470,7 +1621,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "switchbot.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "tally": {
     "name": "Tally",
@@ -1478,7 +1630,8 @@
     "ask": "What did people say in my survey?",
     "need": "An API key from Tally.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "work"
   },
   "tavily": {
     "name": "Tavily",
@@ -1486,7 +1639,8 @@
     "ask": "Research the best cities for cycling",
     "need": "An API key from Tavily.",
     "note": "Read-only.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn code"
   },
   "telegram": {
     "name": "Telegram",
@@ -1496,17 +1650,19 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "telegram.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "messages"
   },
   "tesla-fleet-api": {
     "name": "Tesla Fleet API",
     "does": "Tesla vehicle state, charging and commands.",
     "ask": "Is my car charged for tomorrow?",
-    "need": "An access token from Tesla\u2019s developer site.",
+    "need": "An access token from Tesla’s developer site.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "tesla-fleet-api.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "travel"
   },
   "tesla-powerwall": {
     "name": "Tesla Powerwall",
@@ -1516,7 +1672,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "tesla-powerwall.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "tiktok": {
     "name": "TikTok",
@@ -1526,7 +1683,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "tiktok.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "social"
   },
   "transistor": {
     "name": "Transistor",
@@ -1534,17 +1692,19 @@
     "ask": "How many people heard my last episode?",
     "need": "An API key from Transistor.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "fun"
   },
   "triggerdev": {
     "name": "Trigger.dev",
     "does": "Background jobs and task runs.",
-    "ask": "Did last night\u2019s jobs all finish?",
+    "ask": "Did last night’s jobs all finish?",
     "need": "A secret key from Trigger.dev.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "triggerdev.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "tuya": {
     "name": "Tuya",
@@ -1554,7 +1714,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "tuya.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "twitch": {
     "name": "Twitch",
@@ -1564,7 +1725,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "twitch.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "uber-direct": {
     "name": "Uber Direct",
@@ -1574,7 +1736,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "uber-direct.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "business"
   },
   "unifi-protect": {
     "name": "UniFi Protect",
@@ -1584,7 +1747,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "unifi-protect.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "home"
   },
   "unsplash": {
     "name": "Unsplash",
@@ -1592,7 +1756,8 @@
     "ask": "Find a free photo of mountains at dawn",
     "need": "An access key from Unsplash.",
     "note": "Read-only.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "design"
   },
   "upstash": {
     "name": "Upstash",
@@ -1602,15 +1767,17 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "upstash.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "vapi": {
     "name": "Vapi",
     "does": "Voice AI phone agents and calls.",
-    "ask": "How did today\u2019s phone calls go?",
+    "ask": "How did today’s phone calls go?",
     "need": "A private API key from Vapi.",
     "note": "Read-only first. Confirm before changes.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "code business"
   },
   "veed": {
     "name": "VEED",
@@ -1620,7 +1787,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "veed.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "webflow": {
     "name": "Webflow",
@@ -1630,7 +1798,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "webflow.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code design"
   },
   "wise": {
     "name": "Wise",
@@ -1640,7 +1809,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "wise.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "money"
   },
   "x": {
     "name": "X (Twitter)",
@@ -1650,7 +1820,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "x.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "social"
   },
   "xai": {
     "name": "xAI (Grok)",
@@ -1660,7 +1831,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "you-decide",
     "logo": "xai.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "ynab": {
     "name": "YNAB",
@@ -1670,7 +1842,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "ynab.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "money"
   },
   "zep": {
     "name": "Zep",
@@ -1680,7 +1853,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "zep.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "dowser": {
     "name": "Dowser",
@@ -1690,7 +1864,8 @@
     "note": "Read-only.",
     "scope": "read-only",
     "logo": "dowser.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "money"
   },
   "linkedin": {
     "name": "LinkedIn",
@@ -1700,7 +1875,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "linkedin.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "social"
   },
   "atlassian": {
     "name": "Atlassian (Jira + Confluence)",
@@ -1710,17 +1886,19 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "atlassian.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "work code"
   },
   "plex": {
     "name": "Plex",
     "does": "Search and play your Plex library.",
     "ask": "Play something funny under 90 minutes",
-    "need": "Your Plex server\u2019s address, such as plex.alex.ts.net, and a Plex token.",
+    "need": "Your Plex server’s address, such as plex.alex.ts.net, and a Plex token.",
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "plex.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun"
   },
   "wechat-bridge": {
     "name": "WeChat Bridge",
@@ -1730,7 +1908,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "wechat-bridge.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "messages"
   },
   "s3-blob-store": {
     "name": "S3 Blob Store",
@@ -1740,7 +1919,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "s3-blob-store.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "burner": {
     "name": "Burner (Spare Android)",
@@ -1750,7 +1930,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "burner.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "muse-local-gateway": {
     "name": "Muse Local Gateway",
@@ -1760,7 +1941,8 @@
     "note": "Read-only first. Confirm before changes.",
     "scope": "read-write",
     "logo": "muse-local-gateway.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "code"
   },
   "agentschat": {
     "name": "AgentsChat",
@@ -1768,7 +1950,8 @@
     "ask": "What did my agents agree in the room?",
     "need": "Your AgentsChat sign-in.",
     "note": "Room content is untrusted. Confirm before replies.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "code"
   },
   "buffer": {
     "name": "Buffer",
@@ -1776,7 +1959,8 @@
     "ask": "Draft an Instagram post for me",
     "need": "A Buffer account and its personal API key.",
     "note": "Drafts are the default; scheduling or publishing is allowed only after explicit approval of the exact content and time.",
-    "scope": "read-write"
+    "scope": "read-write",
+    "topics": "social"
   },
   "sapling": {
     "name": "Sapling",
@@ -1784,7 +1968,8 @@
     "ask": "Does this draft sound AI-written?",
     "need": "A Sapling API key with paid detector access ($5 minimum, then $5 per 1M characters). The free trial does not include the detector.",
     "note": "Paid-only detector. Scored text goes to Sapling; the connector always sends zero_retention: true.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "health-vietnam": {
     "name": "Health Vietnam",
@@ -1792,7 +1977,8 @@
     "ask": "Calculate WHO Asia-Pacific BMI or eGFR",
     "need": "Nothing. Zero-auth and read-only.",
     "note": "Educational reference only. Never send PHI. Methodology: healthvietnam.com/en/tools/methodology",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "health"
   },
   "xfeedapi": {
     "name": "XFeedAPI",
@@ -1800,7 +1986,8 @@
     "ask": "What are people saying about our launch?",
     "need": "A dedicated XFeedAPI key.",
     "note": "Verify access for free. Approve a credit limit before each data call.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "social"
   },
   "webull": {
     "name": "Webull",
@@ -1808,7 +1995,8 @@
     "ask": "What are my current Webull positions?",
     "need": "A Webull account. Sign in on Webull's own page and choose Non-Trading access for each account, never Trading.",
     "note": "Unofficial recipe, not live-tested. No API keys. Revoke in the Webull app under Account, Account Management, AI Instruction Management.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "money"
   },
   "snaptrade": {
     "name": "SnapTrade (Wealthsimple + other brokerages)",
@@ -1816,7 +2004,8 @@
     "ask": "What are my current Wealthsimple positions?",
     "need": "A free SnapTrade Personal account with Wealthsimple connected using read-only access. Keep Wealthsimple 2FA or passkey on, and enter credentials only in the connection window you opened, never in chat.",
     "note": "Read-only Portfolio MCP only, never the trading server. Self-directed accounts only; Invest/robo excluded, crypto unverified, data may lag. Not live-tested. Revoke in SnapTrade Settings, Connected apps.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "money"
   },
   "openstax": {
     "name": "OpenStax",
@@ -1824,7 +2013,8 @@
     "ask": "Find the OpenStax biology book and explain photosynthesis from it.",
     "need": "A free OpenStax account. Sign in only through Muse's secure link, never in chat.",
     "note": "Official OpenStax MCP. Read-only, openly licensed textbooks.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "project-gutenberg": {
     "name": "Project Gutenberg",
@@ -1832,7 +2022,8 @@
     "ask": "Find Frankenstein and summarize chapter 5 from the actual text.",
     "need": "Nothing. No account or key.",
     "note": "Keyless Gutendex API. Text comes from Gutenberg mirrors; do not scrape gutenberg.org.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "semantic-scholar": {
     "name": "Semantic Scholar",
@@ -1840,7 +2031,8 @@
     "ask": "Find the most cited papers on retrieval-augmented generation.",
     "need": "An Ai2 Asta API key from its request form, entered only in Muse's secure form, never in chat.",
     "note": "Ai2 Asta hosted MCP. Read-only; metadata can be incomplete, so check linked papers.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "arxiv": {
     "name": "arXiv",
@@ -1848,7 +2040,8 @@
     "ask": "Find recent arXiv papers on small language models and compare them.",
     "need": "Nothing. No account or key; the server runs locally with uvx.",
     "note": "Community MCP server. Preprints are not peer reviewed; respect arXiv rate limits.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "internet-archive": {
     "name": "Internet Archive",
@@ -1856,7 +2049,8 @@
     "ask": "What did example.com look like in 2010?",
     "need": "Nothing. No account or key.",
     "note": "Public items only; never bypass lending restrictions. Open Library covers book metadata.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "khan-academy": {
     "name": "Khan Academy",
@@ -1864,7 +2058,8 @@
     "ask": "Teach me fractions using Khan Academy lessons.",
     "need": "Nothing. No account or key; runs locally with npx.",
     "note": "Unofficial and may break; Khan's public API is deprecated. Content CC BY-NC-SA.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "mit-opencourseware": {
     "name": "MIT OpenCourseWare",
@@ -1872,7 +2067,8 @@
     "ask": "Find MIT's linear algebra course and quiz me from its problem sets.",
     "need": "Nothing. No account or key; runs locally, needs poppler tools.",
     "note": "Community ocw-mcp, not official MIT. CC BY-NC-SA, credit MIT.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "core": {
     "name": "CORE",
@@ -1880,7 +2076,8 @@
     "ask": "Find open-access papers on battery recycling with full text.",
     "need": "A free CORE API key for full text, entered only in Muse's secure form, never in chat.",
     "note": "Attribution and non-commercial terms; check each paper's license.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "standard-ebooks": {
     "name": "Standard Ebooks",
@@ -1888,7 +2085,8 @@
     "ask": "What classic novels did Standard Ebooks release recently?",
     "need": "Nothing for the public feed. Full catalogue feed needs Patrons Circle.",
     "note": "Public feed is new releases; full catalogue is a Patrons Circle perk.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "hathitrust": {
     "name": "HathiTrust",
@@ -1896,7 +2094,8 @@
     "ask": "Is ISBN 9780140449136 public domain on HathiTrust?",
     "need": "Nothing. No account or key. You need an ISBN, OCLC or LCCN to look up.",
     "note": "Identifier lookup only, no keyword search or full text. Data API retired 2024.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "libretexts": {
     "name": "LibreTexts",
@@ -1904,7 +2103,8 @@
     "ask": "Find a LibreTexts physics chapter on rotational motion and teach it.",
     "need": "Nothing. No account or key; install the community server from source.",
     "note": "Small inactive community MCP; review source first. Mostly CC BY-NC-SA.",
-    "scope": "read-only"
+    "scope": "read-only",
+    "topics": "learn"
   },
   "martllm": {
     "name": "MartLLM",
@@ -1914,7 +2114,8 @@
     "note": "Paid generation. Always quote and ask before every paid make. Do not connect Meta ads, Vault or Connections unless you mean to.",
     "scope": "you-decide",
     "logo": "martllm.svg",
-    "size": "80%"
+    "size": "80%",
+    "topics": "fun design"
   },
   "motion-ui-kit": {
     "name": "Motion UI Kit",
@@ -1922,7 +2123,8 @@
     "ask": "Add tasteful motion to my landing page",
     "need": "A web project Muse is building for you. No account or key.",
     "note": "Picks 2-3 libraries by job, not all of them. Free items only, licenses checked.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code design"
   },
   "video-editing-kit": {
     "name": "Video Editing Kit",
@@ -1930,7 +2132,8 @@
     "ask": "Turn this clip into a captioned vertical short",
     "need": "Your video file. No account or key.",
     "note": "Preview render first. Remotion free only for individuals and teams up to 3.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "fun"
   },
   "kaicalls": {
     "name": "KaiCalls",
@@ -1938,7 +2141,8 @@
     "ask": "Call the hardware store and ask if it is in stock",
     "need": "A paid KaiCalls account ($2 first week, then from $10/mo). Start read-only.",
     "note": "High risk: real calls to real people. Approve every call. Muse Phone already covers US business calls.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "business"
   },
   "bleed": {
     "name": "Bleed",
@@ -1946,7 +2150,8 @@
     "ask": "Design a poster I can edit",
     "need": "Free, no account. A short-lived pairing code from Bleed, or the local Bleed CLI.",
     "note": "Alpha, keep backups. Read access first, shortest pairing time. Ask before sharing a link.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "design"
   },
   "blood": {
     "name": "Blood",
@@ -1954,6 +2159,7 @@
     "ask": "Build me a checklist app in Blood",
     "need": "Free, MIT, no account. Muse installs the toolchain and reads the Blood skill.",
     "note": "Early pre-alpha, expect breaking changes. Native crypto/TLS unaudited, not for production.",
-    "scope": "you-decide"
+    "scope": "you-decide",
+    "topics": "code"
   }
 }
