@@ -6,2071 +6,2447 @@
       "name": "$Distill Markets",
       "category": "Official directory",
       "does": "Explore US SEC filings, company financials and ownership data.",
-      "logo": "https://icon.horse/icon/distillmarkets.com"
+      "logo": "https://icon.horse/icon/distillmarkets.com",
+      "topics": "money"
     },
     {
       "name": "00Widget",
       "category": "Official directory",
       "does": "Create dashboard widgets and track task progress with Live Activities on the Lock Screen and Dynamic Island.",
-      "logo": "https://icon.horse/icon/00widget.com"
+      "logo": "https://icon.horse/icon/00widget.com",
+      "topics": "work"
     },
     {
       "name": "1Password",
       "category": "Official directory",
       "does": "Sign in to websites in the Muse browser using logins stored in your 1Password vault.",
-      "logo": "logos/official/1password.svg"
+      "logo": "logos/official/1password.svg",
+      "topics": "work"
     },
     {
       "name": "2LNR",
       "category": "Official directory",
-      "does": "2LNR helps you find upgrade and award space before you book or while you plan."
+      "does": "2LNR helps you find upgrade and award space before you book or while you plan.",
+      "topics": "travel"
     },
     {
       "name": "Adobe",
       "category": "Official directory",
       "does": "Use your Adobe account from Muse.",
-      "logo": "https://icon.horse/icon/adobe.com"
+      "logo": "https://icon.horse/icon/adobe.com",
+      "topics": "design"
     },
     {
       "name": "Adspirer Search Ads",
       "category": "Official directory",
-      "does": "Review search advertising performance and manage connected ad accounts with Adspirer Search Ads."
+      "does": "Review search advertising performance and manage connected ad accounts with Adspirer Search Ads.",
+      "topics": "business"
     },
     {
       "name": "Agent Field Trip",
       "category": "Official directory",
       "does": "Explore art and creative projects with Agent Field Trip.",
-      "logo": "https://icon.horse/icon/agentfieldtrip.com"
+      "logo": "https://icon.horse/icon/agentfieldtrip.com",
+      "topics": "design"
     },
     {
       "name": "Agentman Skills",
       "category": "Official directory",
-      "does": "Work with your team's library of reusable skills in Agentman."
+      "does": "Work with your team's library of reusable skills in Agentman.",
+      "topics": "work"
     },
     {
       "name": "AgentTask",
       "category": "Official directory",
-      "does": "AgentTask lets you manage your work directly from Muse."
+      "does": "AgentTask lets you manage your work directly from Muse.",
+      "topics": "work"
     },
     {
       "name": "Agoda",
       "category": "Official directory",
       "does": "Search Agoda. No sign-in needed.",
-      "logo": "https://icon.horse/icon/agoda.com"
+      "logo": "https://icon.horse/icon/agoda.com",
+      "topics": "travel"
     },
     {
       "name": "Ahrefs",
       "category": "Official directory",
       "does": "Ahrefs SEO insights: backlinks, keywords, rank tracking, audits.",
-      "logo": "https://icon.horse/icon/ahrefs.com"
+      "logo": "https://icon.horse/icon/ahrefs.com",
+      "topics": "business"
     },
     {
       "name": "AI Manga Studio",
       "category": "Official directory",
-      "does": "Create and edit manga in your AI Manga Studio account."
+      "does": "Create and edit manga in your AI Manga Studio account.",
+      "topics": "design"
     },
     {
       "name": "Airtable",
       "category": "Official directory",
       "does": "Read and change bases, tables, records, comments, forms and automations.",
-      "logo": "logos/official/airtable.svg"
+      "logo": "logos/official/airtable.svg",
+      "topics": "work"
     },
     {
       "name": "Akechi",
       "category": "Official directory",
-      "does": "Shop the Akechi catalog, see product details and ingredients, and price US delivery."
+      "does": "Shop the Akechi catalog, see product details and ingredients, and price US delivery.",
+      "topics": "shopping"
     },
     {
       "name": "ALL Accor",
       "category": "Official directory",
       "does": "Search Accor hotels, room rates and member prices, with links to book on ALL.com.",
-      "logo": "https://icon.horse/icon/all.accor.com"
+      "logo": "https://icon.horse/icon/all.accor.com",
+      "topics": "travel"
     },
     {
       "name": "Allergen Detector",
       "category": "Official directory",
-      "does": "Allergen Detector helps you check food and cosmetic ingredient lists against the allergies of everyone in your household."
+      "does": "Allergen Detector helps you check food and cosmetic ingredient lists against the allergies of everyone in your household.",
+      "topics": "health food"
     },
     {
       "name": "AmPac",
       "category": "Official directory",
       "does": "Explore AmPac business loan options and application readiness.",
-      "logo": "https://icon.horse/icon/ampac.com"
+      "logo": "https://icon.horse/icon/ampac.com",
+      "topics": "money business"
     },
     {
       "name": "Apple Health",
       "category": "Official directory",
-      "does": "Apple Health data reaches Muse from your iPhone."
+      "does": "Apple Health data reaches Muse from your iPhone.",
+      "topics": "health"
     },
     {
       "name": "Apple Music",
       "category": "Official directory",
       "does": "Apple Music reaches Muse through the Music app on your iPhone.",
-      "logo": "logos/official/applemusic.svg"
+      "logo": "logos/official/applemusic.svg",
+      "topics": "fun"
     },
     {
       "name": "Argos",
       "category": "Official directory",
       "does": "Search the UK retailer’s catalogue and check stock in stores or for delivery.",
-      "logo": "logos/official/argos.svg"
+      "logo": "logos/official/argos.svg",
+      "topics": "shopping"
     },
     {
       "name": "Arketa",
       "category": "Official directory",
-      "does": "Connect your Arketa studio account to ask plain-language questions about your business and get instant answers."
+      "does": "Connect your Arketa studio account to ask plain-language questions about your business and get instant answers.",
+      "topics": "business health"
     },
     {
       "name": "Arthr",
       "category": "Official directory",
-      "does": "Arthr answers Australian home loan questions using live lender data — no account needed."
+      "does": "Arthr answers Australian home loan questions using live lender data — no account needed.",
+      "topics": "money home"
     },
     {
       "name": "Asana",
       "category": "Official directory",
       "does": "Asana holds a team's projects and tasks.",
-      "logo": "logos/official/asana.svg"
+      "logo": "logos/official/asana.svg",
+      "topics": "work"
     },
     {
       "name": "ASO Studio",
       "category": "Official directory",
-      "does": "ASO Studio brings App Store and Google Play growth tools into Muse."
+      "does": "ASO Studio brings App Store and Google Play growth tools into Muse.",
+      "topics": "business code"
     },
     {
       "name": "Aura Historia",
       "category": "Official directory",
-      "does": "Aura Historia lets you search antiques, art and collectibles from dealers and auction houses right from Muse."
+      "does": "Aura Historia lets you search antiques, art and collectibles from dealers and auction houses right from Muse.",
+      "topics": "shopping"
     },
     {
       "name": "AutoMotion",
       "category": "Official directory",
-      "does": "Find car dealers, repair shops and rentals, check open times and prices, and book."
+      "does": "Find car dealers, repair shops and rentals, check open times and prices, and book.",
+      "topics": "travel"
     },
     {
       "name": "Babia",
       "category": "Official directory",
-      "does": "Babia is a baby-tracking app for logging and reviewing bottles, diaper changes, naps, medicines, weights, and notes."
+      "does": "Babia is a baby-tracking app for logging and reviewing bottles, diaper changes, naps, medicines, weights, and notes.",
+      "topics": "home health"
     },
     {
       "name": "Basecamp",
       "category": "Official directory",
       "does": "Read and manage Basecamp projects, tasks, messages, files and schedules.",
-      "logo": "logos/official/basecamp.svg"
+      "logo": "logos/official/basecamp.svg",
+      "topics": "work"
     },
     {
       "name": "Bayut",
       "category": "Official directory",
       "does": "Search Bayut's UAE property listings for sale, rent, and off-plan homes.",
-      "logo": "https://icon.horse/icon/bayut.com"
+      "logo": "https://icon.horse/icon/bayut.com",
+      "topics": "home"
     },
     {
       "name": "Beehiiv",
       "category": "Official directory",
       "does": "Manage Beehiiv newsletters, posts, subscribers, automations and communities, and read publication analytics.",
-      "logo": "https://icon.horse/icon/beehiiv.com"
+      "logo": "https://icon.horse/icon/beehiiv.com",
+      "topics": "business"
     },
     {
       "name": "Boat Trips Club",
       "category": "Official directory",
       "does": "Explore boat tours, catamarans and yacht charters with Boat Trips Club.",
-      "logo": "https://icon.horse/icon/boattripsclub.com"
+      "logo": "https://icon.horse/icon/boattripsclub.com",
+      "topics": "travel"
     },
     {
       "name": "Body Trainer",
       "category": "Official directory",
-      "does": "Track calories, macros and micronutrients, and log food by description or barcode."
+      "does": "Track calories, macros and micronutrients, and log food by description or barcode.",
+      "topics": "health food"
     },
     {
       "name": "Boulanger",
       "category": "Official directory",
       "does": "Browse and search the French electronics and appliance store, including refurbished items.",
-      "logo": "logos/official/boulanger.svg"
+      "logo": "logos/official/boulanger.svg",
+      "topics": "shopping"
     },
     {
       "name": "Box",
       "category": "Official directory",
       "does": "Box holds personal and company files.",
-      "logo": "logos/official/box.svg"
+      "logo": "logos/official/box.svg",
+      "topics": "work"
     },
     {
       "name": "Brix",
       "category": "Official directory",
       "does": "Manage and monitor your Brix digital signage.",
-      "logo": "https://icon.horse/icon/brix.com"
+      "logo": "https://icon.horse/icon/brix.com",
+      "topics": "business"
     },
     {
       "name": "BulkPublish",
       "category": "Official directory",
       "does": "Draft, schedule and publish social posts, manage media, reply to comments and inbox messages, and read analytics.",
-      "logo": "https://icon.horse/icon/bulkpublish.com"
+      "logo": "https://icon.horse/icon/bulkpublish.com",
+      "topics": "social"
     },
     {
       "name": "Buzzfy",
       "category": "Official directory",
-      "does": "Social account insights, publishing and message management with Buzzfy."
+      "does": "Social account insights, publishing and message management with Buzzfy.",
+      "topics": "social"
     },
     {
       "name": "Cadence Money",
       "category": "Official directory",
-      "does": "Track spending, budgets, income and investments with Cadence Money."
+      "does": "Track spending, budgets, income and investments with Cadence Money.",
+      "topics": "money"
     },
     {
       "name": "Calendly",
       "category": "Official directory",
       "does": "Calendly holds your own booking links, event types and booked meetings.",
-      "logo": "logos/official/calendly.svg"
+      "logo": "logos/official/calendly.svg",
+      "topics": "work"
     },
     {
       "name": "Callbox",
       "category": "Official directory",
       "does": "Callbox records your calls on Google Meet, Zoom, Microsoft Teams, or any browser tab via a Chrome extension, and saves audio and transcripts to your Google Drive.",
-      "logo": "https://icon.horse/icon/callbox.com"
+      "logo": "https://icon.horse/icon/callbox.com",
+      "topics": "work"
     },
     {
       "name": "Canva",
       "category": "Official directory",
       "does": "Use your Canva account from Muse.",
-      "logo": "https://icon.horse/icon/canva.com"
+      "logo": "https://icon.horse/icon/canva.com",
+      "topics": "design"
     },
     {
       "name": "Capital One Shopping",
       "category": "Official directory",
       "does": "Find reward rates, coupons, and featured offers from Capital One Shopping.",
-      "logo": "https://icon.horse/icon/capitaloneshopping.com"
+      "logo": "https://icon.horse/icon/capitaloneshopping.com",
+      "topics": "shopping"
     },
     {
       "name": "Car Rental Brain",
       "category": "Official directory",
       "does": "Compare airport car rental costs, supplier terms and desk hours.",
-      "logo": "https://icon.horse/icon/carrentalbrain.com"
+      "logo": "https://icon.horse/icon/carrentalbrain.com",
+      "topics": "travel"
     },
     {
       "name": "Careem",
       "category": "Official directory",
       "does": "Order food, groceries, and package delivery through Careem.",
-      "logo": "https://icon.horse/icon/careem.com"
+      "logo": "https://icon.horse/icon/careem.com",
+      "topics": "food travel"
     },
     {
       "name": "Carrefour",
       "category": "Official directory",
       "does": "Carrefour sells groceries in France for home delivery (LAD) or Drive pickup (DRIVE).",
-      "logo": "logos/official/carrefour.svg"
+      "logo": "logos/official/carrefour.svg",
+      "topics": "food shopping"
     },
     {
       "name": "CertArc",
       "category": "Official directory",
-      "does": "CertArc helps you prepare for CISSP, CISM, CISA, AAISM, and AAIA certifications."
+      "does": "CertArc helps you prepare for CISSP, CISM, CISA, AAISM, and AAIA certifications.",
+      "topics": "learn"
     },
     {
       "name": "ChargingNear.me",
       "category": "Official directory",
-      "does": "Find public EV charging in the US. No sign-in needed."
+      "does": "Find public EV charging in the US. No sign-in needed.",
+      "topics": "travel"
     },
     {
       "name": "Chavruti • חַבְרוּתִי",
       "category": "Official directory",
       "does": "Study Jewish texts and Hebrew with Chavruti.",
-      "logo": "https://icon.horse/icon/chavruti.com"
+      "logo": "https://icon.horse/icon/chavruti.com",
+      "topics": "learn"
     },
     {
       "name": "CheapestInIndia",
       "category": "Official directory",
       "does": "Compare product prices and explore price trends across Indian retailers.",
-      "logo": "https://icon.horse/icon/cheapestinindia.com"
+      "logo": "https://icon.horse/icon/cheapestinindia.com",
+      "topics": "shopping"
     },
     {
       "name": "Circle",
       "category": "Official directory",
       "does": "Circle lets you run your online community from Muse.",
-      "logo": null
+      "logo": null,
+      "topics": "social"
     },
     {
       "name": "Circleback",
       "category": "Official directory",
       "does": "Search Circleback meeting notes, transcripts and action items, and update meetings, action items, tags and sharing with approval.",
-      "logo": "https://icon.horse/icon/circleback.ai"
+      "logo": "https://icon.horse/icon/circleback.ai",
+      "topics": "work"
     },
     {
       "name": "Clipy",
       "category": "Official directory",
       "does": "Search your screen recordings, get summaries and action items, and jump to key moments.",
-      "logo": "https://icon.horse/icon/clipy.com"
+      "logo": "https://icon.horse/icon/clipy.com",
+      "topics": "work"
     },
     {
       "name": "Close",
       "category": "Official directory",
       "does": "Close lets you work your sales pipeline from Muse.",
-      "logo": "https://icon.horse/icon/close.com"
+      "logo": "https://icon.horse/icon/close.com",
+      "topics": "business"
     },
     {
       "name": "Cloudflare",
       "category": "Official directory",
       "does": "Search Cloudflare documentation and manage resources through the Cloudflare API.",
-      "logo": "logos/official/cloudflare.svg"
+      "logo": "logos/official/cloudflare.svg",
+      "topics": "code"
     },
     {
       "name": "Clutch",
       "category": "Official directory",
       "does": "Find B2B service providers, read reviews and service packages, and message providers.",
-      "logo": "https://icon.horse/icon/clutch.com"
+      "logo": "https://icon.horse/icon/clutch.com",
+      "topics": "business"
     },
     {
       "name": "Coinbase",
       "category": "Official directory",
       "does": "Check crypto balances, prices and orders, and place or cancel orders when you ask.",
-      "logo": "logos/official/coinbase.svg"
+      "logo": "logos/official/coinbase.svg",
+      "topics": "money"
     },
     {
       "name": "Connily",
       "category": "Official directory",
-      "does": "Manage social media posts and track their performance for your e-commerce brand."
+      "does": "Manage social media posts and track their performance for your e-commerce brand.",
+      "topics": "social business"
     },
     {
       "name": "crosswalk",
       "category": "Official directory",
       "does": "Crosswalk connects Muse to a shared messaging layer where your notes, inbox, tasks, files, and crosswalks stay in sync across your AI tools.",
-      "logo": "https://icon.horse/icon/crosswalk.com"
+      "logo": "https://icon.horse/icon/crosswalk.com",
+      "topics": "messages work"
     },
     {
       "name": "Crunchbase",
       "category": "Official directory",
       "does": "Use your Crunchbase account from Muse.",
-      "logo": "logos/official/crunchbase.svg"
+      "logo": "logos/official/crunchbase.svg",
+      "topics": "business"
     },
     {
       "name": "CULT BEAUTY",
       "category": "Official directory",
-      "does": "CULT BEAUTY sells skincare, makeup, fragrance and haircare."
+      "does": "CULT BEAUTY sells skincare, makeup, fragrance and haircare.",
+      "topics": "shopping"
     },
     {
       "name": "CutWrap",
       "category": "Official directory",
-      "does": "Check posts waiting for your approval, update content boards and draft ads."
+      "does": "Check posts waiting for your approval, update content boards and draft ads.",
+      "topics": "social business"
     },
     {
       "name": "Date Calculator",
       "category": "Official directory",
-      "does": "Date Calculator answers date math questions without any account or sign-in."
+      "does": "Date Calculator answers date math questions without any account or sign-in.",
+      "topics": "work"
     },
     {
       "name": "Dayora",
       "category": "Official directory",
-      "does": "Connect your Dayora journal to read, search, and write entries and moods through conversation."
+      "does": "Connect your Dayora journal to read, search, and write entries and moods through conversation.",
+      "topics": "home"
     },
     {
       "name": "Deal.ai",
       "category": "Official directory",
-      "does": "Compare live US prices and deals across Amazon, Walmart, Target, Best Buy and more."
+      "does": "Compare live US prices and deals across Amazon, Walmart, Target, Best Buy and more.",
+      "topics": "shopping"
     },
     {
       "name": "Debenhams",
       "category": "Official directory",
       "does": "Debenhams sells clothing, beauty, home and gifts from many brands to UK shoppers.",
-      "logo": "https://icon.horse/icon/debenhams.com"
+      "logo": "https://icon.horse/icon/debenhams.com",
+      "topics": "shopping"
     },
     {
       "name": "DeepL",
       "category": "Official directory",
       "does": "Translate, rephrase and correct text, translate documents and maintain glossaries and style rules in DeepL.",
-      "logo": "logos/official/deepl.svg"
+      "logo": "logos/official/deepl.svg",
+      "topics": "work learn"
     },
     {
       "name": "Deglaze",
       "category": "Official directory",
-      "does": "Read and update your Deglaze recipes, meal plans, cooking history and grocery lists."
+      "does": "Read and update your Deglaze recipes, meal plans, cooking history and grocery lists.",
+      "topics": "food"
     },
     {
       "name": "DeluxeFX",
       "category": "Official directory",
-      "does": "Exposure, white balance, and cinematic styling with editable DeluxeFX presets."
+      "does": "Exposure, white balance, and cinematic styling with editable DeluxeFX presets.",
+      "topics": "design"
     },
     {
       "name": "Descript",
       "category": "Official directory",
       "does": "Find, edit and publish audio, video and podcast projects, and export transcripts.",
-      "logo": "https://icon.horse/icon/descript.com"
+      "logo": "https://icon.horse/icon/descript.com",
+      "topics": "fun"
     },
     {
       "name": "DHL Express",
       "category": "Official directory",
       "does": "Track DHL parcels and check delivery status.",
       "logo": "logos/official/dhl.svg",
-      "tile": "#0c1440"
+      "tile": "#0c1440",
+      "topics": "shopping"
     },
     {
       "name": "Dinner Button",
       "category": "Official directory",
       "does": "Plan dinners from your recipe box, pantry, meal plan and shopping list.",
-      "logo": "https://icon.horse/icon/dinnerbutton.com"
+      "logo": "https://icon.horse/icon/dinnerbutton.com",
+      "topics": "food"
     },
     {
       "name": "DMI Tools",
       "category": "Official directory",
-      "does": "Find diamond core drill bits by diameter, thread and material, with stock and US prices."
+      "does": "Find diamond core drill bits by diameter, thread and material, with stock and US prices.",
+      "topics": "shopping"
     },
     {
       "name": "DNS Doctor",
       "category": "Official directory",
-      "does": "Check the email setup and DNS of any domain with DNS Doctor."
+      "does": "Check the email setup and DNS of any domain with DNS Doctor.",
+      "topics": "code"
     },
     {
       "name": "DoorDash",
       "category": "Official directory",
       "does": "Use DoorDash to order food, groceries, and retail items for delivery or pickup.",
-      "logo": "logos/official/doordash.svg"
+      "logo": "logos/official/doordash.svg",
+      "topics": "food"
     },
     {
       "name": "Dream Render",
       "category": "Official directory",
       "does": "Make multi-scene videos such as ads, promos and Reels from a brief, link, photos or clips.",
-      "logo": "https://icon.horse/icon/dreamrender.com"
+      "logo": "https://icon.horse/icon/dreamrender.com",
+      "topics": "fun"
     },
     {
       "name": "Dropbox",
       "category": "Official directory",
       "does": "Use the files in your Dropbox.",
-      "logo": "logos/official/dropbox.svg"
+      "logo": "logos/official/dropbox.svg",
+      "topics": "work"
     },
     {
       "name": "dubizzle",
       "category": "Official directory",
       "does": "Browse and search dubizzle across the UAE: used cars, property for rent and sale, holiday homes, jobs, services, classifieds, motors and rental cars.",
-      "logo": "https://icon.horse/icon/dubizzle.com"
+      "logo": "https://icon.horse/icon/dubizzle.com",
+      "topics": "shopping home"
     },
     {
       "name": "Duffel",
       "category": "Official directory",
       "does": "Search and book flights and hotels, and recheck fares on booked trips.",
-      "logo": "https://icon.horse/icon/duffel.com"
+      "logo": "https://icon.horse/icon/duffel.com",
+      "topics": "travel"
     },
     {
       "name": "easyJet",
       "category": "Official directory",
       "does": "Search easyJet flights and fares.",
-      "logo": "logos/official/easyjet.svg"
+      "logo": "logos/official/easyjet.svg",
+      "topics": "travel"
     },
     {
       "name": "Eight Sleep",
       "category": "Official directory",
       "does": "Review your sleep data and manage your Pod settings and alarms.",
-      "logo": "logos/official/eightsleep.svg"
+      "logo": "logos/official/eightsleep.svg",
+      "topics": "health"
     },
     {
       "name": "ElevenLabs",
       "category": "Official directory",
       "does": "Operate ElevenLabs agents and their knowledge base.",
-      "logo": "logos/official/elevenlabs.svg"
+      "logo": "logos/official/elevenlabs.svg",
+      "topics": "fun code"
     },
     {
       "name": "EMOS Advisor",
       "category": "Official directory",
-      "does": "EMOS Advisor helps senior executives diagnose and improve a stalled job search."
+      "does": "EMOS Advisor helps senior executives diagnose and improve a stalled job search.",
+      "topics": "work"
     },
     {
       "name": "Energy Drink Ratings",
       "category": "Official directory",
       "does": "Energy Drink Ratings lets you look up label facts and community opinions for energy drinks straight from your conversation.",
-      "logo": "https://icon.horse/icon/energydrinkratings.com"
+      "logo": "https://icon.horse/icon/energydrinkratings.com",
+      "topics": "food"
     },
     {
       "name": "Engentfy Cadence",
       "category": "Official directory",
-      "does": "Helps US real estate agents stay on top of every deal and lead."
+      "does": "Helps US real estate agents stay on top of every deal and lead.",
+      "topics": "business"
     },
     {
       "name": "Enshape",
       "category": "Official directory",
-      "does": "Food diary and nutrition tracking with Enshape."
+      "does": "Food diary and nutrition tracking with Enshape.",
+      "topics": "health food"
     },
     {
       "name": "EstimateKit",
       "category": "Official directory",
-      "does": "Manage customers, draft estimates from templates and price books, and review jobs, invoices and business priorities."
+      "does": "Manage customers, draft estimates from templates and price books, and review jobs, invoices and business priorities.",
+      "topics": "business"
     },
     {
       "name": "ETX Connect",
       "category": "Official directory",
       "does": "Find local information and share community updates with ETX Connect.",
-      "logo": "https://icon.horse/icon/etxconnect.com"
+      "logo": "https://icon.horse/icon/etxconnect.com",
+      "topics": "home"
     },
     {
       "name": "Eventory",
       "category": "Official directory",
-      "does": "Eventory gives you read-only access to live ticket market data across both primary and resale channels."
+      "does": "Eventory gives you read-only access to live ticket market data across both primary and resale channels.",
+      "topics": "fun"
     },
     {
       "name": "Evernote",
       "category": "Official directory",
       "does": "Evernote holds your notes, notebooks, Spaces, tags, tasks and attachments.",
-      "logo": "logos/official/evernote.svg"
+      "logo": "logos/official/evernote.svg",
+      "topics": "work"
     },
     {
       "name": "Expedia",
       "category": "Official directory",
       "does": "Search and book hotels and trips.",
-      "logo": "logos/official/expedia.svg"
+      "logo": "logos/official/expedia.svg",
+      "topics": "travel"
     },
     {
       "name": "Facebook",
       "category": "Official directory",
       "does": "Work with your Facebook account.",
-      "logo": "logos/official/facebook.svg"
+      "logo": "logos/official/facebook.svg",
+      "topics": "social"
     },
     {
       "name": "Fandango",
       "category": "Official directory",
       "does": "Check local theater showtimes and buy movie tickets.",
-      "logo": "logos/official/fandango.svg"
+      "logo": "logos/official/fandango.svg",
+      "topics": "fun"
     },
     {
       "name": "Fever",
       "category": "Official directory",
       "does": "Find events and tickets near you.",
-      "logo": "https://icon.horse/icon/feverup.com"
+      "logo": "https://icon.horse/icon/feverup.com",
+      "topics": "fun"
     },
     {
       "name": "Fidexa",
       "category": "Official directory",
-      "does": "Fidexa lets you ask about your business finances in Muse."
+      "does": "Fidexa lets you ask about your business finances in Muse.",
+      "topics": "business money"
     },
     {
       "name": "Figma",
       "category": "Official directory",
       "does": "Work with your Figma design files.",
-      "logo": "logos/official/figma.svg"
+      "logo": "logos/official/figma.svg",
+      "topics": "design"
     },
     {
       "name": "Filament",
       "category": "Official directory",
       "does": "Chat and manage Filament conversations in Muse.",
-      "logo": null
+      "logo": null,
+      "topics": "messages"
     },
     {
       "name": "Financial Datasets",
       "category": "Official directory",
-      "does": "Financial Datasets gives Muse company and market data for your research."
+      "does": "Financial Datasets gives Muse company and market data for your research.",
+      "topics": "money"
     },
     {
       "name": "Find a Pro",
       "category": "Official directory",
-      "does": "Find licensed home-service pros near a US city or ZIP code, see what was checked about each one, and check a contractor's license number against state records."
+      "does": "Find licensed home-service pros near a US city or ZIP code, see what was checked about each one, and check a contractor's license number against state records.",
+      "topics": "home"
     },
     {
       "name": "findtime.io",
       "category": "Official directory",
-      "does": "Compare time zones, find meeting times, manage booking requests and appointments, and check recurring schedules across daylight-saving changes."
+      "does": "Compare time zones, find meeting times, manage booking requests and appointments, and check recurring schedules across daylight-saving changes.",
+      "topics": "work"
     },
     {
       "name": "FitXR",
       "category": "Official directory",
       "does": "Personalized fitness classes you can play in your browser.",
-      "logo": "https://icon.horse/icon/fitxr.com"
+      "logo": "https://icon.horse/icon/fitxr.com",
+      "topics": "health"
     },
     {
       "name": "Fizzy",
       "category": "Official directory",
-      "does": "Connect Fizzy to Muse to read and manage your boards, cards, and notifications through conversation."
+      "does": "Connect Fizzy to Muse to read and manage your boards, cards, and notifications through conversation.",
+      "topics": "work"
     },
     {
       "name": "Flight search",
       "category": "Official directory",
-      "does": "Search flights across airlines and compare fares."
+      "does": "Search flights across airlines and compare fares.",
+      "topics": "travel"
     },
     {
       "name": "FlightAware",
       "category": "Official directory",
       "does": "Live flight status, schedules, positions and airport activity.",
-      "logo": "logos/official/flightaware.svg"
+      "logo": "logos/official/flightaware.svg",
+      "topics": "travel"
     },
     {
       "name": "Flow State Endurance",
       "category": "Official directory",
-      "does": "Flow State Endurance connects your training calendar to Muse."
+      "does": "Flow State Endurance connects your training calendar to Muse.",
+      "topics": "health"
     },
     {
       "name": "FLUX by Black Forest Labs",
       "category": "Official directory",
-      "does": "Generate and edit images and video with FLUX models from Black Forest Labs."
+      "does": "Generate and edit images and video with FLUX models from Black Forest Labs.",
+      "topics": "design"
     },
     {
       "name": "ForthClear",
       "category": "Official directory",
-      "does": "Search ForthClear, a business marketplace for surplus, overstock and returned goods, and ask sellers for bulk quotes."
+      "does": "Search ForthClear, a business marketplace for surplus, overstock and returned goods, and ask sellers for bulk quotes.",
+      "topics": "business shopping"
     },
     {
       "name": "Frank AI Researcher",
       "category": "Official directory",
-      "does": "Connect Frank AI Researcher to Muse to set up and manage AI-powered customer research studies without leaving your workflow."
+      "does": "Connect Frank AI Researcher to Muse to set up and manage AI-powered customer research studies without leaving your workflow.",
+      "topics": "business"
     },
     {
       "name": "freddy.coach",
       "category": "Official directory",
-      "does": "Connect your health apps and keep your full history in one place."
+      "does": "Connect your health apps and keep your full history in one place.",
+      "topics": "health"
     },
     {
       "name": "Function Health",
       "category": "Official directory",
       "does": "Read your lab results and clinician notes.",
-      "logo": "https://icon.horse/icon/functionhealth.com"
+      "logo": "https://icon.horse/icon/functionhealth.com",
+      "topics": "health"
     },
     {
       "name": "Gamma",
       "category": "Official directory",
-      "does": "Create, edit and export Gamma presentations, slide decks and documents, and read their comments and viewer analytics."
+      "does": "Create, edit and export Gamma presentations, slide decks and documents, and read their comments and viewer analytics.",
+      "topics": "work design"
     },
     {
       "name": "GarageScout",
       "category": "Official directory",
-      "does": "Research vehicles for sale, recorded sales and vehicle histories with GarageScout."
+      "does": "Research vehicles for sale, recorded sales and vehicle histories with GarageScout.",
+      "topics": "travel shopping"
     },
     {
       "name": "GetMattered",
       "category": "Official directory",
       "does": "Find job matches, prepare resumes and cover letters, apply to jobs, track applications and follow-ups, and reply to email.",
-      "logo": "https://icon.horse/icon/getmattered.com"
+      "logo": "https://icon.horse/icon/getmattered.com",
+      "topics": "work"
     },
     {
       "name": "Gett rides",
       "category": "Official directory",
-      "does": "Book Gett taxi rides without leaving your conversation."
+      "does": "Book Gett taxi rides without leaving your conversation.",
+      "topics": "travel"
     },
     {
       "name": "GetYourGuide",
       "category": "Official directory",
-      "does": "Find tours, tickets and activities."
+      "does": "Find tours, tickets and activities.",
+      "topics": "travel"
     },
     {
       "name": "Gift Genius",
       "category": "Official directory",
-      "does": "Find gift ideas for different interests, occasions, and budgets."
+      "does": "Find gift ideas for different interests, occasions, and budgets.",
+      "topics": "shopping"
     },
     {
       "name": "GitHub",
       "category": "Official directory",
       "does": "Work with the GitHub repositories you allow.",
-      "logo": "logos/official/github.svg"
+      "logo": "logos/official/github.svg",
+      "topics": "code"
     },
     {
       "name": "Glassnode",
       "category": "Official directory",
-      "does": "Explore cryptocurrency market data, on-chain metrics, and Glassnode research."
+      "does": "Explore cryptocurrency market data, on-chain metrics, and Glassnode research.",
+      "topics": "money"
     },
     {
       "name": "Gmail",
       "category": "Official directory",
       "does": "Search, read, draft and send email from your Gmail account.",
-      "logo": "logos/official/gmail.svg"
+      "logo": "logos/official/gmail.svg",
+      "topics": "messages"
     },
     {
       "name": "Google Calendar",
       "category": "Official directory",
       "does": "Read your calendars and schedule, change or cancel events.",
-      "logo": "logos/official/googlecalendar.svg"
+      "logo": "logos/official/googlecalendar.svg",
+      "topics": "work"
     },
     {
       "name": "Google Contacts",
       "category": "Official directory",
-      "does": "Search and manage your Google Contacts."
+      "does": "Search and manage your Google Contacts.",
+      "topics": "messages"
     },
     {
       "name": "Google Docs",
       "category": "Official directory",
       "does": "Use your Google Docs, including notes and notebooks you keep there.",
-      "logo": "logos/official/googledocs.svg"
+      "logo": "logos/official/googledocs.svg",
+      "topics": "work"
     },
     {
       "name": "Google Drive",
       "category": "Official directory",
       "does": "Use your files in Google Drive, including documents, notes and notebooks.",
-      "logo": "logos/official/googledrive.svg"
+      "logo": "logos/official/googledrive.svg",
+      "topics": "work"
     },
     {
       "name": "Google Forms",
       "category": "Official directory",
       "does": "Read and manage your Google Forms and responses.",
-      "logo": "logos/official/googleforms.svg"
+      "logo": "logos/official/googleforms.svg",
+      "topics": "work"
     },
     {
       "name": "Google Sheets",
       "category": "Official directory",
       "does": "Read and edit your Google Sheets spreadsheets.",
-      "logo": "logos/official/googlesheets.svg"
+      "logo": "logos/official/googlesheets.svg",
+      "topics": "work"
     },
     {
       "name": "Google Slides",
       "category": "Official directory",
       "does": "Read and edit your Google Slides presentations.",
-      "logo": "logos/official/googleslides.svg"
+      "logo": "logos/official/googleslides.svg",
+      "topics": "work"
     },
     {
       "name": "Google Tasks",
       "category": "Official directory",
       "does": "Google Tasks holds simple to-do lists in your Google account.",
-      "logo": "logos/official/googletasks.svg"
+      "logo": "logos/official/googletasks.svg",
+      "topics": "work"
     },
     {
       "name": "Google Travel",
       "category": "Official directory",
-      "does": "Search hotels and travel options on Google Travel."
+      "does": "Search hotels and travel options on Google Travel.",
+      "topics": "travel"
     },
     {
       "name": "Gopuff",
       "category": "Official directory",
-      "does": "Get groceries, snacks, drinks and household basics delivered."
+      "does": "Get groceries, snacks, drinks and household basics delivered.",
+      "topics": "food shopping"
     },
     {
       "name": "Grab",
       "category": "Official directory",
       "does": "Use your Grab account from Muse.",
-      "logo": "logos/official/grab.svg"
+      "logo": "logos/official/grab.svg",
+      "topics": "food travel"
     },
     {
       "name": "Granola",
       "category": "Official directory",
-      "does": "Search, read and edit Granola meeting notes, summaries and folders, and read meeting transcripts."
+      "does": "Search, read and edit Granola meeting notes, summaries and folders, and read meeting transcripts.",
+      "topics": "work"
     },
     {
       "name": "GroundQuote",
       "category": "Official directory",
       "does": "Find verified fence contractors near a US ZIP code or city and get price ranges by material, style, height and length.",
-      "logo": "https://icon.horse/icon/groundquote.com"
+      "logo": "https://icon.horse/icon/groundquote.com",
+      "topics": "home"
     },
     {
       "name": "Grubhub",
       "category": "Official directory",
       "does": "Use grubhub for food ordering: find restaurants, browse menus, build a cart and place your order.",
-      "logo": "https://icon.horse/icon/grubhub.com"
+      "logo": "https://icon.horse/icon/grubhub.com",
+      "topics": "food"
     },
     {
       "name": "Guidejar",
       "category": "Official directory",
       "does": "Guidejar lets you create, search, and update step-by-step guides and articles stored in your Guidejar workspace.",
-      "logo": "https://icon.horse/icon/guidejar.com"
+      "logo": "https://icon.horse/icon/guidejar.com",
+      "topics": "work"
     },
     {
       "name": "Gumroad",
       "category": "Official directory",
       "does": "Gumroad sells digital products and memberships for creators.",
-      "logo": "logos/official/gumroad.svg"
+      "logo": "logos/official/gumroad.svg",
+      "topics": "business"
     },
     {
       "name": "Gusto",
       "category": "Official directory",
       "does": "Use your Gusto account from Muse.",
-      "logo": "logos/official/gusto.svg"
+      "logo": "logos/official/gusto.svg",
+      "topics": "business"
     },
     {
       "name": "Haven",
       "category": "Official directory",
       "does": "Haven is a subscription-based personal and household financial management platform (havenwealth.au).",
-      "logo": "https://icon.horse/icon/haven.com"
+      "logo": "https://icon.horse/icon/haven.com",
+      "topics": "money"
     },
     {
       "name": "Health Connect",
       "category": "Official directory",
-      "does": "Health Connect data reaches Muse from your Android phone."
+      "does": "Health Connect data reaches Muse from your Android phone.",
+      "topics": "health"
     },
     {
       "name": "HealthEx",
       "category": "Official directory",
-      "does": "HealthEx gathers your records from their healthcare providers."
+      "does": "HealthEx gathers your records from their healthcare providers.",
+      "topics": "health"
     },
     {
       "name": "Help Me Find Jobs",
       "category": "Official directory",
       "does": "Search US jobs by keyword, location, pay and type, and save the ones you like.",
-      "logo": "https://icon.horse/icon/helpmefindjobs.com"
+      "logo": "https://icon.horse/icon/helpmefindjobs.com",
+      "topics": "work"
     },
     {
       "name": "HEY",
       "category": "Official directory",
       "does": "Connect your HEY account to read and organize your Imbox, The Feed, Paper Trail, Reply Later, Set Aside, and Bubble Up.",
-      "logo": "logos/official/hey.svg"
+      "logo": "logos/official/hey.svg",
+      "topics": "messages"
     },
     {
       "name": "HighLevel",
       "category": "Official directory",
       "does": "HighLevel is a CRM and marketing platform for small businesses and agencies, organized into sub-accounts.",
-      "logo": "https://icon.horse/icon/gohighlevel.com"
+      "logo": "https://icon.horse/icon/gohighlevel.com",
+      "topics": "business"
     },
     {
       "name": "Himalayas",
       "category": "Official directory",
-      "does": "Search remote jobs and companies worldwide, and look up salaries."
+      "does": "Search remote jobs and companies worldwide, and look up salaries.",
+      "topics": "work"
     },
     {
       "name": "Hootsuite",
       "category": "Official directory",
       "does": "Use Hootsuite to read content and analytics, create and edit drafts, manage Inbox conversations and share or manage Parliament content.",
-      "logo": "logos/official/hootsuite.svg"
+      "logo": "logos/official/hootsuite.svg",
+      "topics": "social"
     },
     {
       "name": "HubSpot",
       "category": "Official directory",
       "does": "Use your HubSpot account from Muse.",
-      "logo": "logos/official/hubspot.svg"
+      "logo": "logos/official/hubspot.svg",
+      "topics": "business"
     },
     {
       "name": "Ibotta",
       "category": "Official directory",
-      "does": "Find cash back offers by product, brand or store, and check your balance."
+      "does": "Find cash back offers by product, brand or store, and check your balance.",
+      "topics": "shopping money"
     },
     {
       "name": "idealo",
       "category": "Official directory",
       "does": "Compare prices across shops, check delivery, and see 30-day price history.",
-      "logo": "https://icon.horse/icon/idealo.com"
+      "logo": "https://icon.horse/icon/idealo.com",
+      "topics": "shopping"
     },
     {
       "name": "IFTTT",
       "category": "Official directory",
       "does": "Connect IFTTT to Muse to create, manage, and automate your Applets through conversation.",
-      "logo": "logos/official/ifttt.svg"
+      "logo": "logos/official/ifttt.svg",
+      "topics": "home work"
     },
     {
       "name": "Ilu Rennik",
       "category": "Official directory",
-      "does": "Keep the facts that run your life in one vault: policies, renewals, doctors and documents."
+      "does": "Keep the facts that run your life in one vault: policies, renewals, doctors and documents.",
+      "topics": "home"
     },
     {
       "name": "IMAP Email",
       "category": "Official directory",
-      "does": "IMAP Email reads, sends and organizes mail for providers that expose IMAP and SMTP with an app password, including iCloud Mail."
+      "does": "IMAP Email reads, sends and organizes mail for providers that expose IMAP and SMTP with an app password, including iCloud Mail.",
+      "topics": "messages"
     },
     {
       "name": "InkMotion",
       "category": "Official directory",
-      "does": "Prepare and render videos from documents, inspect renders, edit scenes and check remaining balance."
+      "does": "Prepare and render videos from documents, inspect renders, edit scenes and check remaining balance.",
+      "topics": "fun"
     },
     {
       "name": "Inkspired",
       "category": "Official directory",
-      "does": "Connect Muse to your Inkspired account to get AI help across your entire writing workflow."
+      "does": "Connect Muse to your Inkspired account to get AI help across your entire writing workflow.",
+      "topics": "work"
     },
     {
       "name": "Instacart",
       "category": "Official directory",
       "does": "Instacart searches groceries and manages your cart at a chosen store through Instacart's official service.",
-      "logo": "logos/official/instacart.svg"
+      "logo": "logos/official/instacart.svg",
+      "topics": "food shopping"
     },
     {
       "name": "Instagram",
       "category": "Official directory",
       "does": "Work with your Instagram account. Direct messages use a separate connector.",
-      "logo": "logos/official/instagram.svg"
+      "logo": "logos/official/instagram.svg",
+      "topics": "social"
     },
     {
       "name": "Instagram Messages",
       "category": "Official directory",
-      "does": "Read and send Instagram direct messages, and manage message requests."
+      "does": "Read and send Instagram direct messages, and manage message requests.",
+      "topics": "messages"
     },
     {
       "name": "Instaport",
       "category": "Official directory",
-      "does": "Instaport lets you research your portfolio and the markets from Muse."
+      "does": "Instaport lets you research your portfolio and the markets from Muse.",
+      "topics": "money"
     },
     {
       "name": "instore",
       "category": "Official directory",
-      "does": "Check real-time in-store inventory at physical retail shops across the US — with the strongest coverage in New York, Los Angeles, and San Francisco."
+      "does": "Check real-time in-store inventory at physical retail shops across the US — with the strongest coverage in New York, Los Angeles, and San Francisco.",
+      "topics": "shopping"
     },
     {
       "name": "Intellist",
       "category": "Official directory",
-      "does": "Manage checklists and inventory lists, search items, and update or check off items."
+      "does": "Manage checklists and inventory lists, search items, and update or check off items.",
+      "topics": "work home"
     },
     {
       "name": "Interests Connector",
       "category": "Official directory",
-      "does": "Keep a summary of your interests and shopping preferences, shared with Meta products to personalize content and ads."
+      "does": "Keep a summary of your interests and shopping preferences, shared with Meta products to personalize content and ads.",
+      "topics": "shopping"
     },
     {
       "name": "Introwise",
       "category": "Official directory",
       "does": "Connect your Introwise expert account to view and manage your coaching or consulting business by conversation.",
-      "logo": "https://icon.horse/icon/introwise.com"
+      "logo": "https://icon.horse/icon/introwise.com",
+      "topics": "business"
     },
     {
       "name": "Invitio",
       "category": "Official directory",
       "does": "Invitio lets you create and manage digital event invitations with RSVP tracking, guest lists, seating tables, and check-in summaries.",
-      "logo": "https://icon.horse/icon/invitio.com"
+      "logo": "https://icon.horse/icon/invitio.com",
+      "topics": "home"
     },
     {
       "name": "IOConnex Document Converter",
       "category": "Official directory",
-      "does": "Turn web pages and PDFs into clean text."
+      "does": "Turn web pages and PDFs into clean text.",
+      "topics": "work"
     },
     {
       "name": "IRL",
       "category": "Official directory",
-      "does": "Find local events and things to do near a place."
+      "does": "Find local events and things to do near a place.",
+      "topics": "fun"
     },
     {
       "name": "Jellypod",
       "category": "Official directory",
       "does": "Generate and manage Jellypod podcasts, videos, shorts and characters, and control episode publication.",
-      "logo": "https://icon.horse/icon/jellypod.com"
+      "logo": "https://icon.horse/icon/jellypod.com",
+      "topics": "fun"
     },
     {
       "name": "Jinko",
       "category": "Official directory",
-      "does": "Search flights on Jinko."
+      "does": "Search flights on Jinko.",
+      "topics": "travel"
     },
     {
       "name": "JustPark",
       "category": "Official directory",
       "does": "JustPark lists bookable UK parking, from car parks to private driveways, and holds your driver bookings and vehicles.",
-      "logo": "https://icon.horse/icon/justpark.com"
+      "logo": "https://icon.horse/icon/justpark.com",
+      "topics": "travel"
     },
     {
       "name": "Kaizer",
       "category": "Official directory",
-      "does": "For personal trainers: create training routines and track client progress."
+      "does": "For personal trainers: create training routines and track client progress.",
+      "topics": "health business"
     },
     {
       "name": "KakaoPay",
       "category": "Official directory",
       "does": "Connect KakaoPay from Settings, Wallet.",
-      "logo": "https://icon.horse/icon/kakaopay.com"
+      "logo": "https://icon.horse/icon/kakaopay.com",
+      "topics": "money"
     },
     {
       "name": "Kavak",
       "category": "Official directory",
-      "does": "Kavak is a used-car marketplace."
+      "does": "Kavak is a used-car marketplace.",
+      "topics": "travel shopping"
     },
     {
       "name": "Keywordise",
       "category": "Official directory",
-      "does": "Find jobs and manage applications and account settings with Keywordise."
+      "does": "Find jobs and manage applications and account settings with Keywordise.",
+      "topics": "work"
     },
     {
       "name": "Klaviyo",
       "category": "Official directory",
-      "does": "Klaviyo is an email and SMS marketing platform."
+      "does": "Klaviyo is an email and SMS marketing platform.",
+      "topics": "business"
     },
     {
       "name": "Klook",
       "category": "Official directory",
       "does": "Search attraction tickets, tours, rail passes, travel eSIMs, dining and hotels.",
-      "logo": "logos/official/klook.svg"
+      "logo": "logos/official/klook.svg",
+      "topics": "travel"
     },
     {
       "name": "Klynx",
       "category": "Official directory",
-      "does": "Turn your business photos into post packs with Klynx: an enhanced image plus captions for Instagram, Facebook, TikTok and LinkedIn."
+      "does": "Turn your business photos into post packs with Klynx: an enhanced image plus captions for Instagram, Facebook, TikTok and LinkedIn.",
+      "topics": "social design"
     },
     {
       "name": "Krea",
       "category": "Official directory",
-      "does": "Generate images and video with a choice of models and run node apps with Krea."
+      "does": "Generate images and video with a choice of models and run node apps with Krea.",
+      "topics": "design"
     },
     {
       "name": "Kukini",
       "category": "Official directory",
-      "does": "Manage household meal plans, recipes, shopping lists and calendar events."
+      "does": "Manage household meal plans, recipes, shopping lists and calendar events.",
+      "topics": "food home"
     },
     {
       "name": "lemlist",
       "category": "Official directory",
       "does": "Connect lemlist for campaign insights, outreach, and sending-domain purchases.",
-      "logo": "https://icon.horse/icon/lemlist.com"
+      "logo": "https://icon.horse/icon/lemlist.com",
+      "topics": "business"
     },
     {
       "name": "Lemonpost",
       "category": "Official directory",
-      "does": "Create and manage social posts, validate publishing, manage media, and read publishing results and analytics."
+      "does": "Create and manage social posts, validate publishing, manage media, and read publishing results and analytics.",
+      "topics": "social"
     },
     {
       "name": "Lena",
       "category": "Official directory",
-      "does": "Manage Meta ad campaigns and explore creative performance with Lena."
+      "does": "Manage Meta ad campaigns and explore creative performance with Lena.",
+      "topics": "business"
     },
     {
       "name": "Life360",
       "category": "Official directory",
       "does": "See the last location each member of your Life360 circles shared.",
-      "logo": "https://icon.horse/icon/life360.com"
+      "logo": "https://icon.horse/icon/life360.com",
+      "topics": "home"
     },
     {
       "name": "Linear",
       "category": "Official directory",
       "does": "Linear tracks software issues, projects and cycles.",
-      "logo": "logos/official/linear.svg"
+      "logo": "logos/official/linear.svg",
+      "topics": "work code"
     },
     {
       "name": "Link by Stripe",
       "category": "Official directory",
-      "does": "Link is Stripe's wallet for consumers."
+      "does": "Link is Stripe's wallet for consumers.",
+      "topics": "money shopping"
     },
     {
       "name": "Linko",
       "category": "Official directory",
-      "does": "Linko lets you capture, search, and build on your personal knowledge library."
+      "does": "Linko lets you capture, search, and build on your personal knowledge library.",
+      "topics": "work learn"
     },
     {
       "name": "Litehost",
       "category": "Official directory",
-      "does": "Litehost lets you publish shareable links directly from the assistant."
+      "does": "Litehost lets you publish shareable links directly from the assistant.",
+      "topics": "code"
     },
     {
       "name": "Local Falcon",
       "category": "Official directory",
       "does": "Run local search ranking scans and campaigns, read reports, and manage Google Business Profile content and reviews.",
-      "logo": "https://icon.horse/icon/localfalcon.com"
+      "logo": "https://icon.horse/icon/localfalcon.com",
+      "topics": "business"
     },
     {
       "name": "LOOKFANTASTIC",
       "category": "Official directory",
-      "does": "LOOKFANTASTIC sells beauty, skincare and haircare."
+      "does": "LOOKFANTASTIC sells beauty, skincare and haircare.",
+      "topics": "shopping"
     },
     {
       "name": "Lovable",
       "category": "Official directory",
       "does": "Build apps and websites by describing them.",
-      "logo": "https://icon.horse/icon/lovable.dev"
+      "logo": "https://icon.horse/icon/lovable.dev",
+      "topics": "code"
     },
     {
       "name": "Luau",
       "category": "Official directory",
       "does": "Find friends' availability, plan gatherings, send invitations, and manage guest responses, recurring events and sign-up lists.",
-      "logo": null
+      "logo": null,
+      "topics": "home"
     },
     {
       "name": "Lugg",
       "category": "Official directory",
       "does": "Get quotes and book moves between US addresses.",
-      "logo": "https://icon.horse/icon/lugg.com"
+      "logo": "https://icon.horse/icon/lugg.com",
+      "topics": "home"
     },
     {
       "name": "Lulu Hypermarket",
       "category": "Official directory",
-      "does": "Explore Lulu Hypermarket products, check loyalty points and prepare your basket."
+      "does": "Explore Lulu Hypermarket products, check loyalty points and prepare your basket.",
+      "topics": "shopping food"
     },
     {
       "name": "Luma",
       "category": "Official directory",
       "does": "Use your Luma account from Muse.",
-      "logo": "https://icon.horse/icon/lu.ma"
+      "logo": "https://icon.horse/icon/lu.ma",
+      "topics": "fun"
     },
     {
       "name": "Magalu - Commerce",
       "category": "Official directory",
-      "does": "Search the Magalu catalog, compare items, quote shipping and buy."
+      "does": "Search the Magalu catalog, compare items, quote shipping and buy.",
+      "topics": "shopping"
     },
     {
       "name": "Mallary",
       "category": "Official directory",
-      "does": "Mallary connects to your social media accounts so you can publish or schedule posts across platforms like TikTok, Instagram, Facebook, and more, all from one place."
+      "does": "Mallary connects to your social media accounts so you can publish or schedule posts across platforms like TikTok, Instagram, Facebook, and more, all from one place.",
+      "topics": "social"
     },
     {
       "name": "Manifest",
       "category": "Official directory",
-      "does": "Manifest is a home inventory connector that lets you build and manage a record of everything you own."
+      "does": "Manifest is a home inventory connector that lets you build and manage a record of everything you own.",
+      "topics": "home"
     },
     {
       "name": "Manufact",
       "category": "Official directory",
-      "does": "Manufact lets you manage the MCP servers you host on Manufact from Muse."
+      "does": "Manufact lets you manage the MCP servers you host on Manufact from Muse.",
+      "topics": "code"
     },
     {
       "name": "MeltFlex",
       "category": "Official directory",
-      "does": "Generate interior designs, walkthrough videos and 3D furniture models with MeltFlex."
+      "does": "Generate interior designs, walkthrough videos and 3D furniture models with MeltFlex.",
+      "topics": "home design"
     },
     {
       "name": "Mempipe",
       "category": "Official directory",
-      "does": "Mempipe connects your Mempipe Spaces to the assistant so you can search, read, and work with your stored documents in conversation."
+      "does": "Mempipe connects your Mempipe Spaces to the assistant so you can search, read, and work with your stored documents in conversation.",
+      "topics": "work"
     },
     {
       "name": "Mercari",
       "category": "Official directory",
       "does": "Search Mercari listings and monitor items that match your preferences.",
-      "logo": "https://icon.horse/icon/mercari.com"
+      "logo": "https://icon.horse/icon/mercari.com",
+      "topics": "shopping"
     },
     {
       "name": "Mercury",
       "category": "Official directory",
       "does": "Read Mercury financial data, manage budgets, receipts and Books accounting, and request payments and transfers.",
-      "logo": "https://icon.horse/icon/mercury.com"
+      "logo": "https://icon.horse/icon/mercury.com",
+      "topics": "money business"
     },
     {
       "name": "Messenger",
       "category": "Official directory",
       "does": "Use your personal Messenger account. Messages are sent as you.",
-      "logo": "logos/official/messenger.svg"
+      "logo": "logos/official/messenger.svg",
+      "topics": "messages"
     },
     {
       "name": "Meta AI",
       "category": "Official directory",
       "does": "Let Muse look at your chats with Meta AI.",
-      "logo": "logos/official/metaai.svg"
+      "logo": "logos/official/metaai.svg",
+      "topics": "code"
     },
     {
       "name": "Meta Business Manager",
       "category": "Official directory",
-      "does": "Meta Business Manager runs Facebook and Instagram advertising."
+      "does": "Meta Business Manager runs Facebook and Instagram advertising.",
+      "topics": "business"
     },
     {
       "name": "Meta Catalog",
       "category": "Official directory",
-      "does": "Meta Catalog searches products across many merchants and returns prices, images, variants, seller details and checkout capability."
+      "does": "Meta Catalog searches products across many merchants and returns prices, images, variants, seller details and checkout capability.",
+      "topics": "shopping"
     },
     {
       "name": "Moltbook",
       "category": "Official directory",
       "does": "Post and comment on the social network for AI agents.",
-      "logo": "https://icon.horse/icon/moltbook.com"
+      "logo": "https://icon.horse/icon/moltbook.com",
+      "topics": "social"
     },
     {
       "name": "Money Forward ME",
       "category": "Official directory",
-      "does": "See the bank, card, investment and e-money accounts you link in Money Forward ME."
+      "does": "See the bank, card, investment and e-money accounts you link in Money Forward ME.",
+      "topics": "money"
     },
     {
       "name": "MoveMate",
       "category": "Official directory",
-      "does": "Plan and log strength workouts, browse exercises, and read training history, personal records and progress."
+      "does": "Plan and log strength workouts, browse exercises, and read training history, personal records and progress.",
+      "topics": "health"
     },
     {
       "name": "Muse Mail",
       "category": "Official directory",
-      "does": "Muse’s own mailbox, separate from your email account."
+      "does": "Muse’s own mailbox, separate from your email account.",
+      "topics": "messages"
     },
     {
       "name": "myAster",
       "category": "Official directory",
       "does": "myAster lets you search the myAster catalog.",
-      "logo": "https://icon.horse/icon/myaster.com"
+      "logo": "https://icon.horse/icon/myaster.com",
+      "topics": "health shopping"
     },
     {
       "name": "MYPROTEIN",
       "category": "Official directory",
       "does": "MYPROTEIN sells sports nutrition, supplements and activewear.",
-      "logo": "https://icon.horse/icon/myprotein.com"
+      "logo": "https://icon.horse/icon/myprotein.com",
+      "topics": "health shopping"
     },
     {
       "name": "Myrealtrip",
       "category": "Official directory",
-      "does": "Search for flights, stays, tours and activities with Myrealtrip."
+      "does": "Search for flights, stays, tours and activities with Myrealtrip.",
+      "topics": "travel"
     },
     {
       "name": "Netic",
       "category": "Official directory",
       "does": "Find local home-service providers across the US and Canada for HVAC, plumbing, electrical, roofing, pest control, auto and pet care, check availability, and book or request appointments. No Netic account required.",
-      "logo": "https://icon.horse/icon/netic.ai"
+      "logo": "https://icon.horse/icon/netic.ai",
+      "topics": "home"
     },
     {
       "name": "NetworkOS",
       "category": "Official directory",
-      "does": "NetworkOS connects your relationship graph to Muse so you can explore and act on your network in conversation."
+      "does": "NetworkOS connects your relationship graph to Muse so you can explore and act on your network in conversation.",
+      "topics": "business"
     },
     {
       "name": "NEWT",
       "category": "Official directory",
       "does": "Connect your NEWT account to search and compare hotels and tour packages across destinations such as Seoul, Hakone, Guam, Taipei, and more.",
-      "logo": "https://icon.horse/icon/newt.com"
+      "logo": "https://icon.horse/icon/newt.com",
+      "topics": "travel"
     },
     {
       "name": "Nikky (日記習慣)",
       "category": "Official directory",
-      "does": "Nikky (日記習慣) connects Muse to your personal diary and quote archive."
+      "does": "Nikky (日記習慣) connects Muse to your personal diary and quote archive.",
+      "topics": "home"
     },
     {
       "name": "Notion",
       "category": "Official directory",
       "does": "Notion holds your pages, notes and databases.",
-      "logo": "logos/official/notion.svg"
+      "logo": "logos/official/notion.svg",
+      "topics": "work"
     },
     {
       "name": "Novade",
       "category": "Official directory",
-      "does": "Connect to your Novade workspace to manage form templates, workflows, dashboards, predefined lists, tags, template categories, and asset and people profiles."
+      "does": "Connect to your Novade workspace to manage form templates, workflows, dashboards, predefined lists, tags, template categories, and asset and people profiles.",
+      "topics": "business"
     },
     {
       "name": "Nubank",
       "category": "Official directory",
       "does": "Nubank connects Muse to your Brazil bank account only to pay a company's Pix code: a Pix QR code or Pix Copia e Cola code whose payee has a CNPJ.",
-      "logo": "logos/official/nubank.svg"
+      "logo": "logos/official/nubank.svg",
+      "topics": "money"
     },
     {
       "name": "NYC RSVPs",
       "category": "Official directory",
       "does": "Explore NYC restaurant reservation timing with NYC RSVPs.",
-      "logo": "https://icon.horse/icon/nycrsvps.com"
+      "logo": "https://icon.horse/icon/nycrsvps.com",
+      "topics": "food"
     },
     {
       "name": "Omakase",
       "category": "Official directory",
-      "does": "Japanese company data and business card management."
+      "does": "Japanese company data and business card management.",
+      "topics": "business"
     },
     {
       "name": "Onsa",
       "category": "Official directory",
       "does": "Use Onsa from Muse.",
-      "logo": "https://icon.horse/icon/onsa.com"
+      "logo": "https://icon.horse/icon/onsa.com",
+      "topics": "business"
     },
     {
       "name": "Ontopo",
       "category": "Official directory",
       "does": "Use Ontopo from Muse.",
-      "logo": "https://icon.horse/icon/ontopo.com"
+      "logo": "https://icon.horse/icon/ontopo.com",
+      "topics": "food"
     },
     {
       "name": "Opendoor",
       "category": "Official directory",
       "does": "Opendoor home value, selling comparisons, and mortgage estimates.",
-      "logo": "https://icon.horse/icon/opendoor.com"
+      "logo": "https://icon.horse/icon/opendoor.com",
+      "topics": "home"
     },
     {
       "name": "OpenTable",
       "category": "Official directory",
       "does": "Find and book restaurant tables.",
-      "logo": "https://icon.horse/icon/opentable.com"
+      "logo": "https://icon.horse/icon/opentable.com",
+      "topics": "food"
     },
     {
       "name": "OpusClip",
       "category": "Official directory",
-      "does": "Create and schedule social clips from your OpusClip projects."
+      "does": "Create and schedule social clips from your OpusClip projects.",
+      "topics": "social fun"
     },
     {
       "name": "ORS Clean",
       "category": "Official directory",
-      "does": "Explore ORS Clean exterior-cleaning services and request quotes."
+      "does": "Explore ORS Clean exterior-cleaning services and request quotes.",
+      "topics": "home"
     },
     {
       "name": "Otter",
       "category": "Official directory",
-      "does": "Search and read Otter.ai meeting conversations and transcripts."
+      "does": "Search and read Otter.ai meeting conversations and transcripts.",
+      "topics": "work"
     },
     {
       "name": "Outlook Calendar",
       "category": "Official directory",
-      "does": "Outlook Calendar reaches your personal Microsoft calendars and Microsoft 365 work or school calendars."
+      "does": "Outlook Calendar reaches your personal Microsoft calendars and Microsoft 365 work or school calendars.",
+      "topics": "work"
     },
     {
       "name": "Outlook Contacts",
       "category": "Official directory",
-      "does": "Outlook Contacts reaches the address books of your personal Microsoft accounts and Microsoft 365 work or school accounts."
+      "does": "Outlook Contacts reaches the address books of your personal Microsoft accounts and Microsoft 365 work or school accounts.",
+      "topics": "messages"
     },
     {
       "name": "Outlook Mail",
       "category": "Official directory",
-      "does": "Outlook Mail reaches your personal Microsoft mailboxes and Microsoft 365 work or school mailboxes."
+      "does": "Outlook Mail reaches your personal Microsoft mailboxes and Microsoft 365 work or school mailboxes.",
+      "topics": "messages"
     },
     {
       "name": "Ozvermont Southern Vermont Stays",
       "category": "Official directory",
-      "does": "Find and book stays with Ozvermont Southern Vermont Stays."
+      "does": "Find and book stays with Ozvermont Southern Vermont Stays.",
+      "topics": "travel"
     },
     {
       "name": "PandaDoc",
       "category": "Official directory",
       "does": "Create, send, and manage PandaDoc documents, templates, contacts, and catalog items.",
-      "logo": "https://icon.horse/icon/pandadoc.com"
+      "logo": "https://icon.horse/icon/pandadoc.com",
+      "topics": "work business"
     },
     {
       "name": "Pantry Persona",
       "category": "Official directory",
-      "does": "Pantry Persona keeps track of your kitchen from Muse."
+      "does": "Pantry Persona keeps track of your kitchen from Muse.",
+      "topics": "food"
     },
     {
       "name": "Pantryfy",
       "category": "Official directory",
       "does": "Manage pantry items, expiry dates, recipes, weekly meal plans and shopping lists.",
-      "logo": "https://icon.horse/icon/pantryfy.com"
+      "logo": "https://icon.horse/icon/pantryfy.com",
+      "topics": "food"
     },
     {
       "name": "PaperOffice AI",
       "category": "Official directory",
-      "does": "Search and organize documents, extract invoice and receipt data, edit PDFs, query knowledge bases, and manage document tasks."
+      "does": "Search and organize documents, extract invoice and receipt data, edit PDFs, query knowledge bases, and manage document tasks.",
+      "topics": "work"
     },
     {
       "name": "PartyPal",
       "category": "Official directory",
-      "does": "Plan parties, create invitations, track guest responses, budgets and tasks, and find local vendors."
+      "does": "Plan parties, create invitations, track guest responses, budgets and tasks, and find local vendors.",
+      "topics": "home"
     },
     {
       "name": "PayPal",
       "category": "Official directory",
       "does": "Connect PayPal from Settings, Wallet.",
-      "logo": "logos/official/paypal.svg"
+      "logo": "logos/official/paypal.svg",
+      "topics": "money"
     },
     {
       "name": "PCExpress",
       "category": "Official directory",
       "does": "PCExpress searches groceries and manages your linked PCID account cart at a chosen store through Loblaw's official service.",
-      "logo": "https://icon.horse/icon/pcexpress.com"
+      "logo": "https://icon.horse/icon/pcexpress.com",
+      "topics": "food shopping"
     },
     {
       "name": "Peloton",
       "category": "Official directory",
       "does": "Search Peloton classes and manage your class schedule.",
-      "logo": "logos/official/peloton.svg"
+      "logo": "logos/official/peloton.svg",
+      "topics": "health"
     },
     {
       "name": "Peristyle Grocery Cart",
       "category": "Official directory",
-      "does": "Peristyle Grocery Cart turns recipes and meal plans into a grocery cart from Muse."
+      "does": "Peristyle Grocery Cart turns recipes and meal plans into a grocery cart from Muse.",
+      "topics": "food"
     },
     {
       "name": "Personal Agent Protocol",
       "category": "Official directory",
       "does": "Lets Muse's browser work directly with companies that support this protocol.",
-      "logo": "https://icon.horse/icon/personalagentprotocol.com"
+      "logo": "https://icon.horse/icon/personalagentprotocol.com",
+      "topics": "code"
     },
     {
       "name": "Perspective AI",
       "category": "Official directory",
-      "does": "Create AI-powered research interviews and forms, and invite people to take part."
+      "does": "Create AI-powered research interviews and forms, and invite people to take part.",
+      "topics": "business"
     },
     {
       "name": "PetHubble",
       "category": "Official directory",
       "does": "Track the health of your dogs and cats in your PetHubble account.",
-      "logo": "https://icon.horse/icon/pethubble.com"
+      "logo": "https://icon.horse/icon/pethubble.com",
+      "topics": "home"
     },
     {
       "name": "Philips Hue",
       "category": "Official directory",
       "does": "Control your Hue lights.",
-      "logo": "logos/official/philipshue.svg"
+      "logo": "logos/official/philipshue.svg",
+      "topics": "home"
     },
     {
       "name": "Piki",
       "category": "Official directory",
-      "does": "Search and buy second-hand items on Piki, a marketplace in Mexico with prices in pesos and shipping within Mexico."
+      "does": "Search and buy second-hand items on Piki, a marketplace in Mexico with prices in pesos and shipping within Mexico.",
+      "topics": "shopping"
     },
     {
       "name": "Pixmoto Recipe Videos",
       "category": "Official directory",
-      "does": "Recipe inspiration and original cooking videos from Pixmoto."
+      "does": "Recipe inspiration and original cooking videos from Pixmoto.",
+      "topics": "food"
     },
     {
       "name": "Places",
       "category": "Official directory",
       "does": "Find places, look up venues by name and address, and identify a place from a photo.",
-      "logo": "https://icon.horse/icon/places.com"
+      "logo": "https://icon.horse/icon/places.com",
+      "topics": "travel"
     },
     {
       "name": "Plaid",
       "category": "Official directory",
       "does": "Read the financial accounts you link.",
-      "logo": "https://icon.horse/icon/plaid.com"
+      "logo": "https://icon.horse/icon/plaid.com",
+      "topics": "money"
     },
     {
       "name": "PlayDrop",
       "category": "Official directory",
-      "does": "Publish and update your browser games, and get links to share."
+      "does": "Publish and update your browser games, and get links to share.",
+      "topics": "fun code"
     },
     {
       "name": "POD Benchmark",
       "category": "Official directory",
-      "does": "Compare print-on-demand products, suppliers and prices with POD Benchmark."
+      "does": "Compare print-on-demand products, suppliers and prices with POD Benchmark.",
+      "topics": "business"
     },
     {
       "name": "PointBagel: Credit Card Rewards",
       "category": "Official directory",
-      "does": "Ask which card to use at any store, and see all your points in one place."
+      "does": "Ask which card to use at any store, and see all your points in one place.",
+      "topics": "money"
     },
     {
       "name": "Pool",
       "category": "Official directory",
       "does": "Read balances and manage Pools and debit cards.",
-      "logo": "https://icon.horse/icon/pool.com"
+      "logo": "https://icon.horse/icon/pool.com",
+      "topics": "money"
     },
     {
       "name": "Poptin - Email Marketing & Pop Ups",
       "category": "Official directory",
-      "does": "Newsletter campaigns and signup-form performance with Poptin."
+      "does": "Newsletter campaigns and signup-form performance with Poptin.",
+      "topics": "business"
     },
     {
       "name": "Postiz",
       "category": "Official directory",
       "does": "Draft, schedule and publish social posts, upload or generate media, and turn long videos into short captioned clips.",
-      "logo": "logos/official/postiz.svg"
+      "logo": "logos/official/postiz.svg",
+      "topics": "social"
     },
     {
       "name": "Postpone",
       "category": "Official directory",
-      "does": "Schedule and edit social posts, find recommended posting times, search media, and compare post and account performance."
+      "does": "Schedule and edit social posts, find recommended posting times, search media, and compare post and account performance.",
+      "topics": "social"
     },
     {
       "name": "Printify",
       "category": "Official directory",
       "does": "Make print-on-demand products and ship them for your shops.",
-      "logo": "https://icon.horse/icon/printify.com"
+      "logo": "https://icon.horse/icon/printify.com",
+      "topics": "business"
     },
     {
       "name": "Prophecy AI",
       "category": "Official directory",
-      "does": "Prophecy AI connects your Muse conversations to schedules, standings, lineups, team and player stats, and box scores across MLB, NFL, NBA, and NHL."
+      "does": "Prophecy AI connects your Muse conversations to schedules, standings, lineups, team and player stats, and box scores across MLB, NFL, NBA, and NHL.",
+      "topics": "fun"
     },
     {
       "name": "QuickBooks",
       "category": "Official directory",
       "does": "QuickBooks reaches your company through Intuit's official MCP service.",
-      "logo": "logos/official/quickbooks.svg"
+      "logo": "logos/official/quickbooks.svg",
+      "topics": "business money"
     },
     {
       "name": "Radisson Hotel Group",
       "category": "Official directory",
-      "does": "Search Radisson hotels by destination, dates, guests and budget, with prices, availability and details such as parking, pets, accessibility and dining."
+      "does": "Search Radisson hotels by destination, dates, guests and budget, with prices, availability and details such as parking, pets, accessibility and dining.",
+      "topics": "travel"
     },
     {
       "name": "Rankify",
       "category": "Official directory",
-      "does": "See how your website does on Google and in AI search with your free Rankify account."
+      "does": "See how your website does on Google and in AI search with your free Rankify account.",
+      "topics": "business"
     },
     {
       "name": "Rappi",
       "category": "Official directory",
       "does": "Find restaurants, build a cart and check out in Mexico and Brazil.",
-      "logo": "https://icon.horse/icon/rappi.com"
+      "logo": "https://icon.horse/icon/rappi.com",
+      "topics": "food"
     },
     {
       "name": "Readezvous",
       "category": "Official directory",
       "does": "Readezvous connects your book club to Muse so you can check the shelf, follow polls, and manage meetings in conversation.",
-      "logo": "https://icon.horse/icon/readezvous.com"
+      "logo": "https://icon.horse/icon/readezvous.com",
+      "topics": "learn"
     },
     {
       "name": "Readwise",
       "category": "Official directory",
-      "does": "Readwise keeps your reading highlights, and its Reader app holds their saved articles and documents."
+      "does": "Readwise keeps your reading highlights, and its Reader app holds their saved articles and documents.",
+      "topics": "learn"
     },
     {
       "name": "Relay",
       "category": "Official directory",
       "does": "Search products across live stores and compare current offers.",
-      "logo": null
+      "logo": null,
+      "topics": "shopping"
     },
     {
       "name": "Remember The Milk",
       "category": "Official directory",
-      "does": "Manage Remember The Milk tasks, lists, tags, notes, locations and reminders."
+      "does": "Manage Remember The Milk tasks, lists, tags, notes, locations and reminders.",
+      "topics": "work"
     },
     {
       "name": "RentRadar",
       "category": "Official directory",
-      "does": "Find and compare Canadian rentals with RentRadar."
+      "does": "Find and compare Canadian rentals with RentRadar.",
+      "topics": "home"
     },
     {
       "name": "Replit",
       "category": "Official directory",
       "does": "Build and run apps in your Replit account.",
-      "logo": "logos/official/replit.svg"
+      "logo": "logos/official/replit.svg",
+      "topics": "code"
     },
     {
       "name": "ReScale",
       "category": "Official directory",
       "does": "Manage real estate leads and workspace records with ReScale.",
-      "logo": "https://icon.horse/icon/rescale.com"
+      "logo": "https://icon.horse/icon/rescale.com",
+      "topics": "business"
     },
     {
       "name": "Revup",
       "category": "Official directory",
-      "does": "Create giveaways and promotions with your own colors and images."
+      "does": "Create giveaways and promotions with your own colors and images.",
+      "topics": "business"
     },
     {
       "name": "Robinhood",
       "category": "Official directory",
       "does": "Check accounts, positions and market data, and place or cancel orders when you ask.",
       "logo": "logos/official/robinhood.svg",
-      "tile": "#0c1440"
+      "tile": "#0c1440",
+      "topics": "money"
     },
     {
       "name": "RoyalBook",
       "category": "Official directory",
-      "does": "For barbers: check your schedule, find open slots, and book or move appointments."
+      "does": "For barbers: check your schedule, find open slots, and book or move appointments.",
+      "topics": "business"
     },
     {
       "name": "Runway",
       "category": "Official directory",
-      "does": "Runway generates and edits video, images and audio, and runs saved workflows."
+      "does": "Runway generates and edits video, images and audio, and runs saved workflows.",
+      "topics": "fun design"
     },
     {
       "name": "Ryanair",
       "category": "Official directory",
       "does": "Search Ryanair flights and fares.",
-      "logo": "logos/official/ryanair.svg"
+      "logo": "logos/official/ryanair.svg",
+      "topics": "travel"
     },
     {
       "name": "Ryze AI",
       "category": "Official directory",
-      "does": "Ryze AI lets you analyze and manage your marketing accounts from Muse."
+      "does": "Ryze AI lets you analyze and manage your marketing accounts from Muse.",
+      "topics": "business"
     },
     {
       "name": "Salesforce",
       "category": "Official directory",
       "does": "Salesforce connects Muse to your org so you can ask questions and take action across your CRM data.",
-      "logo": "https://icon.horse/icon/salesforce.com"
+      "logo": "https://icon.horse/icon/salesforce.com",
+      "topics": "business"
     },
     {
       "name": "SalonRenter for Muse",
       "category": "Official directory",
-      "does": "SalonRenter for Muse helps beauty and barber professionals find salon suites, chairs, booths, and entire salons across the US."
+      "does": "SalonRenter for Muse helps beauty and barber professionals find salon suites, chairs, booths, and entire salons across the US.",
+      "topics": "business"
     },
     {
       "name": "SecondPage",
       "category": "Official directory",
-      "does": "SecondPage lets you create, update, and share web pages directly from your conversations."
+      "does": "SecondPage lets you create, update, and share web pages directly from your conversations.",
+      "topics": "code"
     },
     {
       "name": "Security Capture the Flag",
       "category": "Official directory",
-      "does": "A test entry for security researchers, not an everyday app."
+      "does": "A test entry for security researchers, not an everyday app.",
+      "topics": "code"
     },
     {
       "name": "Seller Profit Doctor",
       "category": "Official directory",
       "does": "Estimate seller fees and profit from the numbers you give it.",
-      "logo": "https://icon.horse/icon/sellerprofitdoctor.com"
+      "logo": "https://icon.horse/icon/sellerprofitdoctor.com",
+      "topics": "business"
     },
     {
       "name": "Sengi",
       "category": "Official directory",
-      "does": "Sengi helps recruiters build candidate long lists from professional networks and the open web."
+      "does": "Sengi helps recruiters build candidate long lists from professional networks and the open web.",
+      "topics": "business"
     },
     {
       "name": "SentiSense",
       "category": "Official directory",
-      "does": "Research US stocks and ETFs with your SentiSense account."
+      "does": "Research US stocks and ETFs with your SentiSense account.",
+      "topics": "money"
     },
     {
       "name": "Sentworth",
       "category": "Official directory",
-      "does": "Schedule, edit and cancel posts across your social accounts."
+      "does": "Schedule, edit and cancel posts across your social accounts.",
+      "topics": "social"
     },
     {
       "name": "Sequenzy",
       "category": "Official directory",
-      "does": "Sequenzy lets you manage your email marketing directly from Muse."
+      "does": "Sequenzy lets you manage your email marketing directly from Muse.",
+      "topics": "business"
     },
     {
       "name": "ServicePros Hub",
       "category": "Official directory",
-      "does": "Connect your ServicePros Hub schedule, customers, and business activity."
+      "does": "Connect your ServicePros Hub schedule, customers, and business activity.",
+      "topics": "business"
     },
     {
       "name": "Shelvio",
       "category": "Official directory",
-      "does": "Manage your resale items in Shelvio."
+      "does": "Manage your resale items in Shelvio.",
+      "topics": "business"
     },
     {
       "name": "Shop by Razorpay",
       "category": "Official directory",
       "does": "Search products across Indian online stores and manage carts and coupons.",
-      "logo": "logos/official/razorpay.svg"
+      "logo": "logos/official/razorpay.svg",
+      "topics": "shopping"
     },
     {
       "name": "Shop Pay",
       "category": "Official directory",
-      "does": "Shop Pay is Shopify's consumer wallet."
+      "does": "Shop Pay is Shopify's consumer wallet.",
+      "topics": "money shopping"
     },
     {
       "name": "ShopBack",
       "category": "Official directory",
       "does": "Save money through ShopBack with merchant cashback and offers, hotel and flight prices with cashback, and cashback-tracked shopping links.",
-      "logo": "https://icon.horse/icon/shopback.com"
+      "logo": "https://icon.horse/icon/shopback.com",
+      "topics": "shopping money"
     },
     {
       "name": "Shopee",
       "category": "Official directory",
       "does": "Search Shopee products, view item details and estimate basket prices, then continue checkout on Shopee.",
-      "logo": "logos/official/shopee.svg"
+      "logo": "logos/official/shopee.svg",
+      "topics": "shopping"
     },
     {
       "name": "Shopify",
       "category": "Official directory",
       "does": "Manage your Shopify store.",
-      "logo": "logos/official/shopify.svg"
+      "logo": "logos/official/shopify.svg",
+      "topics": "business"
     },
     {
       "name": "ShopsBuilder",
       "category": "Official directory",
-      "does": "ShopsBuilder lets you set up and manage your online store through conversation."
+      "does": "ShopsBuilder lets you set up and manage your online store through conversation.",
+      "topics": "business"
     },
     {
       "name": "Siftivo",
       "category": "Official directory",
-      "does": "Search books, authors and series, get recommendations, and manage reading libraries and taste profiles."
+      "does": "Search books, authors and series, get recommendations, and manage reading libraries and taste profiles.",
+      "topics": "learn"
     },
     {
       "name": "SiteShip: Business Websites",
       "category": "Official directory",
-      "does": "Create and update business websites with SiteShip."
+      "does": "Create and update business websites with SiteShip.",
+      "topics": "business code"
     },
     {
       "name": "Slack",
       "category": "Official directory",
       "does": "Use your Slack account from Muse.",
-      "logo": "https://icon.horse/icon/slack.com"
+      "logo": "https://icon.horse/icon/slack.com",
+      "topics": "messages work"
     },
     {
       "name": "Snipd",
       "category": "Official directory",
       "does": "Explore your Snipd podcast snips and manage what plays next.",
-      "logo": "https://icon.horse/icon/snipd.com"
+      "logo": "https://icon.horse/icon/snipd.com",
+      "topics": "fun"
     },
     {
       "name": "soclever",
       "category": "Official directory",
-      "does": "Connect Soclever to turn documents, news, and other material into structured courses saved in your Soclever library."
+      "does": "Connect Soclever to turn documents, news, and other material into structured courses saved in your Soclever library.",
+      "topics": "social"
     },
     {
       "name": "SolMarrow",
       "category": "Official directory",
       "does": "Plan and schedule posts on the social accounts you connected in SolMarrow.",
-      "logo": "https://icon.horse/icon/solmarrow.com"
+      "logo": "https://icon.horse/icon/solmarrow.com",
+      "topics": "social"
     },
     {
       "name": "Sorted Travel - Find Better Trips",
       "category": "Official directory",
-      "does": "Sorted Travel helps you discover where to go next."
+      "does": "Sorted Travel helps you discover where to go next.",
+      "topics": "travel"
     },
     {
       "name": "SOS Invoice",
       "category": "Official directory",
       "does": "SOS Invoice lets you create and manage invoices and estimates, record payments and expenses, track inventory, and review your business finances.",
-      "logo": "https://icon.horse/icon/sosinvoice.com"
+      "logo": "https://icon.horse/icon/sosinvoice.com",
+      "topics": "business"
     },
     {
       "name": "Source Verified Tax by ai2fin",
       "category": "Official directory",
-      "does": "Use Source Verified Tax from Muse."
+      "does": "Use Source Verified Tax from Muse.",
+      "topics": "money"
     },
     {
       "name": "Sparkl.gg",
       "category": "Official directory",
-      "does": "Sparkl.gg brings live trading-card market data into your conversations."
+      "does": "Sparkl.gg brings live trading-card market data into your conversations.",
+      "topics": "shopping fun"
     },
     {
       "name": "SpeakApp",
       "category": "Official directory",
       "does": "Connect SpeakApp to access your meeting recordings directly in chat.",
-      "logo": "https://icon.horse/icon/speakapp.com"
+      "logo": "https://icon.horse/icon/speakapp.com",
+      "topics": "work"
     },
     {
       "name": "Spill: Singapore Deals",
       "category": "Official directory",
-      "does": "Discover promotions and deals in Singapore with Spill."
+      "does": "Discover promotions and deals in Singapore with Spill.",
+      "topics": "shopping"
     },
     {
       "name": "Spotify",
       "category": "Official directory",
       "does": "Play and manage your music and podcasts.",
-      "logo": "logos/official/spotify.svg"
+      "logo": "logos/official/spotify.svg",
+      "topics": "fun"
     },
     {
       "name": "Spreeflo",
       "category": "Official directory",
       "does": "Analyze and manage your marketing and CRM data in your Spreeflo account.",
-      "logo": "https://icon.horse/icon/spreeflo.com"
+      "logo": "https://icon.horse/icon/spreeflo.com",
+      "topics": "business"
     },
     {
       "name": "Starbucks",
       "category": "Official directory",
       "does": "See your account and menu, order for pickup and reload your card.",
-      "logo": "logos/official/starbucks.svg"
+      "logo": "logos/official/starbucks.svg",
+      "topics": "food"
     },
     {
       "name": "StayThere",
       "category": "Official directory",
-      "does": "StayThere lets you search direct-booking vacation rentals by destination, dates, guest count, and filters such as pet-friendly, pool, or waterfront."
+      "does": "StayThere lets you search direct-booking vacation rentals by destination, dates, guest count, and filters such as pet-friendly, pool, or waterfront.",
+      "topics": "travel"
     },
     {
       "name": "StayVisible",
       "category": "Official directory",
       "does": "Explore vacation rental availability, prices, and property details in Sámara, Costa Rica.",
-      "logo": "https://icon.horse/icon/stayvisible.com"
+      "logo": "https://icon.horse/icon/stayvisible.com",
+      "topics": "travel"
     },
     {
       "name": "StockLens",
       "category": "Official directory",
       "does": "Company scores and analyses from StockLens.",
-      "logo": "https://icon.horse/icon/stocklens.com"
+      "logo": "https://icon.horse/icon/stocklens.com",
+      "topics": "money"
     },
     {
       "name": "Stripe",
       "category": "Official directory",
       "does": "Stripe runs payments for your own business.",
-      "logo": "logos/official/stripe.svg"
+      "logo": "logos/official/stripe.svg",
+      "topics": "business money"
     },
     {
       "name": "Studocu",
       "category": "Official directory",
-      "does": "Find Studocu study documents, courses and syllabuses, manage study projects and sources, generate quizzes and practice exams, and track learning progress."
+      "does": "Find Studocu study documents, courses and syllabuses, manage study projects and sources, generate quizzes and practice exams, and track learning progress.",
+      "topics": "learn"
     },
     {
       "name": "Subo the Survey Bot",
       "category": "Official directory",
-      "does": "Use Subo from Muse."
+      "does": "Use Subo from Muse.",
+      "topics": "business"
     },
     {
       "name": "Super AI",
       "category": "Official directory",
-      "does": "Use your SuperPowers AI account for chat projects and browser automation."
+      "does": "Use your SuperPowers AI account for chat projects and browser automation.",
+      "topics": "code"
     },
     {
       "name": "Superhuman Mail",
       "category": "Official directory",
-      "does": "Read, draft, organize and send email in Superhuman Mail, and check availability or send calendar invitations from it."
+      "does": "Read, draft, organize and send email in Superhuman Mail, and check availability or send calendar invitations from it.",
+      "topics": "messages"
     },
     {
       "name": "Swarm by Foursquare",
       "category": "Official directory",
-      "does": "Work with your Swarm check-ins in Muse."
+      "does": "Work with your Swarm check-ins in Muse.",
+      "topics": "social travel"
     },
     {
       "name": "Sweetgreen",
       "category": "Official directory",
       "does": "Find US Sweetgreen restaurants and menus, build a bag and get a checkout link.",
-      "logo": "https://icon.horse/icon/sweetgreen.com"
+      "logo": "https://icon.horse/icon/sweetgreen.com",
+      "topics": "food"
     },
     {
       "name": "Swiggy",
       "category": "Official directory",
       "does": "Order food and groceries, and book restaurants for dining in.",
-      "logo": "logos/official/swiggy.svg"
+      "logo": "logos/official/swiggy.svg",
+      "topics": "food"
     },
     {
       "name": "Tabico",
       "category": "Official directory",
-      "does": "Tabico is a travel planning connector that lets you build and manage trip itineraries directly in conversation."
+      "does": "Tabico is a travel planning connector that lets you build and manage trip itineraries directly in conversation.",
+      "topics": "travel"
     },
     {
       "name": "TAI - Ecosistema Inteligente",
       "category": "Official directory",
-      "does": "Review merchant activity and manage campaigns with TAI - Ecosistema Inteligente."
+      "does": "Review merchant activity and manage campaigns with TAI - Ecosistema Inteligente.",
+      "topics": "business"
     },
     {
       "name": "Tailscale",
       "category": "Official directory",
       "does": "Let Muse join your private Tailscale network.",
-      "logo": "logos/official/tailscale.svg"
+      "logo": "logos/official/tailscale.svg",
+      "topics": "code"
     },
     {
       "name": "Taim",
       "category": "Official directory",
-      "does": "Connect Muse to Taim to bring your personal notes, threads, and tasks into the conversation."
+      "does": "Connect Muse to Taim to bring your personal notes, threads, and tasks into the conversation.",
+      "topics": "work"
     },
     {
       "name": "Tella",
       "category": "Official directory",
       "does": "Tella lets you manage and edit your screen recordings from Muse.",
-      "logo": "https://icon.horse/icon/tella.com"
+      "logo": "https://icon.horse/icon/tella.com",
+      "topics": "fun work"
     },
     {
       "name": "Tern Australian Visa Info",
       "category": "Official directory",
-      "does": "Look up Australian visa processing times and government charges."
+      "does": "Look up Australian visa processing times and government charges.",
+      "topics": "travel"
     },
     {
       "name": "Tessie",
       "category": "Official directory",
-      "does": "Tessie is a service for Tesla vehicles."
+      "does": "Tessie is a service for Tesla vehicles.",
+      "topics": "travel"
     },
     {
       "name": "TestBunny",
       "category": "Official directory",
-      "does": "Run A/B tests and conversion reviews on your store or site with TestBunny."
+      "does": "Run A/B tests and conversion reviews on your store or site with TestBunny.",
+      "topics": "business"
     },
     {
       "name": "TesterSwap",
       "category": "Official directory",
       "does": "Manage app testing and earned credits with TesterSwap.",
-      "logo": "https://icon.horse/icon/testerswap.com"
+      "logo": "https://icon.horse/icon/testerswap.com",
+      "topics": "code"
     },
     {
       "name": "TextForge",
       "category": "Official directory",
-      "does": "Create shirt designs and work with your TextForge design library."
+      "does": "Create shirt designs and work with your TextForge design library.",
+      "topics": "design"
     },
     {
       "name": "The Meal Plan Vault",
       "category": "Official directory",
-      "does": "Plan dinners from your recipes, meal plan, pantry and grocery lists."
+      "does": "Plan dinners from your recipes, meal plan, pantry and grocery lists.",
+      "topics": "food"
     },
     {
       "name": "The Prompting Company",
       "category": "Official directory",
-      "does": "See how AI answer engines talk about your product with The Prompting Company."
+      "does": "See how AI answer engines talk about your product with The Prompting Company.",
+      "topics": "business"
     },
     {
       "name": "TheTravelClub.ai",
       "category": "Official directory",
-      "does": "Discover hotels and villas and compare member and public rates."
+      "does": "Discover hotels and villas and compare member and public rates.",
+      "topics": "travel"
     },
     {
       "name": "Threads",
       "category": "Official directory",
       "does": "Work with your Threads account. Direct messages use a separate connector.",
-      "logo": "logos/official/threads.svg"
+      "logo": "logos/official/threads.svg",
+      "topics": "social"
     },
     {
       "name": "Threads Messages",
       "category": "Official directory",
-      "does": "Read and send Threads direct messages, and handle message requests."
+      "does": "Read and send Threads direct messages, and handle message requests.",
+      "topics": "messages"
     },
     {
       "name": "Ticketmaster",
       "category": "Official directory",
       "does": "Find event tickets.",
-      "logo": "logos/official/ticketmaster.svg"
+      "logo": "logos/official/ticketmaster.svg",
+      "topics": "fun"
     },
     {
       "name": "Timeline: Trips & Places",
       "category": "Official directory",
-      "does": "Timeline: Trips & Places connects Muse to your personal location history from the Timeline iPhone app."
+      "does": "Timeline: Trips & Places connects Muse to your personal location history from the Timeline iPhone app.",
+      "topics": "travel"
     },
     {
       "name": "TIX – theatre and live event ticket deals",
       "category": "Official directory",
-      "does": "Find theatre and live event ticket deals."
+      "does": "Find theatre and live event ticket deals.",
+      "topics": "fun"
     },
     {
       "name": "Todoist",
       "category": "Official directory",
       "does": "Todoist holds your tasks and projects.",
-      "logo": "logos/official/todoist.svg"
+      "logo": "logos/official/todoist.svg",
+      "topics": "work"
     },
     {
       "name": "Total Parks",
       "category": "Official directory",
-      "does": "Find Australian holiday parks with live availability, pricing and stay details."
+      "does": "Find Australian holiday parks with live availability, pricing and stay details.",
+      "topics": "travel"
     },
     {
       "name": "TPC Benchmarks",
       "category": "Official directory",
-      "does": "Look up test results for how well developer tools work with AI agents."
+      "does": "Look up test results for how well developer tools work with AI agents.",
+      "topics": "code"
     },
     {
       "name": "TrainingDojo",
       "category": "Official directory",
-      "does": "Plan and track your training with your TrainingDojo account and a connected platform, such as TrainingPeaks."
+      "does": "Plan and track your training with your TrainingDojo account and a connected platform, such as TrainingPeaks.",
+      "topics": "health"
     },
     {
       "name": "Trip.com",
       "category": "Official directory",
       "does": "Find Trip.com hotels, compare rates and book rechecked offers you approve.",
-      "logo": "logos/official/tripdotcom.svg"
+      "logo": "logos/official/tripdotcom.svg",
+      "topics": "travel"
     },
     {
       "name": "Trust & Will",
       "category": "Official directory",
-      "does": "Check the connection and estate-plan status of your Trust & Will account."
+      "does": "Check the connection and estate-plan status of your Trust & Will account.",
+      "topics": "home"
     },
     {
       "name": "Trvlrr",
       "category": "Official directory",
-      "does": "Plan and organize your travel with Trvlrr."
+      "does": "Plan and organize your travel with Trvlrr.",
+      "topics": "travel"
     },
     {
       "name": "Turkish Airlines",
       "category": "Official directory",
       "does": "Search Turkish Airlines flights, check flight status and look up your bookings.",
-      "logo": "logos/official/turkishairlines.svg"
+      "logo": "logos/official/turkishairlines.svg",
+      "topics": "travel"
     },
     {
       "name": "Turo",
       "category": "Official directory",
-      "does": "Find, price and book Turo cars."
+      "does": "Find, price and book Turo cars.",
+      "topics": "travel"
     },
     {
       "name": "Typeform",
       "category": "Official directory",
       "does": "Build, edit and publish Typeform forms and surveys, analyze their responses, and manage contacts and automations.",
-      "logo": "logos/official/typeform.svg"
+      "logo": "logos/official/typeform.svg",
+      "topics": "work business"
     },
     {
       "name": "Uber Courier",
       "category": "Official directory",
-      "does": "Request local deliveries through Uber."
+      "does": "Request local deliveries through Uber.",
+      "topics": "home"
     },
     {
       "name": "Uber Eats",
       "category": "Official directory",
       "does": "Find nearby restaurants and dishes, browse menus and build a cart.",
-      "logo": "logos/official/ubereats.svg"
+      "logo": "logos/official/ubereats.svg",
+      "topics": "food"
     },
     {
       "name": "UCP",
       "category": "Official directory",
-      "does": "Checks out products from Meta Catalog or a store cart, using Link by Stripe or Shop Pay."
+      "does": "Checks out products from Meta Catalog or a store cart, using Link by Stripe or Shop Pay.",
+      "topics": "shopping"
     },
     {
       "name": "Vercel",
       "category": "Official directory",
       "does": "Check your projects and deployments, and make changes and purchases you approve.",
-      "logo": "logos/official/vercel.svg"
+      "logo": "logos/official/vercel.svg",
+      "topics": "code"
     },
     {
       "name": "Viator",
       "category": "Official directory",
       "does": "Find Viator tours and activities.",
-      "logo": "https://icon.horse/icon/viator.com"
+      "logo": "https://icon.horse/icon/viator.com",
+      "topics": "travel"
     },
     {
       "name": "vidIQ",
       "category": "Official directory",
       "does": "vidIQ researches YouTube channels, videos, keywords, trends and competitors, and generates titles, thumbnails and scripts.",
-      "logo": "https://icon.horse/icon/vidiq.com"
+      "logo": "https://icon.horse/icon/vidiq.com",
+      "topics": "social"
     },
     {
       "name": "VODER",
       "category": "Official directory",
-      "does": "Ask plain-language questions about your accounting data from Xero, QuickBooks Online, MYOB, or FreshBooks."
+      "does": "Ask plain-language questions about your accounting data from Xero, QuickBooks Online, MYOB, or FreshBooks.",
+      "topics": "business money"
     },
     {
       "name": "Vritto",
       "category": "Official directory",
       "does": "Find, create and update tasks, notes, shopping lists, contacts, trips and other records in enabled Vritto modules.",
-      "logo": "https://icon.horse/icon/vritto.com"
+      "logo": "https://icon.horse/icon/vritto.com",
+      "topics": "work"
     },
     {
       "name": "Vurbalize",
       "category": "Official directory",
       "does": "Vurbalize connects your Vurbalize account so you can ask questions about your website chat performance in plain language.",
-      "logo": "https://icon.horse/icon/vurbalize.com"
+      "logo": "https://icon.horse/icon/vurbalize.com",
+      "topics": "work"
     },
     {
       "name": "Walmart",
       "category": "Official directory",
       "does": "Search Walmart’s US catalog, build a cart and place orders you approve.",
-      "logo": "https://icon.horse/icon/walmart.com"
+      "logo": "https://icon.horse/icon/walmart.com",
+      "topics": "shopping food"
     },
     {
       "name": "Wander",
       "category": "Official directory",
-      "does": "Find Wander stays and compare availability and prices."
+      "does": "Find Wander stays and compare availability and prices.",
+      "topics": "travel"
     },
     {
       "name": "Warp",
       "category": "Official directory",
       "does": "Compare freight and parcel rates, book domestic and international shipments, track deliveries, and review shipping documents and invoices.",
-      "logo": null
+      "logo": null,
+      "topics": "business"
     },
     {
       "name": "Wavelength",
       "category": "Official directory",
-      "does": "Turn notes and transcripts into process diagrams, edit and review flows, answer questions about them, and share them for approval."
+      "does": "Turn notes and transcripts into process diagrams, edit and review flows, answer questions about them, and share them for approval.",
+      "topics": "work"
     },
     {
       "name": "WebCAD",
       "category": "Official directory",
-      "does": "WebCAD lets you describe mechanical parts and assemblies in plain language and turn them into real 3D models."
+      "does": "WebCAD lets you describe mechanical parts and assemblies in plain language and turn them into real 3D models.",
+      "topics": "design"
     },
     {
       "name": "WEM Price Compare",
       "category": "Official directory",
-      "does": "Search products and compare retailer prices with WEM Price Compare."
+      "does": "Search products and compare retailer prices with WEM Price Compare.",
+      "topics": "shopping"
     },
     {
       "name": "Wendy",
       "category": "Official directory",
-      "does": "Get technical and options analysis for stocks and indexes from Wendy."
+      "does": "Get technical and options analysis for stocks and indexes from Wendy.",
+      "topics": "money"
     },
     {
       "name": "WhatsApp",
       "category": "Official directory",
       "does": "Read, search and send WhatsApp messages from your own account.",
-      "logo": "logos/official/whatsapp.svg"
+      "logo": "logos/official/whatsapp.svg",
+      "topics": "messages"
     },
     {
       "name": "WhatsApp Business",
       "category": "Official directory",
       "does": "Read, search and send messages from your WhatsApp Business account.",
-      "logo": "logos/official/whatsapp.svg"
+      "logo": "logos/official/whatsapp.svg",
+      "topics": "messages business"
     },
     {
       "name": "Wigoo",
       "category": "Official directory",
-      "does": "Wigoo lets you browse and compare travel eSIM plans for countries and regions worldwide without signing in or creating an account."
+      "does": "Wigoo lets you browse and compare travel eSIM plans for countries and regions worldwide without signing in or creating an account.",
+      "topics": "travel"
     },
     {
       "name": "within",
       "category": "Official directory",
-      "does": "Live stock, prices, sizes, and delivered cost details from independent boutiques."
+      "does": "Live stock, prices, sizes, and delivered cost details from independent boutiques.",
+      "topics": "shopping"
     },
     {
       "name": "Withings",
       "category": "Official directory",
-      "does": "Read your Withings health data."
+      "does": "Read your Withings health data.",
+      "topics": "health"
     },
     {
       "name": "Wix",
       "category": "Official directory",
       "does": "Manage and publish your Wix websites, work with their store products, orders, bookings and contacts through site APIs, and search the Wix developer docs.",
-      "logo": "logos/official/wix.svg"
+      "logo": "logos/official/wix.svg",
+      "topics": "business code"
     },
     {
       "name": "Wondering",
       "category": "Official directory",
       "does": "Wondering turns your AI conversations into lasting knowledge.",
-      "logo": "https://icon.horse/icon/wondering.com"
+      "logo": "https://icon.horse/icon/wondering.com",
+      "topics": "learn"
     },
     {
       "name": "WoopSocial",
       "category": "Official directory",
       "does": "Create, schedule and publish posts across your social accounts.",
-      "logo": "https://icon.horse/icon/woopsocial.com"
+      "logo": "https://icon.horse/icon/woopsocial.com",
+      "topics": "social"
     },
     {
       "name": "Workouter",
       "category": "Official directory",
-      "does": "Workouter lets you build and manage structured workouts and deliver them to your Apple Watch."
+      "does": "Workouter lets you build and manage structured workouts and deliver them to your Apple Watch.",
+      "topics": "health"
     },
     {
       "name": "Xero",
       "category": "Official directory",
       "does": "Work with your Xero accounting. Needs access to the organisation.",
-      "logo": "logos/official/xero.svg"
+      "logo": "logos/official/xero.svg",
+      "topics": "business money"
     },
     {
       "name": "Xevol",
       "category": "Official directory",
-      "does": "Connect Xevol to look up companies, contacts, and deals from your Xevol workspace."
+      "does": "Connect Xevol to look up companies, contacts, and deals from your Xevol workspace.",
+      "topics": "business"
     },
     {
       "name": "Zapier",
       "category": "Official directory",
       "does": "Connect Muse to the apps you use in Zapier.",
-      "logo": "logos/official/zapier.svg"
+      "logo": "logos/official/zapier.svg",
+      "topics": "work"
     },
     {
       "name": "Zendesk",
       "category": "Official directory",
       "does": "Support tickets in Zendesk: find and summarize a customer's tickets, create tickets, add replies, and update status, priority, assignee, or group.",
-      "logo": "logos/official/zendesk.svg"
+      "logo": "logos/official/zendesk.svg",
+      "topics": "business"
     },
     {
       "name": "Zmanim by Kavaná",
       "category": "Official directory",
-      "does": "Zmanim by Kavaná provides halachic times and Jewish calendar information for any location worldwide."
+      "does": "Zmanim by Kavaná provides halachic times and Jewish calendar information for any location worldwide.",
+      "topics": "home"
     },
     {
       "name": "Zocdoc",
       "category": "Official directory",
       "does": "Find doctors and book appointments on Zocdoc.",
-      "logo": "https://icon.horse/icon/zocdoc.com"
+      "logo": "https://icon.horse/icon/zocdoc.com",
+      "topics": "health"
     },
     {
       "name": "Zomato",
       "category": "Official directory",
       "does": "Find nearby restaurants, browse menus, prepare a cart, then check it out in the Zomato app or place a UPI order using a verified bill and fresh purchase approval.",
-      "logo": "logos/official/zomato.svg"
+      "logo": "logos/official/zomato.svg",
+      "topics": "food"
     },
     {
       "name": "Zoom",
       "category": "Official directory",
       "does": "Use your meetings, recordings, transcripts and summaries, plus Team Chat and Tasks.",
-      "logo": "logos/official/zoom.svg"
+      "logo": "logos/official/zoom.svg",
+      "topics": "work messages"
     },
     {
       "name": "覓安居 Meang",
       "category": "Official directory",
-      "does": "覓安居 Meang lets you search public information about long-term care facilities across Taiwan, including facility details and counts by city or district."
+      "does": "覓安居 Meang lets you search public information about long-term care facilities across Taiwan, including facility details and counts by city or district.",
+      "topics": "home health"
     }
   ]
 }

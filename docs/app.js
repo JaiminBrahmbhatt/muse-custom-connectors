@@ -214,7 +214,8 @@ masterNote.querySelector('a').hidden = !ok;
 const cut = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 const stem = w => w.length > 4 ? w.replace(/ies$/, 'y').replace(/(ing|es|s)$/, '') : w.replace(/s$/, '');
 const FILLER = new Set(cut('a an the my me i in on of for to and or is are do does did can could will would how what where which who when with from it that this get show find see have has want need help some any today tonight tomorrow now'));
-const apps = rows.map(row => ({row, names: cut(nameOf(row)), keys: cut(row.dataset.keys ?? ''), rest: cut(`${lineOf(row)} ${row.dataset.more ?? ''}`)}));
+const topics = $$('.topics button'), about = Object.fromEntries(topics.map(b => [b.dataset.topic, b.dataset.words]));
+const apps = rows.map(row => ({row, topics: cut(row.dataset.topics.split(' ').map(t => about[t]).join(' ')), names: cut(nameOf(row)), keys: cut(row.dataset.keys ?? ''), rest: cut(`${lineOf(row)} ${row.dataset.more ?? ''}`)}));
 const rate = (a, w) => {
 const s = stem(w), same = x => x === w || stem(x) === s, starts = x => w.length > 1 && x.startsWith(w);
 if (a.names.some(same) || a.names.join('') === w) return 100;
@@ -222,6 +223,7 @@ if (a.keys.some(same)) return 80;
 if (a.names[0]?.startsWith(w)) return 60;
 if (a.names.some(starts)) return 45;
 if (a.rest.some(same)) return 30;
+if (a.topics.some(same)) return 20;
 return w.length > 2 && (a.keys.some(starts) || a.rest.some(starts)) ? 12 : 0;
 };
 const rank = words => apps.map(a => { const r = words.map(w => rate(a, w)); return [a.row, r.every(Boolean) ? r.reduce((x, y) => x + y) : 0]; })
@@ -260,23 +262,26 @@ if (w) ranges.push(new StaticRange({startContainer: node, startOffset: m.index, 
 }));
 CSS.highlights.set('match', new Highlight(...ranges));
 };
-$('.search').hidden = false;
-const none = $('.none'), found = $('.found'), tries = $('.tries');
-let expanded = false, hits = rows, last = '';
+$('.search').hidden = $('.topics').hidden = false;
+const none = $('.none'), found = $('.found');
+let topic = '', expanded = false, hits = rows, last = '';
 const filter = () => {
-const text = input.value.trim(), r = search(text), split = $('.split');
+const text = input.value.trim(), split = $('.split');
+if (text) topic = '';
+const r = topic ? {hits: rows.filter(row => row.dataset.topics.split(' ').includes(topic)), words: []} : search(text), now = text || topic;
+topics.forEach(b => b.setAttribute('aria-pressed', b.dataset.topic === topic));
 hits = r.hits;
 const shown = new Set(hits);
 rows.forEach(row => { row.hidden = !shown.has(row); });
 list.append(...hits);
-list.classList.toggle('short', !expanded && !text);
-tries.hidden = !!text; found.hidden = !text; none.hidden = !!hits.length;
-found.firstElementChild.textContent = !hits.length ? 'Nothing found' : r.guess ? `Showing results for “${r.guess}”` : `${hits.length} found, best match first`;
+list.classList.toggle('short', !expanded && !now);
+found.lastElementChild.hidden = !now; none.hidden = !!hits.length;
+found.firstElementChild.textContent = !now ? 'All apps, A to Z' : topic ? `${hits.length} apps in ${topics.find(b => b.dataset.topic === topic).textContent}` : !hits.length ? 'Nothing found' : r.guess ? `Showing results for “${r.guess}”` : `${hits.length} found, best match first`;
 mark(hits, r.words);
-if (text !== last && split.getBoundingClientRect().top < 0) scrollTo({top: scrollY + split.getBoundingClientRect().top, behavior: 'instant'});
-last = text;
+if (now !== last && split.getBoundingClientRect().top < 0) scrollTo({top: scrollY + split.getBoundingClientRect().top, behavior: 'instant'});
+last = now;
 if (!wide.matches || !current) return;
-if (text && hits.length && !shown.has(byId.get(current.id))) fill(info(hits[0].dataset.id));
+if (now && hits.length && !shown.has(byId.get(current.id))) fill(info(hits[0].dataset.id));
 };
 $('.all button').addEventListener('click', () => { expanded = true; filter(); rows[30].querySelector('a').focus({preventScroll: true}); });
 input.addEventListener('input', filter);
@@ -284,8 +289,15 @@ input.addEventListener('keydown', e => {
 if (e.key === 'ArrowDown' && hits.length) { e.preventDefault(); hits[0].querySelector('a').focus(); }
 if (e.key === 'Enter' && input.value.trim() && hits.length) { if (!wide.matches) input.blur(); show(hits[0].dataset.id); }
 });
-tries.addEventListener('click', e => { if (e.target.tagName === 'BUTTON') { input.value = e.target.textContent; filter(); } });
-found.querySelector('button').addEventListener('click', () => { input.value = ''; filter(); input.focus({preventScroll: true}); });
+$('.topics').addEventListener('click', e => {
+const b = e.target.closest('button');
+if (!b) return;
+topic = topic === b.dataset.topic ? '' : b.dataset.topic; input.value = ''; filter();
+});
+found.querySelector('button').addEventListener('click', () => {
+const typed = input.value; input.value = topic = ''; filter();
+if (typed || wide.matches) input.focus({preventScroll: true});
+});
 const hero = $('.hero'), log = $('.log'), typed = $('.typed'), caret = $('.caret'), send = $('.send'), pauses = $$('[data-act=pause]');
 const examples = $$('.examples button[data-app]'), names = $$('.chat-app > span'), how = $$('.how li'), part = name => log.querySelector(`[data-chat=${name}]`);
 const EASE = 'cubic-bezier(.24, 1, .4, 1)';

@@ -89,6 +89,20 @@ await test('search filters the connector list', async () => {
   await ctx.close();
 });
 
+await test('topics narrow the list, and clearing shows every app again', async () => {
+  const { ctx, page } = await newPage(DESKTOP);
+  await goto(page, '/');
+  const shown = () => page.locator('.list li:not([hidden])').count();
+  const all = await shown();
+  await page.locator('[data-topic="food"]').click();
+  const food = await shown();
+  assert(food > 0 && food < all, `food shows ${food} of ${all}`);
+  assert(await visible(page.locator('.list a[href="/connectors/o-doordash/"]')), 'DoorDash missing from Food');
+  await page.locator('.found button').click();
+  assert(await shown() === all, 'clearing did not bring every app back');
+  await ctx.close();
+});
+
 await test('phone tap opens the connector page', async () => {
   const { ctx, page } = await newPage(PHONE);
   await goto(page, '/');
